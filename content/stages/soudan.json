@@ -15,6 +15,11 @@
   },
   "contents": [
     {
+      "ref": "soudan_manga",
+      "type": "manga",
+      "gates": false
+    },
+    {
       "ref": "soudan_lecture",
       "type": "article"
     },
