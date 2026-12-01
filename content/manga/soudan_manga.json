@@ -108,7 +108,6 @@
     "kaizen",
     "kakikata",
     "puroguramu",
-    "ugoku",
     "kotoba2",
     "dezain",
     "gazou",
@@ -133,7 +132,17 @@
     "enjinia",
     "kotae",
     "kuizu",
-    "kaisetu"
+    "kaisetu",
+    "katte_ni",
+    "shishagonyuu",
+    "kirisute",
+    "waribiki",
+    "shousuuten",
+    "jishin_confidence",
+    "kamaimasen",
+    "ryouhou",
+    "an_plan",
+    "rei"
   ],
   "pages": [
     {
@@ -2823,10 +2832,6 @@
     [
       "中身",
       "なかみ"
-    ],
-    [
-      "体",
-      "からだ"
     ],
     [
       "見た目",

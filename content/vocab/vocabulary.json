@@ -21753,6 +21753,209 @@
           "くら"
         ]
       ]
+    },
+    {
+      "id": "katte_ni",
+      "term": "勝手に",
+      "reading": "かってに",
+      "romaji": "katteni",
+      "meaningJa": "ほかの 人に 聞かないで、自分だけで きめて する ようすです。",
+      "englishTerm": "Without asking",
+      "example": "設計書に ない ことを 勝手に 決めないで 相談します。",
+      "furigana": [
+        [
+          "勝手",
+          "かって"
+        ],
+        [
+          "人",
+          "ひと"
+        ],
+        [
+          "聞",
+          "き"
+        ],
+        [
+          "自分",
+          "じぶん"
+        ],
+        [
+          "設計書",
+          "せっけいしょ"
+        ],
+        [
+          "決",
+          "き"
+        ],
+        [
+          "相談",
+          "そうだん"
+        ]
+      ]
+    },
+    {
+      "id": "shishagonyuu",
+      "term": "四捨五入",
+      "reading": "ししゃごにゅう",
+      "romaji": "shishagonyuu",
+      "meaningJa": "かずの はしが 4までなら すてて、5からなら 1つ あげる やりかたです。",
+      "englishTerm": "Rounding off",
+      "example": "3.456ドルを 四捨五入すると 3.46ドルです。",
+      "furigana": [
+        [
+          "四捨五入",
+          "ししゃごにゅう"
+        ]
+      ]
+    },
+    {
+      "id": "kirisute",
+      "term": "切り捨て",
+      "reading": "きりすて",
+      "romaji": "kirisute",
+      "meaningJa": "かずの はしを すてる やりかたです。",
+      "englishTerm": "Rounding down",
+      "example": "3.456ドルを 切り捨てると 3.45ドルです。",
+      "furigana": [
+        [
+          "切",
+          "き"
+        ],
+        [
+          "捨",
+          "す"
+        ]
+      ]
+    },
+    {
+      "id": "waribiki",
+      "term": "割引",
+      "reading": "わりびき",
+      "romaji": "waribiki",
+      "meaningJa": "ねだんを やすく する ことです。",
+      "englishTerm": "Discount",
+      "example": "割引の 計算を 作ります。",
+      "furigana": [
+        [
+          "割引",
+          "わりびき"
+        ],
+        [
+          "計算",
+          "けいさん"
+        ],
+        [
+          "作",
+          "つく"
+        ]
+      ]
+    },
+    {
+      "id": "shousuuten",
+      "term": "小数点",
+      "reading": "しょうすうてん",
+      "romaji": "shousuuten",
+      "meaningJa": "3.45 の「.」の ことです。",
+      "englishTerm": "Decimal point",
+      "example": "小数点以下の ルールが ありません。",
+      "furigana": [
+        [
+          "小数点以下",
+          "しょうすうてんいか"
+        ],
+        [
+          "小数点",
+          "しょうすうてん"
+        ]
+      ]
+    },
+    {
+      "id": "jishin_confidence",
+      "term": "自信",
+      "reading": "じしん",
+      "romaji": "jishin",
+      "meaningJa": "「じぶんは できる」「これで 正しい」と おもう きもちです。",
+      "englishTerm": "Confidence",
+      "example": "どの コードを 残すか 自信が ありません。",
+      "furigana": [
+        [
+          "自信",
+          "じしん"
+        ],
+        [
+          "正",
+          "ただ"
+        ],
+        [
+          "残",
+          "のこ"
+        ]
+      ]
+    },
+    {
+      "id": "kamaimasen",
+      "term": "構いません",
+      "reading": "かまいません",
+      "romaji": "kamaimasen",
+      "meaningJa": "「〜しても いいです」と いう いみです。",
+      "englishTerm": "It's all right",
+      "example": "こまった ときは、すぐに 相談しても 構いません。",
+      "furigana": [
+        [
+          "構",
+          "かま"
+        ],
+        [
+          "相談",
+          "そうだん"
+        ]
+      ]
+    },
+    {
+      "id": "ryouhou",
+      "term": "両方",
+      "reading": "りょうほう",
+      "romaji": "ryouhou",
+      "meaningJa": "2つの どちらもです。",
+      "englishTerm": "Both",
+      "example": "両方の 変更を 残します。",
+      "furigana": [
+        [
+          "両方",
+          "りょうほう"
+        ],
+        [
+          "変更",
+          "へんこう"
+        ],
+        [
+          "残",
+          "のこ"
+        ]
+      ]
+    },
+    {
+      "id": "an_plan",
+      "term": "案",
+      "reading": "あん",
+      "romaji": "an",
+      "meaningJa": "かんがえて だした アイデアです。",
+      "englishTerm": "Plan / Idea",
+      "example": "二人で 考えた 案です。",
+      "furigana": [
+        [
+          "案",
+          "あん"
+        ],
+        [
+          "二人",
+          "ふたり"
+        ],
+        [
+          "考",
+          "かんが"
+        ]
+      ]
     }
   ]
 }
