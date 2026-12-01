@@ -141,6 +141,7 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p01.webp",
             "refs": [
               "/img/characters/soka/sheet.webp",
               "/img/characters/hendy/sheet.webp",
@@ -148,7 +149,7 @@
               "/img/characters/shirai/sheet.webp",
               "/img/characters/nexmax/reference.png"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p01"
           },
           "lines": [
@@ -194,11 +195,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p02.webp",
             "refs": [
               "/img/characters/soka/sheet.webp",
               "/img/characters/okuda/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p02"
           },
           "lines": [
@@ -233,11 +235,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p03.webp",
             "refs": [
               "/img/characters/nexmax/reference.png",
               "/img/characters/nexmax/build.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p03"
           },
           "lines": [
@@ -277,11 +280,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p04.webp",
             "refs": [
               "/img/characters/nexmax/reference.png",
               "/img/characters/nexmax/build.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p04"
           },
           "lines": [
@@ -311,11 +315,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p05.webp",
             "refs": [
               "/img/characters/soka/sheet.webp",
               "/img/characters/okuda/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p05"
           },
           "lines": [
@@ -350,13 +355,14 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p06.webp",
             "refs": [
               "/img/characters/nexmax/reference.png",
               "/img/characters/nexmax/build.webp",
               "/img/characters/soka/sheet.webp",
               "/img/characters/okuda/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p06"
           },
           "lines": [
@@ -366,15 +372,15 @@
             },
             {
               "speaker": "narration",
-              "text": "自分で 調べる"
+              "text": "① 自分で 調べる"
             },
             {
               "speaker": "narration",
-              "text": "時間を 決める（15〜30分）"
+              "text": "② 時間を 決める（15〜30分）"
             },
             {
               "speaker": "narration",
-              "text": "相談する"
+              "text": "③ 相談する"
             },
             {
               "speaker": "nexmax",
@@ -383,9 +389,9 @@
           ],
           "bakedText": [
             "ネクマックスの 解説：30分ルール",
-            "自分で 調べる",
-            "時間を 決める（15〜30分）",
-            "相談する",
+            "① 自分で 調べる",
+            "② 時間を 決める（15〜30分）",
+            "③ 相談する",
             "一人で 長い 時間 悩まないように しましょう。"
           ]
         }
@@ -397,11 +403,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p07.webp",
             "refs": [
               "/img/characters/soka/sheet.webp",
               "/img/characters/okuda/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p07"
           },
           "lines": [
@@ -416,6 +423,10 @@
             {
               "speaker": "soka",
               "text": "エラーログを 確認しよう。設定ファイルも 確認しよう。"
+            },
+            {
+              "speaker": "narration",
+              "text": "30分後"
             },
             {
               "speaker": "soka",
@@ -434,6 +445,7 @@
             "第2話　「わかりません」だけでは 伝わらない",
             "自分の パソコンでは 動くのに、テスト環境では 動かない！",
             "エラーログを 確認しよう。設定ファイルも 確認しよう。",
+            "30分後",
             "奥田さん、エラーが 出ました。わかりません。",
             "どんな エラーですか？　何を 調べましたか？",
             "あっ、説明して いなかった……。"
@@ -446,11 +458,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p08.webp",
             "refs": [
               "/img/characters/nexmax/reference.png",
               "/img/characters/nexmax/build.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p08"
           },
           "lines": [
@@ -490,11 +503,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p09.webp",
             "refs": [
               "/img/characters/nexmax/reference.png",
               "/img/characters/nexmax/build.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p09"
           },
           "lines": [
@@ -524,11 +538,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p10.webp",
             "refs": [
               "/img/characters/soka/sheet.webp",
               "/img/characters/okuda/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p10"
           },
           "lines": [
@@ -563,13 +578,14 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p11.webp",
             "refs": [
               "/img/characters/nexmax/reference.png",
               "/img/characters/nexmax/build.webp",
               "/img/characters/soka/sheet.webp",
               "/img/characters/okuda/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p11"
           },
           "lines": [
@@ -615,11 +631,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p12.webp",
             "refs": [
               "/img/characters/soka/sheet.webp",
               "/img/characters/okuda/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p12"
           },
           "lines": [
@@ -644,6 +661,10 @@
               "text": "えっ？　私ですか？"
             },
             {
+              "speaker": "soka",
+              "text": "今回の アプリは、Aで 十分だと 思うな。"
+            },
+            {
               "speaker": "gamen",
               "text": "ライブラリA"
             },
@@ -666,10 +687,6 @@
             {
               "speaker": "gamen",
               "text": "開発に 時間が かかる"
-            },
-            {
-              "speaker": "soka",
-              "text": "今回の アプリは、Aで 十分だと 思うな。"
             }
           ],
           "bakedText": [
@@ -678,13 +695,13 @@
             "奥田さん、Aと B、どちらを 使えば いいですか。",
             "ソカさんは、どちらが いいと 思いますか？",
             "えっ？　私ですか？",
+            "今回の アプリは、Aで 十分だと 思うな。",
             "ライブラリA",
             "使い方が 簡単",
             "早く 開発できる",
             "ライブラリB",
             "できる ことが 多い",
-            "開発に 時間が かかる",
-            "今回の アプリは、Aで 十分だと 思うな。"
+            "開発に 時間が かかる"
           ]
         }
       ]
@@ -694,11 +711,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p13.webp",
             "refs": [
               "/img/characters/nexmax/reference.png",
               "/img/characters/nexmax/build.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p13"
           },
           "lines": [
@@ -738,11 +756,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p14.webp",
             "refs": [
               "/img/characters/nexmax/reference.png",
               "/img/characters/nexmax/build.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p14"
           },
           "lines": [
@@ -772,11 +791,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p15.webp",
             "refs": [
               "/img/characters/soka/sheet.webp",
               "/img/characters/okuda/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p15"
           },
           "lines": [
@@ -806,13 +826,14 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p16.webp",
             "refs": [
               "/img/characters/nexmax/reference.png",
               "/img/characters/nexmax/build.webp",
               "/img/characters/soka/sheet.webp",
               "/img/characters/okuda/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p16"
           },
           "lines": [
@@ -858,10 +879,11 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p17.webp",
             "refs": [
               "/img/characters/soka/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p17"
           },
           "lines": [
@@ -911,11 +933,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p18.webp",
             "refs": [
               "/img/characters/nexmax/reference.png",
               "/img/characters/nexmax/build.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p18"
           },
           "lines": [
@@ -955,11 +978,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p19.webp",
             "refs": [
               "/img/characters/nexmax/reference.png",
               "/img/characters/nexmax/build.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p19"
           },
           "lines": [
@@ -989,11 +1013,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p20.webp",
             "refs": [
               "/img/characters/soka/sheet.webp",
               "/img/characters/hendy/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p20"
           },
           "lines": [
@@ -1033,13 +1058,14 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p21.webp",
             "refs": [
               "/img/characters/nexmax/reference.png",
               "/img/characters/nexmax/build.webp",
               "/img/characters/soka/sheet.webp",
               "/img/characters/hendy/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p21"
           },
           "lines": [
@@ -1065,10 +1091,11 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p22.webp",
             "refs": [
               "/img/characters/soka/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p22"
           },
           "lines": [
@@ -1103,11 +1130,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p23.webp",
             "refs": [
               "/img/characters/nexmax/reference.png",
               "/img/characters/nexmax/build.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p23"
           },
           "lines": [
@@ -1147,11 +1175,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p24.webp",
             "refs": [
               "/img/characters/nexmax/reference.png",
               "/img/characters/nexmax/build.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p24"
           },
           "lines": [
@@ -1181,11 +1210,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p25.webp",
             "refs": [
               "/img/characters/soka/sheet.webp",
               "/img/characters/okuda/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p25"
           },
           "lines": [
@@ -1198,24 +1228,24 @@
               "text": "一度に 100件の 商品データを 取得して いますね。最初は 20件だけ 取得して みましょう。"
             },
             {
+              "speaker": "soka",
+              "text": "すごい！　1秒で 表示されました！"
+            },
+            {
               "speaker": "gamen",
               "text": "改善前 10秒"
             },
             {
               "speaker": "gamen",
               "text": "改善後 1秒"
-            },
-            {
-              "speaker": "soka",
-              "text": "すごい！　1秒で 表示されました！"
             }
           ],
           "bakedText": [
             "奥田さん、商品一覧画面に ついて、相談が あります。商品を 表示するまで 10秒 かかります。コードと 処理時間を 確認しましたが、速く する 方法が わかりませんでした。教えて いただけませんか。",
             "一度に 100件の 商品データを 取得して いますね。最初は 20件だけ 取得して みましょう。",
+            "すごい！　1秒で 表示されました！",
             "改善前 10秒",
-            "改善後 1秒",
-            "すごい！　1秒で 表示されました！"
+            "改善後 1秒"
           ]
         }
       ]
@@ -1225,13 +1255,14 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p26.webp",
             "refs": [
               "/img/characters/nexmax/reference.png",
               "/img/characters/nexmax/build.webp",
               "/img/characters/soka/sheet.webp",
               "/img/characters/okuda/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p26"
           },
           "lines": [
@@ -1257,10 +1288,11 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p27.webp",
             "refs": [
               "/img/characters/soka/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p27"
           },
           "lines": [
@@ -1295,11 +1327,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p28.webp",
             "refs": [
               "/img/characters/nexmax/reference.png",
               "/img/characters/nexmax/build.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p28"
           },
           "lines": [
@@ -1339,11 +1372,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p29.webp",
             "refs": [
               "/img/characters/nexmax/reference.png",
               "/img/characters/nexmax/build.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p29"
           },
           "lines": [
@@ -1373,11 +1407,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p30.webp",
             "refs": [
               "/img/characters/soka/sheet.webp",
               "/img/characters/shirai/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p30"
           },
           "lines": [
@@ -1394,25 +1429,25 @@
               "text": "いい アイデアですね！　でも、画像を 左に、商品名と 値段を 右に すると、もっと 見やすく なりますよ。"
             },
             {
+              "speaker": "soka",
+              "text": "本当だ！　もっと 見やすく なりました！"
+            },
+            {
               "speaker": "gamen",
               "text": "ソカさんの 案"
             },
             {
               "speaker": "gamen",
               "text": "二人で 考えた 案"
-            },
-            {
-              "speaker": "soka",
-              "text": "本当だ！　もっと 見やすく なりました！"
             }
           ],
           "bakedText": [
             "白井さん、今、お時間 よろしいでしょうか。スマホの デザインに ついて、相談が あります。",
             "スマホでは 商品が 小さく 表示されます。私は 商品を 1列に 並べた ほうが いいと 思うのですが、いかがでしょうか。",
             "いい アイデアですね！　でも、画像を 左に、商品名と 値段を 右に すると、もっと 見やすく なりますよ。",
+            "本当だ！　もっと 見やすく なりました！",
             "ソカさんの 案",
-            "二人で 考えた 案",
-            "本当だ！　もっと 見やすく なりました！"
+            "二人で 考えた 案"
           ]
         }
       ]
@@ -1422,13 +1457,14 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p31.webp",
             "refs": [
               "/img/characters/nexmax/reference.png",
               "/img/characters/nexmax/build.webp",
               "/img/characters/soka/sheet.webp",
               "/img/characters/shirai/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p31"
           },
           "lines": [
@@ -1454,10 +1490,11 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p32.webp",
             "refs": [
               "/img/characters/soka/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p32"
           },
           "lines": [
@@ -1507,11 +1544,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p33.webp",
             "refs": [
               "/img/characters/nexmax/reference.png",
               "/img/characters/nexmax/build.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p33"
           },
           "lines": [
@@ -1551,11 +1589,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p34.webp",
             "refs": [
               "/img/characters/nexmax/reference.png",
               "/img/characters/nexmax/build.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p34"
           },
           "lines": [
@@ -1585,12 +1624,13 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p35.webp",
             "refs": [
               "/img/characters/soka/sheet.webp",
               "/img/characters/okuda/sheet.webp",
               "/img/characters/hendy/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p35"
           },
           "lines": [
@@ -1620,13 +1660,14 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p36.webp",
             "refs": [
               "/img/characters/nexmax/reference.png",
               "/img/characters/nexmax/build.webp",
               "/img/characters/soka/sheet.webp",
               "/img/characters/okuda/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p36"
           },
           "lines": [
@@ -1657,10 +1698,11 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p37.webp",
             "refs": [
               "/img/characters/soka/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p37"
           },
           "lines": [
@@ -1705,11 +1747,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p38.webp",
             "refs": [
               "/img/characters/nexmax/reference.png",
               "/img/characters/nexmax/build.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p38"
           },
           "lines": [
@@ -1749,11 +1792,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p39.webp",
             "refs": [
               "/img/characters/nexmax/reference.png",
               "/img/characters/nexmax/build.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p39"
           },
           "lines": [
@@ -1783,11 +1827,12 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p40.webp",
             "refs": [
               "/img/characters/soka/sheet.webp",
               "/img/characters/okuda/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p40"
           },
           "lines": [
@@ -1812,14 +1857,19 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p41.webp",
             "refs": [
               "/img/characters/soka/sheet.webp",
               "/img/characters/okuda/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p41"
           },
           "lines": [
+            {
+              "speaker": "soka",
+              "text": "なるほど！　一人では 思いつきませんでした。"
+            },
             {
               "speaker": "gamen",
               "text": "最初に 考えた テスト"
@@ -1846,21 +1896,17 @@
             },
             {
               "speaker": "soka",
-              "text": "なるほど！　一人では 思いつきませんでした。"
-            },
-            {
-              "speaker": "soka",
               "text": "あっ！　バグを 見つけました！　相談して よかったです！"
             }
           ],
           "bakedText": [
+            "なるほど！　一人では 思いつきませんでした。",
             "最初に 考えた テスト",
             "商品を 1個 注文する。",
             "商品を 10個 注文する。",
             "相談して 追加した テスト",
             "在庫が ない 商品を 注文する。",
             "決済に 失敗する。",
-            "なるほど！　一人では 思いつきませんでした。",
             "あっ！　バグを 見つけました！　相談して よかったです！"
           ]
         }
@@ -1871,13 +1917,14 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p42.webp",
             "refs": [
               "/img/characters/nexmax/reference.png",
               "/img/characters/nexmax/build.webp",
               "/img/characters/soka/sheet.webp",
               "/img/characters/okuda/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p42"
           },
           "lines": [
@@ -1902,13 +1949,14 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p43.webp",
             "refs": [
               "/img/characters/soka/sheet.webp",
               "/img/characters/hendy/sheet.webp",
               "/img/characters/okuda/sheet.webp",
               "/img/characters/shirai/sheet.webp"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p43"
           },
           "lines": [
@@ -1943,6 +1991,7 @@
         {
           "size": "page",
           "image": {
+            "src": "/img/manga/soudan_manga/p44.webp",
             "refs": [
               "/img/characters/soka/sheet.webp",
               "/img/characters/hendy/sheet.webp",
@@ -1950,7 +1999,7 @@
               "/img/characters/shirai/sheet.webp",
               "/img/characters/nexmax/reference.png"
             ],
-            "status": "empty",
+            "status": "done",
             "prompt": "scripts/images/soudan_manga.json の p44"
           },
           "lines": [
@@ -2130,6 +2179,10 @@
     [
       "分から",
       "ふんから"
+    ],
+    [
+      "分後",
+      "ぷんご"
     ],
     [
       "分",
@@ -2646,6 +2699,170 @@
     [
       "方",
       "かた"
+    ],
+    [
+      "頭",
+      "あたま"
+    ],
+    [
+      "大",
+      "おお"
+    ],
+    [
+      "食",
+      "た"
+    ],
+    [
+      "一",
+      "ひと"
+    ],
+    [
+      "店",
+      "みせ"
+    ],
+    [
+      "売る",
+      "うる"
+    ],
+    [
+      "表",
+      "ひょう"
+    ],
+    [
+      "絵",
+      "え"
+    ],
+    [
+      "報告",
+      "ほうこく"
+    ],
+    [
+      "連絡",
+      "れんらく"
+    ],
+    [
+      "言い方",
+      "いいかた"
+    ],
+    [
+      "困",
+      "こま"
+    ],
+    [
+      "正",
+      "ただ"
+    ],
+    [
+      "世界中",
+      "せかいじゅう"
+    ],
+    [
+      "本",
+      "ほん"
+    ],
+    [
+      "予定",
+      "よてい"
+    ],
+    [
+      "用意",
+      "ようい"
+    ],
+    [
+      "場所",
+      "ばしょ"
+    ],
+    [
+      "順",
+      "じゅん"
+    ],
+    [
+      "記録",
+      "きろく"
+    ],
+    [
+      "数",
+      "かず"
+    ],
+    [
+      "文字",
+      "もじ"
+    ],
+    [
+      "名前",
+      "なまえ"
+    ],
+    [
+      "箱",
+      "はこ"
+    ],
+    [
+      "言",
+      "い"
+    ],
+    [
+      "様子",
+      "ようす"
+    ],
+    [
+      "道具",
+      "どうぐ"
+    ],
+    [
+      "回",
+      "かい"
+    ],
+    [
+      "書類",
+      "しょるい"
+    ],
+    [
+      "返",
+      "かえ"
+    ],
+    [
+      "中身",
+      "なかみ"
+    ],
+    [
+      "体",
+      "からだ"
+    ],
+    [
+      "見た目",
+      "みため"
+    ],
+    [
+      "写真",
+      "しゃしん"
+    ],
+    [
+      "合",
+      "あ"
+    ],
+    [
+      "実際",
+      "じっさい"
+    ],
+    [
+      "手",
+      "て"
+    ],
+    [
+      "意味",
+      "いみ"
+    ],
+    [
+      "要",
+      "い"
+    ],
+    [
+      "売り買い",
+      "うりかい"
+    ],
+    [
+      "足す",
+      "たす"
     ]
   ]
 }
