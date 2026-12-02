@@ -302,6 +302,30 @@
     border-radius:14px;text-align:center;}
   .qfig svg{max-width:100%;height:auto;display:block;margin:0 auto;}
   .qfig .qfig-cap{margin-top:6px;font-size:12.5px;color:var(--ink-soft);font-weight:700;}
+  /* スモールバレット・サブ項目（志望動機の「ホームページの見かた」など） */
+  .memo li.sub-li{margin:5px 12px 5px 28px;padding-left:18px;}
+  .memo li.sub-li:before{content:"•";font-size:16px;top:-1px;color:var(--leaf-deep);}
+  .memo-sub{margin:14px 12px 4px;padding:12px 12px 8px;background:var(--panel-soft);
+    border:2px solid #efe4cb;border-radius:14px;}
+  .memo-sub h5{font-size:15px;margin:2px 6px 8px;color:var(--wood-deep);font-weight:800;
+    display:flex;align-items:center;gap:6px;}
+  .memo-sub h5:before{content:"📌";font-size:14px;}
+  .memo-sub .memo-illust{width:calc(100% - 12px);margin:6px 6px 10px;}
+  .memo-sub ul{padding-left:0;margin:4px 0;}
+  /* 1対1 対応づけ（ドラッグ＆ドロップ／タップ対応） */
+  .qtag.match{background:var(--leaf-deep);}
+  .mrows{display:flex;flex-direction:column;gap:10px;margin:10px 0 8px;}
+  .mrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+  .mleft{flex:1 1 200px;background:var(--panel-soft);border:2px solid #e7ddc6;border-radius:12px;
+    padding:10px 14px;font-size:14.5px;font-weight:700;}
+  .marr{font-size:18px;font-weight:800;color:var(--wood-deep);flex:0 0 auto;}
+  .mslot{flex:1 1 200px;min-height:48px;background:#fff;border:2.5px dashed var(--wood);
+    border-radius:12px;padding:6px 10px;display:flex;align-items:center;justify-content:center;
+    cursor:pointer;transition:background .12s,border-color .12s;}
+  .mslot.over{background:#eafbe6;border-color:var(--leaf);border-style:solid;}
+  .mslot.filled{border-style:solid;background:var(--panel-soft);}
+  .mslot .mph{font-size:13px;font-weight:700;color:var(--wood-deep);opacity:.7;}
+  .mslot .scard{width:100%;text-align:center;}
   /* PC の 広い 画面でも 要素が 小さく 寄らない ように、バランスよく 拡大する（2026-12-01 要望 #823） */
   .stampbar .lab{color:var(--ink);text-shadow:0 1px 0 rgba(255,255,255,.75);}
   .stamp{background:rgba(255,253,245,.32);color:var(--ink);opacity:.82;}
@@ -460,7 +484,7 @@ const META = {};
 CARTS.forEach(c=>{ META[c.id]={nm:R(c.nm), en:c.en, icon:c.icon, color:c.color, cap:c.cap, sub:R(c.sub), stamp:c.stamp}; });
 
 /* ---------- state ---------- */
-const KEY='kimatsu_matome_v3';
+const KEY='kimatsu_matome_v4';
 let S = load();
 function load(){ try{return JSON.parse(localStorage.getItem(KEY))||{coins:0,carts:{}};}catch(e){return{coins:0,carts:{}};} }
 function save(){ try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){} }
@@ -483,11 +507,25 @@ function sClick(){ tone(420,0.05,'sine',0.07); }
 /* ---------- helpers ---------- */
 function toast(msg){ const t=document.getElementById('toast'); t.innerHTML=msg; t.classList.add('show');
   clearTimeout(t._t); t._t=setTimeout(()=>t.classList.remove('show'),1600); }
+function renderMemoPts(pts){
+  return (pts||[]).map(pt=>{
+    if(pt && typeof pt === 'object'){
+      const cls = pt.sub ? ' class="sub-li"' : '';
+      const inner = pt.bold ? `<b>${R(pt.text)}</b>` : R(pt.text);
+      return `<li${cls}>${inner}</li>`;
+    }
+    return `<li>${R(pt)}</li>`;
+  }).join('');
+}
 function renderMemo(c){
   return c.explanation.map(e=>{
     const img = e.image ? `<img class="memo-illust" src="${imgUrl(e.image)}" alt="${esc(plain(e.heading))}">` : '';
+    const subs = (e.subsections||[]).map(sub=>{
+      const simg = sub.image ? `<img class="memo-illust" src="${imgUrl(sub.image)}" alt="${esc(plain(sub.heading))}">` : '';
+      return `<div class="memo-sub"><h5>${R(sub.heading)}</h5>${simg}<ul>${renderMemoPts(sub.points)}</ul></div>`;
+    }).join('');
     return `<section class="memo-block"><h4>${R(e.heading)}</h4>${img}<ul>`+
-      e.points.map(pt=>`<li>${R(pt)}</li>`).join('')+`</ul></section>`;
+      renderMemoPts(e.points)+`</ul>${subs}</section>`;
   }).join('');
 }
 /* 問題に 添える 簡単な SVG 図解（漢字は SVG の 中に 書かず、figCap に ルビ記法で 渡す） */
@@ -712,6 +750,7 @@ function openCart(id){
   (c.special||[]).forEach((s,si)=>{
     if(s.type==='order'||s.type==='priority') box.appendChild(renderOrder(c,si,s,++n));
     else if(s.type==='sort') box.appendChild(renderSort(c,si,s,++n));
+    else if(s.type==='match') box.appendChild(renderMatch(c,si,s,++n));
     else { n--; }
   });
 
@@ -971,6 +1010,100 @@ function renderSort(c,si,s,n){
       setTimeout(()=>el.querySelectorAll('.scard.ng').forEach(x=>x.classList.remove('ng')),900); }
   });
   if(BULK && !solved){ el.querySelector('.checkbtn').classList.add('hidden'); registerGrader(reveal, ()=>items.every(it=>it.bucket!=null), el); }
+  redraw();
+  return el;
+}
+
+/* ----- MATCH (1対1 対応づけ：ドラッグ＆ドロップ ＋ タップ) ----- */
+function renderMatch(c,si,s,n){
+  const k=keyOf('s',si); let solved=isSolved(c,k);
+  const pairs=s.pairs||[];
+  const poolOrder=shuffle(pairs.map((_,i)=>i));
+  const placed=pairs.map((_,i)=>solved?i:null);   // placed[leftIdx] = rightIdx | null
+  let sel=null;                                    // selected rightIdx
+  const el=document.createElement('div'); el.className='quiz';
+  el.innerHTML=`<div class="qtop"><span class="qbadge">Q${n}</span><span class="qtag ${solved?'done':'match'}">${solved?R(U.clear):R(U.tagMatch)}</span></div>
+    <div class="qq">${R(s.prompt)}</div>
+    <div class="pile mpile"></div>
+    <div class="mrows">${pairs.map((p,li)=>`<div class="mrow"><div class="mleft">${R(p.left)}</div><span class="marr">→</span><div class="mslot" data-li="${li}"></div></div>`).join('')}</div>
+    <button class="checkbtn">${R(U.check)}</button>
+    <div class="exp ${solved?'show':''}"><b>${R(U.explainLabel)}</b>${R(s.explain)}</div>`;
+  if(solved) el.querySelector('.checkbtn').classList.add('hidden');
+  const pile=el.querySelector('.mpile');
+  const slots=[...el.querySelectorAll('.mslot')];
+  function placeCard(ri,li){
+    if(solved)return;
+    const prev=placed.indexOf(ri);
+    if(prev>=0) placed[prev]=null;
+    placed[li]=ri;
+    sel=null; sClick(); redraw();
+  }
+  function cardEl(ri,inSlot){
+    const d=document.createElement('div');
+    d.className='scard'+(sel===ri?' sel':'')+(solved?' ok':'');
+    d.dataset.ri=ri; d.innerHTML=R(pairs[ri].right);
+    if(!solved){
+      d.draggable=true;
+      d.addEventListener('dragstart',e=>{ d.classList.add('dragging'); e.dataTransfer.setData('text/plain',String(ri)); e.dataTransfer.effectAllowed='move'; });
+      d.addEventListener('dragend',()=>d.classList.remove('dragging'));
+      d.addEventListener('click',e=>{
+        e.stopPropagation();
+        if(inSlot){
+          const li=placed.indexOf(ri);
+          if(li>=0){ placed[li]=null; sel=null; sClick(); redraw(); }
+          return;
+        }
+        sel=(sel===ri)?null:ri; sClick(); redraw();
+      });
+    }
+    return d;
+  }
+  function redraw(){
+    pile.innerHTML='';
+    poolOrder.forEach(ri=>{ if(!placed.includes(ri)) pile.appendChild(cardEl(ri,false)); });
+    slots.forEach(sl=>{
+      const li=+sl.dataset.li; const ri=placed[li];
+      sl.innerHTML=''; sl.classList.toggle('filled',ri!=null);
+      if(ri!=null) sl.appendChild(cardEl(ri,true));
+      else sl.innerHTML='<span class="mph">？</span>';
+    });
+  }
+  slots.forEach(sl=>{
+    const li=+sl.dataset.li;
+    sl.addEventListener('click',()=>{ if(solved||sel==null)return; placeCard(sel,li); });
+    sl.addEventListener('dragover',e=>{ if(solved)return; e.preventDefault(); sl.classList.add('over'); });
+    sl.addEventListener('dragleave',()=>sl.classList.remove('over'));
+    sl.addEventListener('drop',e=>{ e.preventDefault(); sl.classList.remove('over'); if(solved)return;
+      const raw=e.dataTransfer.getData('text/plain'); const ri=Number(raw);
+      if(raw!=='' && Number.isInteger(ri) && ri>=0 && ri<pairs.length) placeCard(ri,li); });
+  });
+  pile.addEventListener('dragover',e=>{ if(solved)return; e.preventDefault(); });
+  pile.addEventListener('drop',e=>{ e.preventDefault(); if(solved)return;
+    const raw=e.dataTransfer.getData('text/plain'); const ri=Number(raw);
+    if(raw!=='' && Number.isInteger(ri) && ri>=0 && ri<pairs.length){
+      const prev=placed.indexOf(ri); if(prev>=0){ placed[prev]=null; sel=null; sClick(); redraw(); } } });
+  function reveal(){
+    const ok=placed.every((ri,li)=>ri===li);
+    el.querySelector('.exp').classList.add('show');
+    if(ok){ solved=true; redraw(); el.querySelector('.checkbtn').classList.add('hidden');
+      el.querySelector('.qtag').className='qtag done'; el.querySelector('.qtag').innerHTML=R(U.clear); markSolved(c,k,3); }
+    else{ placed.forEach((ri,li)=>{ if(ri!=null && ri!==li){ const cd=el.querySelector(`.mslot[data-li="${li}"] .scard`); if(cd)cd.classList.add('ng'); } });
+      el.querySelector('.checkbtn').classList.remove('hidden');
+      el.querySelector('.qtag').className='qtag ng'; el.querySelector('.qtag').innerHTML=R(U.retry); bumpWrong(c); }
+    return ok;
+  }
+  el.querySelector('.checkbtn').addEventListener('click',()=>{
+    if(BULK||solved)return;
+    if(placed.some(ri=>ri==null)){ toast(R(U.toastMatchEmpty)); return; }
+    if(placed.every((ri,li)=>ri===li)){ solved=true; redraw();
+      el.querySelector('.exp').classList.add('show'); el.querySelector('.checkbtn').classList.add('hidden');
+      el.querySelector('.qtag').className='qtag done'; el.querySelector('.qtag').innerHTML=R(U.clear);
+      sGood(); confetti(); markSolved(c,k,3); }
+    else{ placed.forEach((ri,li)=>{ if(ri!==li){ const cd=el.querySelector(`.mslot[data-li="${li}"] .scard`); if(cd)cd.classList.add('ng'); } });
+      sBad(); bumpWrong(c); toast(R(U.toastMatchWrong));
+      setTimeout(()=>el.querySelectorAll('.scard.ng').forEach(x=>x.classList.remove('ng')),900); }
+  });
+  if(BULK && !solved){ el.querySelector('.checkbtn').classList.add('hidden'); registerGrader(reveal, ()=>placed.every(ri=>ri!=null), el); }
   redraw();
   return el;
 }
