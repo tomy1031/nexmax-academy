@@ -2,8 +2,8 @@
   "kind": "stage",
   "id": "test-taisaku",
   "order": 7,
-  "title": "期末テスト 対策",
-  "reading": "きまつてすと たいさく",
+  "title": "まなびの 島",
+  "reading": "まなびの しま",
   "description": "企業調査・空気を 読む・報告・連絡・相談の まとめと 実践クイズです。ITの 仕事で 使える 力と、よく 使う ことば 40こを 確認します。",
   "color": "sky",
   "status": "published",
@@ -22,14 +22,6 @@
     "kimatsu_kotoba"
   ],
   "furigana": [
-    [
-      "期末",
-      "きまつ"
-    ],
-    [
-      "対策",
-      "たいさく"
-    ],
     [
       "企業調査",
       "きぎょうちょうさ"

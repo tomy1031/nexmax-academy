@@ -45,15 +45,26 @@ interface Special {
   fig?: string;
   figCap?: string;
   prompt: string;
-  items: string[];
+  items?: string[];
+  pairs?: { left: string; right: string }[];
   buckets?: string[];
   mapping?: number[];
   explain: string;
 }
+interface ExplanationSub {
+  heading: string;
+  image?: string;
+  points: (string | { text: string; bold?: boolean; sub?: boolean })[];
+}
 interface Cart {
   id: string;
   nm: string;
-  explanation: { heading: string; image?: string; points: string[] }[];
+  explanation: {
+    heading: string;
+    image?: string;
+    points: (string | { text: string; bold?: boolean; sub?: boolean })[];
+    subsections?: ExplanationSub[];
+  }[];
   questions: Question[];
   special: Special[];
 }
@@ -211,13 +222,21 @@ describe("期末テスト対策の まとめページ：もんだいの 形", ()
         }
       });
 
-      it("しわけ・ならべかえの 形が そろって いる", () => {
+      it("しわけ・ならべかえ・たいおうづけの 形が そろって いる", () => {
         for (const s of cart.special) {
           const at = plain(s.prompt);
-          expect(["sort", "order"], at).toContain(s.type);
-          expect(s.items.length, at).toBeGreaterThanOrEqual(3);
+          expect(["sort", "order", "match"], at).toContain(s.type);
+          if (s.type === "match") {
+            expect(s.pairs?.length, at).toBeGreaterThanOrEqual(3);
+            for (const pair of s.pairs ?? []) {
+              expect(pair.left.length, at).toBeGreaterThan(0);
+              expect(pair.right.length, at).toBeGreaterThan(0);
+            }
+          } else {
+            expect(s.items?.length, at).toBeGreaterThanOrEqual(3);
+          }
           if (s.type === "sort") {
-            expect(s.mapping?.length, at).toBe(s.items.length);
+            expect(s.mapping?.length, at).toBe(s.items?.length);
             for (const m of s.mapping ?? []) expect(s.buckets?.[m], at).toBeDefined();
             // どの カゴにも 1つは 入る
             expect(new Set(s.mapping).size, at).toBe(s.buckets?.length);
@@ -229,6 +248,9 @@ describe("期末テスト対策の まとめページ：もんだいの 形", ()
         for (const block of cart.explanation) {
           expect(block.image, block.heading).toBeTruthy();
           expect(existsSync(join("public", block.image ?? "")), block.image).toBe(true);
+          for (const sub of block.subsections ?? []) {
+            if (sub.image) expect(existsSync(join("public", sub.image)), sub.image).toBe(true);
+          }
         }
       });
 

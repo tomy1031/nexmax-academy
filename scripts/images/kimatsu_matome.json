@@ -13,14 +13,14 @@
     {
       "out": "kaisha_shirabekata",
       "dest": "public/img/hourensou/kimatsu/kaisha_shirabekata.webp",
-      "title": "会社を 調べる 4つの ポイント",
-      "scene": "THE NEW ENGINEER sits at a wooden desk researching a company website on a laptop with a notebook, surrounded by four numbered cream cards showing the universal company research elements: what work they do, what they value, how they differ from other companies, and how to use your strengths.",
+      "title": "面接で 大切な 2つの ポイント",
+      "scene": "THE NEW ENGINEER sits across from a kind interviewer, with two large cream cards above them showing the two essential interview questions: reason to join (志望動機) and self-PR (自己PR).",
       "text": [
-        "会社（かいしゃ）を調（しら）べる 4つのポイント",
-        "① 何（なん）の仕事（しごと）？",
-        "② 大切（たいせつ）な考（かんが）え",
-        "③ ほかとのちがい",
-        "④ 自分（じぶん）の力（ちから）の使（つか）いかた"
+        "面接（めんせつ）で大切（たいせつ）な2つのポイント",
+        "① なぜ入（はい）りたい？",
+        "志望動機（しぼうどうき）",
+        "② どんな役（やく）に立（た）てる？",
+        "自己（じこ）PR"
       ]
     },
     {
@@ -293,14 +293,52 @@
       "out": "kaisha_3types",
       "dest": "public/img/hourensou/kimatsu/kaisha_3types.webp",
       "title": "ITの 仕事の 3つの タイプ（SES・受託開発・自社開発）",
-      "scene": "Three vertical columns: SES (working at client's company), 受託開発 (making requested app), 自社開発 (creating own app).",
+      "scene": "Three vertical columns: SES (engineer walking outside from own office to separate external client office building), 受託開発 (making requested app), 自社開発 (creating own app at own company).",
       "text": [
         "SES",
-        "お客（きゃく）の 会社（かいしゃ）で 働（はたら）く",
+        "お客様（きゃくさま）の会社（かいしゃ）で働（はたら）く",
         "受託開発（じゅたくかいはつ）",
-        "頼（たの）まれて 作（つく）る",
+        "頼（たの）まれて作（つく）る",
         "自社開発（じしゃかいはつ）",
-        "自分（じぶん）たちで 作（つく）る"
+        "自分（じぶん）の会社（かいしゃ）で作（つく）る"
+      ]
+    },
+    {
+      "out": "kaisha_shibou",
+      "dest": "public/img/hourensou/kimatsu/kaisha_shibou.webp",
+      "title": "なぜ この 会社に 入りたいか（志望動機）",
+      "scene": "Left: engineer finding what makes a company unique and lovable with a magnifying glass. Right: speaking enthusiastically to interviewer with a heart icon.",
+      "text": [
+        "好（す）きなところを見（み）つけよう",
+        "ほかの会社（かいしゃ）とのちがい",
+        "『好（す）き』は伝（つた）わる！"
+      ]
+    },
+    {
+      "out": "kaisha_hp",
+      "dest": "public/img/hourensou/kimatsu/kaisha_hp.webp",
+      "title": "ホームページの 見かた（4つの ポイント）",
+      "scene": "2x2 grid of 4 cards showing company profile, vision/mission, services/track record, and company history.",
+      "text": [
+        "ホームページの見（み）かた",
+        "①どんな会社（かいしゃ）か",
+        "会社概要（かいしゃがいよう）",
+        "②大切（たいせつ）なこと",
+        "VISION・MISSION",
+        "③どんな仕事（しごと）か",
+        "実績（じっせき）・サービス",
+        "④会社（かいしゃ）のれきし",
+        "沿革（えんかく）"
+      ]
+    },
+    {
+      "out": "kaisha_offshore",
+      "dest": "public/img/hourensou/kimatsu/kaisha_offshore.webp",
+      "title": "オフショア開発",
+      "scene": "Boss and new engineer collaborating online via video call with overseas engineers on a system diagram.",
+      "text": [
+        "オフショア開発（かいはつ）",
+        "海外（かいがい）のエンジニアと協力（きょうりょく）して作（つく）る"
       ]
     },
     {
