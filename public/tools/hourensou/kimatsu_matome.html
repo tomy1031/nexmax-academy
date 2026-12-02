@@ -302,6 +302,69 @@
     border-radius:14px;text-align:center;}
   .qfig svg{max-width:100%;height:auto;display:block;margin:0 auto;}
   .qfig .qfig-cap{margin-top:6px;font-size:12.5px;color:var(--ink-soft);font-weight:700;}
+  /* PC の 広い 画面でも 要素が 小さく 寄らない ように、バランスよく 拡大する（2026-12-01 要望 #823） */
+  .stampbar .lab{color:var(--ink);text-shadow:0 1px 0 rgba(255,255,255,.75);}
+  .stamp{background:rgba(255,253,245,.32);color:var(--ink);opacity:.82;}
+  .stamp.got{color:#fff;opacity:1;}
+  @media(min-width:1024px){
+    .hdr{padding:18px 28px;}
+    .brand{font-size:21px;gap:12px;}
+    .brand .ko{width:42px;height:42px;font-size:24px;}
+    .pill{padding:7px 16px;font-size:14.5px;}
+    .home-hero{padding:18px 24px 0;}
+    .home-hero h1{font-size:44px;margin:8px 0 4px;}
+    .home-hero .en{font-size:15px;}
+    .speech{max-width:720px;padding:14px 22px;margin-top:18px;gap:14px;border-radius:20px;}
+    .speech .ko{font-size:42px;}
+    .speech .tx{font-size:16px;}
+    .shelf{gap:16px;padding:30px 18px 24px;margin-top:18px;}
+    .cart{width:176px;border-radius:22px;}
+    .cart .notch{width:60px;height:14px;}
+    .cart .cap{height:60px;font-size:13.5px;}
+    .cart .emb{width:66px;height:66px;font-size:35px;margin-top:-29px;}
+    .cart .nm{font-size:18px;margin-top:10px;padding:0 6px;}
+    .cart .sub{font-size:12px;padding:4px 8px;min-height:38px;}
+    .cart .st{font-size:16px;padding:8px 0 14px;}
+    .stampbar{gap:14px;padding:8px 24px 28px;}
+    .stampbar .lab{font-size:15px;}
+    .stamp{width:54px;height:54px;font-size:26px;}
+    .allclear{max-width:660px;font-size:16.5px;padding:12px 22px;}
+    .thead .row,.kopoint{max-width:860px;margin-left:auto;margin-right:auto;}
+    .thead .tnm{font-size:28px;}
+    .thead .ten{font-size:13.5px;}
+    .kopoint .tx{font-size:15px;}
+    .tbody{max-width:860px;padding:10px 24px 100px;}
+    .memo h4{font-size:18px;}
+    .memo li{font-size:16.5px;}
+    .qq{font-size:18px;}
+    .opt{font-size:16px;padding:13px 16px;}
+    .tile{font-size:16px;}
+    .exp{font-size:15px;}
+  }
+  @media(min-width:1280px){
+    .hdr{padding:20px 36px;}
+    .brand{font-size:22px;}
+    .brand .ko{width:46px;height:46px;font-size:26px;}
+    .pill{padding:8px 18px;font-size:15px;}
+    .home-hero{padding:clamp(22px,3.2vh,44px) 28px 0;}
+    .home-hero h1{font-size:52px;}
+    .home-hero .en{font-size:16.5px;}
+    .speech{max-width:780px;padding:16px 26px;margin-top:22px;}
+    .speech .ko{font-size:46px;}
+    .speech .tx{font-size:17px;}
+    .shelf{gap:26px;padding:40px 32px 32px;margin-top:clamp(22px,3vh,42px);}
+    .cart{width:222px;border-radius:24px;border-width:3.5px;box-shadow:0 10px 0 var(--shadow);}
+    .cart.cleared{box-shadow:0 10px 0 #e4b73e;}
+    .cart .notch{width:68px;height:15px;}
+    .cart .cap{height:70px;font-size:15px;}
+    .cart .emb{width:78px;height:78px;font-size:42px;margin-top:-35px;border-width:4px;}
+    .cart .nm{font-size:21px;margin-top:12px;padding:0 10px;}
+    .cart .sub{font-size:14px;padding:4px 12px;min-height:46px;}
+    .cart .st{font-size:18px;padding:10px 0 18px;}
+    .stampbar{gap:16px;padding:10px 28px 36px;}
+    .stampbar .lab{font-size:16px;}
+    .stamp{width:60px;height:60px;font-size:28px;}
+  }
 </style>
 </head>
 <body>
