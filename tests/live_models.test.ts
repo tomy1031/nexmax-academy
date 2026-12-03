@@ -38,23 +38,42 @@ describe("たいわに使うモデルの選び方", () => {
 });
 
 /**
- * 3.8 Live を 先頭に する（2026-09-16）
+ * 4 Live を 先頭に する（2026-12-03。前は 3.8・2026-09-16）
  *
  * Live の つなぎは 3つ（たいわ・音声づくり・見かた）あり、一覧も 3つ ある。
- * 1つだけ 古い 先頭が 残ると「たいわは 3.8 なのに 見かたは 3.1」と なり、追いにくい。
+ * 1つだけ 古い 先頭が 残ると「たいわは 4 なのに 見かたは 3.8」と なり、追いにくい。
+ *
+ * このテストの 期待値を 3.8 から 4 に 書き換えるのは tomy さんの 了承ずみ
+ *（2026-12-03「書き換えてよい」。控えの 並びは「4 → 3.8 → 3.1」を 選んだ。
+ * 「3.8のつぎは3.5のはず」と 聞いて 調べたが、会話に 使える 3.5 の Live は 無かった——
+ * 3.5 は 通訳 専用と 文字起こし 専用だけ）。
  */
-describe("Live の 先頭は 3.8", () => {
-  it("3つの 一覧が どれも gemini-3.8-live から ためす", () => {
-    expect(LIVE_TALK_MODELS[0]).toBe("gemini-3.8-live");
-    expect(LIVE_TTS_MODELS[0]).toBe("gemini-3.8-live");
-    expect(LIVE_TEXT_MODELS[0]).toBe("gemini-3.8-live");
-    expect(DEFAULT_LIVE_TALK_MODEL).toBe("gemini-3.8-live");
+describe("Live の 先頭は 4", () => {
+  it("3つの 一覧が どれも gemini-4-live から ためす", () => {
+    expect(LIVE_TALK_MODELS[0]).toBe("gemini-4-live");
+    expect(LIVE_TTS_MODELS[0]).toBe("gemini-4-live");
+    expect(LIVE_TEXT_MODELS[0]).toBe("gemini-4-live");
+    expect(DEFAULT_LIVE_TALK_MODEL).toBe("gemini-4-live");
+  });
+
+  it("4 に つながらない 鍵の ために、3.8 → 3.1 の 順で 控えを 残す", () => {
+    for (const list of [LIVE_TALK_MODELS, LIVE_TTS_MODELS, LIVE_TEXT_MODELS]) {
+      expect(list.slice(0, 3)).toEqual([
+        "gemini-4-live",
+        "gemini-3.8-live",
+        "gemini-3.1-flash-live-preview",
+      ]);
+    }
   });
 
   it("3.8 に つながらない 鍵の ために、3.1 を 控えとして 残す", () => {
     for (const list of [LIVE_TALK_MODELS, LIVE_TTS_MODELS, LIVE_TEXT_MODELS]) {
       expect(list).toContain("gemini-3.1-flash-live-preview");
     }
+  });
+
+  it("使える 一覧に 4 と 3.8 が あれば 4 を 選ぶ", () => {
+    expect(preferredLiveModel(["gemini-3.8-live", "gemini-4-live"])).toBe("gemini-4-live");
   });
 
   it("たいわと 音声づくりは 同じ 並び（片方だけ 古い 名前が 残らない）", () => {
