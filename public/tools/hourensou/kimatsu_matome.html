@@ -484,7 +484,7 @@ const META = {};
 CARTS.forEach(c=>{ META[c.id]={nm:R(c.nm), en:c.en, icon:c.icon, color:c.color, cap:c.cap, sub:R(c.sub), stamp:c.stamp}; });
 
 /* ---------- state ---------- */
-const KEY='kimatsu_matome_v6';
+const KEY='kimatsu_matome_v7';
 let S = load();
 function load(){ try{return JSON.parse(localStorage.getItem(KEY))||{coins:0,carts:{}};}catch(e){return{coins:0,carts:{}};} }
 function save(){ try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){} }
