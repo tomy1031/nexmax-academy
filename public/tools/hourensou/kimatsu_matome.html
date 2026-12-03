@@ -768,7 +768,7 @@ function showTheme(){
   const wasActive=th.classList.contains('active');
   document.getElementById('home').style.display='none';
   th.classList.add('active');
-  if(!wasActive && !_histNav){ try{ history.pushState({sv:'theme', id: CUR?CUR.id:null},''); }catch(e){} }
+  if(!wasActive && !_histNav && !(history.state && history.state.sv==='theme')){ try{ history.pushState({sv:'theme', id: CUR?CUR.id:null},''); }catch(e){} }
 }
 function goHome(){
   document.getElementById('theme').classList.remove('active');
@@ -1270,8 +1270,8 @@ function disarmReset(){ const rb=document.getElementById('resetBtn'); if(!rb)ret
 
 /* ---------- nav & toggles ---------- */
 document.getElementById('backBtn').addEventListener('click',()=>{ sClick();
-  if(history.state&&history.state.sv==='theme'){ history.back(); }
-  else{ goHome(); } });
+  goHome();
+  try{ if(history.state&&history.state.sv==='theme'){ history.replaceState(null,''); } }catch(e){} });
 document.getElementById('furiBtn').addEventListener('click',function(){ document.body.classList.toggle('no-furi');
   const off=document.body.classList.contains('no-furi'); this.innerHTML=R(off?U.furiOff:U.furiOn); });
 document.getElementById('soundBtn').addEventListener('click',function(){ muted=!muted; ac();
