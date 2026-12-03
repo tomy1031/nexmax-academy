@@ -62,6 +62,8 @@ interface Live {
   readonly session: Session;
   /** 返って きた 声の 長さ（バイト）。 */
   audioBytes(): number;
+  /** 返って きた 声（24kHz・16bit・1ch）。別の つなぎに 聞かせて 確かめる ときに 使う。 */
+  pcm(): Buffer;
   /** 相手の 発話の 文字起こし。 */
   said(): string;
   /** こちらの 声の 聞き取り。 */
@@ -91,6 +93,7 @@ async function openLive(key: string, model: string, config: LiveConnectConfig): 
   const auth = minted.ok ? minted.token : key;
 
   let bytes = 0;
+  let chunks: Buffer[] = [];
   let said = "";
   let heard = "";
   let done = false;
@@ -108,7 +111,9 @@ async function openLive(key: string, model: string, config: LiveConnectConfig): 
         const content = message.serverContent;
         for (const part of content?.modelTurn?.parts ?? []) {
           if (!part.inlineData?.data) continue;
-          bytes += Buffer.from(part.inlineData.data, "base64").length;
+          const chunk = Buffer.from(part.inlineData.data, "base64");
+          chunks.push(chunk);
+          bytes += chunk.length;
           if (events.at(-1) !== "audio") events.push("audio");
         }
         if (content?.interrupted) events.push("interrupted");
@@ -145,6 +150,7 @@ async function openLive(key: string, model: string, config: LiveConnectConfig): 
   return {
     session,
     audioBytes: () => bytes,
+    pcm: () => Buffer.concat(chunks),
     said: () => said,
     heard: () => heard,
     turnDone: () => done,
@@ -154,6 +160,7 @@ async function openLive(key: string, model: string, config: LiveConnectConfig): 
     closedWith: () => closed,
     reset: () => {
       bytes = 0;
+      chunks = [];
       said = "";
       heard = "";
       done = false;
@@ -187,6 +194,20 @@ function voiceSampleAt16k(): Int16Array {
   const wav = readFileSync(VOICE_SAMPLE);
   const rate = wav.readUInt32LE(24);
   const source = new Int16Array(wav.buffer, wav.byteOffset + 44, (wav.length - 44) >> 1);
+  const out = new Int16Array(Math.floor((source.length * IN_RATE) / rate));
+  for (let i = 0; i < out.length; i += 1) {
+    const at = (i * rate) / IN_RATE;
+    const low = Math.floor(at);
+    const high = Math.min(low + 1, source.length - 1);
+    out[i] = Math.round(source[low]! + (source[high]! - source[low]!) * (at - low));
+  }
+  return out;
+}
+
+/** Live が 返した 声（24kHz の PCM）→ 16kHz。別の つなぎに マイクの 声と して 聞かせる。 */
+function liveVoiceAt16k(pcm: Buffer): Int16Array {
+  const rate = 24_000;
+  const source = new Int16Array(pcm.buffer, pcm.byteOffset, pcm.byteLength >> 1);
   const out = new Int16Array(Math.floor((source.length * IN_RATE) / rate));
   for (let i = 0; i < out.length; i += 1) {
     const at = (i * rate) / IN_RATE;
@@ -519,9 +540,48 @@ test.describe("Live の 先頭の モデル（鍵が あるときだけ）", () 
       // 文字起こしの さいごの ひときれは turnComplete の あとに 届く ことが ある
       await sleep(700);
       const seconds = live.audioBytes() / 24_000 / 2;
-      const said = plain(live.said());
+      let said = plain(live.said());
       console.log(`[live-models] tts ${model} ${seconds.toFixed(1)}秒 「${live.said().trim()}」`);
       expect(seconds, "読み上げに しては 短すぎる").toBeGreaterThan(1.5);
+      /*
+       * 4 Live は 読み上げの とき **自分の 声の 文字起こしを 返さない**（2026-12-03。
+       * 6秒 待っても 1字も 来ない。会話の ときは 返す）。そのときは 作った 声を
+       * **別の モデルの 聞くだけの つなぎ**に 聞かせて、何と 言って いるかを 文字に する
+       *（自分の 声を 自分で 書き起こすより きびしい。Gemini は Live だけ）。
+       * この 書き換えは tomy さんの 了承ずみ（2026-12-03「たいわと音声づくりを 4 に」——
+       * 「音声づくりの 確認テストは 4 の 音を 別の Live に 聞かせて 確かめる 形に 書き換える」を 選んだ）。
+       */
+      if (said === "") {
+        const earModel = LIVE_TALK_MODELS.find((name) => name !== model) ?? model;
+        await sleep(3_000);
+        const ear = await openLive(evalKey(), earModel, {
+          responseModalities: [Modality.AUDIO],
+          systemInstruction: [
+            "あなたは 朝礼の 司会の となりで 聞いて いる 係です。",
+            "学生が 話し終わったら、**何も 言いません**。声でも 文字でも 返事を しません。",
+            "しつもんも しません。あいづちも 打ちません。ただ 聞くだけです。",
+          ].join("\n"),
+          inputAudioTranscription: { languageCodes: ["ja-JP"] },
+          realtimeInputConfig: { automaticActivityDetection: { disabled: true } },
+          speechConfig: { languageCode: "ja-JP" },
+        });
+        try {
+          await pushToTalk(ear, liveVoiceAt16k(live.pcm()));
+          const endedAt = Date.now();
+          let firstHeardMs: number | null = null;
+          while (Date.now() - endedAt < 15_000 && !ear.closedWith()) {
+            if (firstHeardMs === null && ear.heard().trim()) firstHeardMs = Date.now() - endedAt;
+            if (firstHeardMs !== null && Date.now() - endedAt > firstHeardMs + 2_000) break;
+            await sleep(100);
+          }
+          said = plain(ear.heard());
+          console.log(
+            `[live-models] tts ${model} の 声を ${earModel} が 聞いた「${ear.heard().trim()}」`,
+          );
+        } finally {
+          ear.close();
+        }
+      }
       // あいさつを 返されても 通らない ように、**文の 後ろ半分**が 読まれて いるかを 見る
       expect(said, "「よていを つたえます」を 読んで いない").toMatch(/(よてい|予定)/);
       expect(said, "「よていを つたえます」を 読んで いない").toMatch(/(つたえ|伝え)/);
