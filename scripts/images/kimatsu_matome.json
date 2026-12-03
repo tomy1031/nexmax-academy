@@ -315,6 +315,19 @@
       ]
     },
     {
+      "out": "kaisha_omoshiroi",
+      "dest": "public/img/hourensou/kimatsu/kaisha_omoshiroi.webp",
+      "title": "「おもしろい ところ」とは？",
+      "scene": "New engineer researching on a plain laptop with 3 cards (大切なこと, 強み, サービス) and passing a glowing heart to a smiling company person.",
+      "text": [
+        "おもしろいところ",
+        "大切（たいせつ）なこと",
+        "強（つよ）み",
+        "サービス",
+        "その会社（かいしゃ）だけの良（よ）いところ"
+      ]
+    },
+    {
       "out": "kaisha_hp",
       "dest": "public/img/hourensou/kimatsu/kaisha_hp.webp",
       "title": "ホームページの 見かた（4つの ポイント）",
@@ -335,7 +348,7 @@
       "out": "kaisha_offshore",
       "dest": "public/img/hourensou/kimatsu/kaisha_offshore.webp",
       "title": "オフショア開発",
-      "scene": "Boss and new engineer collaborating online via video call with overseas engineers on a system diagram.",
+      "scene": "Japanese office side (with Mount Fuji, cherry blossoms, Japanese city view outside the window) collaborating via video call with engineers in a bright Phnom Penh riverfront cityscape office.",
       "text": [
         "オフショア開発（かいはつ）",
         "海外（かいがい）のエンジニアと協力（きょうりょく）して作（つく）る"
