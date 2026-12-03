@@ -137,6 +137,14 @@ export const REPLY_TIMEOUT_MS = 12_000;
 export const DRAIN_TIMEOUT_MS = 8_000;
 
 /**
+ * 言い終わったあと、相手が 何も 送って こないのを 見る 時間（要望 #830）。
+ *
+ * 空の 返事への 反応の ターンが、次の 頼みと 入れちがいで 始まるのを 避ける。
+ * 続けて 頼む とき（漢字の 言い直し など）だけ、この ぶん 待つ。
+ */
+export const QUIET_MS = 500;
+
+/**
  * つないで したくが 済むまでの 上限（過ぎたら つぎの モデル名を ためす）。
  *
  * **断られた ときは 待たない**（2026-09-16）。したくの 前に 閉じられたら その場で
@@ -339,7 +347,7 @@ async function askAsakai(
     if (!opened.ok) return { ok: false, reason: opened.reason };
     if (gaveUp()) return { ok: false, reason: "timeout" };
     mine = opened.session;
-    const args = await mine.ask(buildAsakaiJudgePrompt(context));
+    const args = await mine.ask(buildAsakaiJudgePrompt(context), () => !gaveUp());
     const judge = parseAsakaiJudge(
       args,
       facts,
@@ -478,10 +486,14 @@ async function askQuizReview(
   if (gaveUp()) return { ok: false, reason: "timeout" };
   const session = opened.session;
   try {
-    let review = parseQuizReview(await session.ask(buildQuizReviewPrompt(context)), context);
+    const stillWanted = () => !gaveUp();
+    let review = parseQuizReview(
+      await session.ask(buildQuizReviewPrompt(context), stillWanted),
+      context,
+    );
     if (review && needsKanjiRetry(review)) {
       const again = parseQuizReview(
-        await session.ask(buildQuizReviewPrompt(context, true)),
+        await session.ask(buildQuizReviewPrompt(context, true), stillWanted),
         context,
       );
       // 2回目が 崩れて いたら 1回目を 使う（読めない 文は 画面が 落とす）
@@ -582,9 +594,12 @@ async function askBugReview(
   if (gaveUp()) return { ok: false, reason: "timeout" };
   const session = opened.session;
   try {
-    let review = parseBugReview(await session.ask(buildBugReviewPrompt(context)));
+    const stillWanted = () => !gaveUp();
+    let review = parseBugReview(await session.ask(buildBugReviewPrompt(context), stillWanted));
     if (review && needsKanjiRetry(review)) {
-      const again = parseBugReview(await session.ask(buildBugReviewPrompt(context, true)));
+      const again = parseBugReview(
+        await session.ask(buildBugReviewPrompt(context, true), stillWanted),
+      );
       if (again) review = again;
     }
     if (!review) return { ok: false, reason: "badShape" };
@@ -641,7 +656,7 @@ export async function requestNovelJudge(
       if (!opened.ok) return { ok: false, reason: opened.reason };
       if (gaveUp) return { ok: false, reason: "timeout" };
       mine = opened.session;
-      const judgment = parseNovelJudgment(await mine.ask(prompt), utterance);
+      const judgment = parseNovelJudgment(await mine.ask(prompt, () => !gaveUp), utterance);
       return judgment
         ? { ok: true, judgment, model: mine.model }
         : { ok: false, reason: "badShape" };
@@ -703,7 +718,7 @@ export async function requestLinkJudge(key: string, prompt: string): Promise<Lin
       if (!opened.ok) return { ok: false, reason: opened.reason };
       if (gaveUp) return { ok: false, reason: "timeout" };
       mine = opened.session;
-      const args = readLinkJudgeArgs(await mine.ask(prompt));
+      const args = readLinkJudgeArgs(await mine.ask(prompt, () => !gaveUp));
       return args ? { ok: true, args, model: mine.model } : { ok: false, reason: "badShape" };
     } catch (error) {
       if (mine && SLOTS.link.session === mine) dropSlot(SLOTS.link);
@@ -850,8 +865,12 @@ class JudgeError extends Error {
 
 interface JudgeSession {
   readonly model: string;
-  /** 1つ 頼んで、道具の 引数（見かた）を 受け取る。 */
-  readonly ask: (prompt: string) => Promise<Record<string, unknown>>;
+  /**
+   * 1つ 頼んで、道具の 引数（見かた）を 受け取る。
+   * `stillWanted` は 前の ターンの 言い終わりを 待った あと、送る 直前に 見る
+   *（呼ぶ 側が 待ちを 諦めて いたら 送らない）。
+   */
+  readonly ask: (prompt: string, stillWanted?: () => boolean) => Promise<Record<string, unknown>>;
   readonly close: () => void;
   readonly alive: () => boolean;
 }
@@ -1086,6 +1105,7 @@ async function openSession(auth: string, model: string, slot: Slot): Promise<Jud
     makeError: (reason) => new JudgeError(reason),
     replyTimeoutMs: REPLY_TIMEOUT_MS,
     drainTimeoutMs: DRAIN_TIMEOUT_MS,
+    quietMs: QUIET_MS,
     onStale: (call, reason) => liveDebug("judge.stale", `${call.name} ${reason}`, true),
   });
 
@@ -1146,8 +1166,8 @@ async function openSession(auth: string, model: string, slot: Slot): Promise<Jud
         // もう 閉じて いる ものは 閉じられない（それで よい）
       }
     },
-    ask: (prompt: string) =>
-      alive ? turns.ask(prompt) : Promise.reject(new JudgeError("network")),
+    ask: (prompt, stillWanted) =>
+      alive ? turns.ask(prompt, stillWanted) : Promise.reject(new JudgeError("network")),
   };
 }
 

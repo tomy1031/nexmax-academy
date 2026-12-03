@@ -11,6 +11,7 @@ import { expect, test } from "@playwright/test";
 import {
   DRAIN_TIMEOUT_MS,
   JUDGE_SYSTEM,
+  QUIET_MS,
   REPLY_TIMEOUT_MS,
 } from "../../src/components/meeting/judge-api";
 import { createLiveToken } from "../../src/lib/ai/live-token";
@@ -458,7 +459,7 @@ test.describe("Live の 先頭の モデル（鍵が あるときだけ）", () 
    * この 書き換えは tomy さんの 了承ずみ（2026-12-03「書き換えてよい」・要望 #830）。
    */
   for (const model of LIVE_TEXT_MODELS.slice(0, 3)) {
-    test(`AIの みかた: ${model} が 同じ つなぎで 続けて 2回 頼んでも 答えを 混ぜない`, async () => {
+    test(`AIの みかた: ${model} が 同じ つなぎで 続けて 頼んでも 答えを 混ぜない`, async () => {
       const started = Date.now();
       /** 届いた 順（呼び出し・声・言い終わり）。4 の 二重の 呼び出しが どこで 来るかを 残す。 */
       const timeline: string[] = [];
@@ -475,7 +476,8 @@ test.describe("Live の 先頭の モデル（鍵が あるときだけ）", () 
         makeError: (reason) => new Error(`AIの みかたの 頼みが 終わらない（${reason}）`),
         replyTimeoutMs: REPLY_TIMEOUT_MS,
         drainTimeoutMs: DRAIN_TIMEOUT_MS,
-        onStale: (call, reason) => stale.push(`${reason}:${String(call.args.relevance)}`),
+        quietMs: QUIET_MS,
+        onStale: (call, reason) => stale.push(`${reason}:${String(call.args?.relevance)}`),
       });
       const live = await openLive(
         evalKey(),
@@ -511,28 +513,46 @@ test.describe("Live の 先頭の モデル（鍵が あるときだけ）", () 
         });
 
       try {
-        const first = await turns.ask(prompt("わたしは プノンペンから きました。"));
-        timeline.push(`${Date.now() - started}ms 1回目を 受け取った`);
-        // 漢字の 言い直しの ように、受け取って すぐ 次を 頼む（言い終わりは 守りが 待つ）
-        const second = await turns.ask(prompt("うるさいです。"));
-        timeline.push(`${Date.now() - started}ms 2回目を 受け取った`);
+        /*
+         * かみ合う 答えと かみ合わない 答えを 交互に、**受け取って すぐ 次を** 頼む
+         *（漢字の 言い直しと 同じ 間合い。言い終わりと 静かな 間は 守りが 待つ）。
+         * 4 の 二重の 呼び出しは 3回に 1回 ほど なので、1往復だけでは 来ないまま 通って
+         * しまう（2026-12-03 の 別の AI による チェックの 指摘）。同じ つなぎで 3往復 する。
+         * 前の 答えが 次の 答えに なると、onTopic と offTopic が 入れかわって 見える。
+         */
+        const rounds = [
+          { utterance: "わたしは プノンペンから きました。", onTopic: true },
+          { utterance: "うるさいです。", onTopic: false },
+          { utterance: "わたしは シェムリアップから きました。", onTopic: true },
+          { utterance: "きょうは あめです。", onTopic: false },
+          { utterance: "わたしは バッタンバンから きました。", onTopic: true },
+          { utterance: "ねこが すきです。", onTopic: false },
+        ];
+        const answers: Record<string, unknown>[] = [];
+        for (const [index, round] of rounds.entries()) {
+          answers.push(await turns.ask(prompt(round.utterance)));
+          timeline.push(`${Date.now() - started}ms ${index + 1}回目を 受け取った`);
+        }
         // 遅れて 届く 呼び出しも 記録に 残す（前は ここで 6秒 待って 数えて いた）
         await sleep(6_000);
-        console.log(`[live-models] judge ${model} 1回目 → ${JSON.stringify(first)}`);
-        console.log(`[live-models] judge ${model} 2回目 → ${JSON.stringify(second)}`);
+        for (const [index, answer] of answers.entries()) {
+          console.log(`[live-models] judge ${model} ${index + 1}回目 → ${JSON.stringify(answer)}`);
+        }
         console.log(
           `[live-models] judge ${model} 流れ: ${timeline.join(" / ")}・捨てた 呼び出し ${stale.length}（${stale.join(", ") || "なし"}）`,
         );
-        expect(
-          parseJudge(first, 1),
-          "1回目の 見かたの 形が 受け口（zod）を 通らない",
-        ).not.toBeNull();
-        expect(
-          parseJudge(second, 1),
-          "2回目の 見かたの 形が 受け口（zod）を 通らない",
-        ).not.toBeNull();
-        expect(first.relevance).toBe("onTopic");
-        expect(second.relevance, "2回目に 1回目の 見かたが 返った").not.toBe("onTopic");
+        for (const [index, round] of rounds.entries()) {
+          const answer = answers[index]!;
+          expect(
+            parseJudge(answer, 1),
+            `${index + 1}回目の 見かたの 形が 受け口（zod）を 通らない`,
+          ).not.toBeNull();
+          if (round.onTopic) {
+            expect(answer.relevance, `${index + 1}回目に 前の 見かたが 返った`).toBe("onTopic");
+          } else {
+            expect(answer.relevance, `${index + 1}回目に 前の 見かたが 返った`).not.toBe("onTopic");
+          }
+        }
         // 空の 返事（SILENT）の 形を 断られて いない
         expect(live.closedWith(), "空の 返事の 形を 断られた").toBeNull();
       } finally {
