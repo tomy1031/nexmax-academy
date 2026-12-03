@@ -34,13 +34,33 @@
  *
  * 3.8 には「Extended Thinking」版も ある。考える ぶん 返事が 遅れる ので、
  * 学習者と 話す ここには 入れない。
+ *
+ * ## 4 Live を たいわと 音声づくりの 先頭に する（2026-12-03）
+ * `gemini-4-live` が 2026-12-02 に **Stable（GA）**で 出た（名前は「4.0」では なく `gemini-4-live`）。
+ * Google は 3.8 の 説明に「We recommend updating to Gemini 4 Live」と 書いた。3.8 の
+ * 止まる 日は まだ 出て いない ので、つながらない ときの 1番目の 控えに 残す
+ *（3.8 が だめな ときの 次点は 3.1——2026-09-18 の 指定。並びは 4 → 3.8 → 3.1 → 2.5）。
+ * 無料枠でも 使える（料金表の Free Tier が「Free of charge」）。
+ * **AIの みかた（`LIVE_TEXT_MODELS`）だけは 3.8 の まま**——理由は その 一覧の 注記。
+ *
+ * 4 Live で 変わった 所（2026-12-03 確認）。いまの つなぎかたは どれにも 当たらない:
+ * - 考える 量（`thinkingLevel`）を 受け付ける ように なった。**送らなければ MINIMAL**
+ *   （いちばん 速い）。LOW 以上に すると `turnComplete` が「話し終わり」を 意味しなく なり、
+ *   道具は NON_BLOCKING しか 使えない——学習者と 話す ここでは 送らない
+ * - `enableAffectiveDialog` は 3.8 と 同じく 送らない。先回りの 声も 3.8 と 同じく 常に 有効
+ * - 声は 2,000種 以上に 増えた（3.8 の 30種を 含むかは 資料に 名前が 無い。
+ *   `tests/e2e/live-models.ai.spec.ts` が 先頭へ 声つきで 直接 つないで 見る）
+ * - 3.8 の「Extended Thinking」版は 4 Live に まとまった（別の 名前は 無い）。
+ *   `gemini-4-live-translate` は 通訳 専用で、ここには 入れない
+ * 出典: https://ai.google.dev/gemini-api/docs/models/gemini-4-live
  */
 
 /**
  * たいわ（Live対話・音声で話す）。
- * 3.8 を 先頭に、つながらない ときの 控えとして 3.1 以前を 残す。
+ * 4 を 先頭に、つながらない ときの 控えとして 3.8・3.1 以前を 残す。
  */
 export const LIVE_TALK_MODELS = [
+  "gemini-4-live",
   "gemini-3.8-live",
   "gemini-3.1-flash-live-preview",
   "gemini-2.5-flash-native-audio-preview-12-2025",
@@ -51,8 +71,17 @@ export const LIVE_TALK_MODELS = [
  * リスニングの音声づくり（Live TTS）。
  * たいわと同じ並びにしておく——片方だけ古い名前が残ると、
  * 「たいわは動くのに 音声づくりは動かない」という追いにくい状態になる。
+ *
+ * **4 Live は 読み上げの とき 自分の 声の 文字起こしを 返さない**（2026-12-03 に 3回
+ * ためして 3回とも 空。会話の ときは 返す）。読んで いる ことは、4 の 音を 3.8 に
+ * 聞かせて 確かめた（「おはようございます。今日の予定を伝えます。」と 聞き取れた。
+ * 問いの 形の 文にも 答えず 読んだ）。先生の 画面（`src/lib/audio/live-tts.ts`）は
+ * 文字起こしを 見ない ので そのまま 使える。台本から 作る スクリプト
+ *（`scripts/lib/live_tts.ts`）は 文字起こしで 読めたかを 見る ので、`transcribeWhenEmpty`
+ * の 無い 呼び出しでは 4 を「読めて いない」と して 3.8 へ 進む（音は 3.8 で できる）。
  */
 export const LIVE_TTS_MODELS = [
+  "gemini-4-live",
   "gemini-3.8-live",
   "gemini-3.1-flash-live-preview",
   "gemini-2.5-flash-native-audio-preview-12-2025",
@@ -76,6 +105,13 @@ export const LIVE_TTS_MODELS = [
  * 受け付けられ、同じ つなぎで 2回 頼んでも 答えが 混ざらない ことを
  * `tests/e2e/live-models.ai.spec.ts` で 見る（3.1 は 先の 実装で 確かめて あった）。
  * 3.8 は TEXT でも 返せるが、ここは AUDIO の まま——控えの 3.1 が TEXT を 受けない。
+ *
+ * ## 4 Live は まだ 入れない（2026-12-03）
+ * 鍵ありの 検証で、4 は **空の 返事の あとに 同じ 見かたを もう 一度 送って きた**
+ *（3回 ためして 1回）。札・朝礼 などは 同じ つなぎを 続けて 使う ので、遅れて 来た
+ * 2回目を つぎの 答えの 見かたと 取りちがえると、前の 答えの 判定が 学生に 出る。
+ * 古い 呼び出しを 捨てる 守りを `src/components/meeting/judge-api.ts` に 入れてから 先頭へ
+ * 移す（tomy さんの 指定「AI の みかたは 3.8 の まま、守りを 入れてから 4 に」2026-12-03）。
  */
 export const LIVE_TEXT_MODELS = [
   "gemini-3.8-live",
