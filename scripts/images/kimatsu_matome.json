@@ -447,7 +447,7 @@
       "out": "kuuki_shazai",
       "dest": "public/img/hourensou/kimatsu/kuuki_shazai.webp",
       "title": "お客さまへの 対応と 謝罪の マナー",
-      "scene": "Left: apologizing first deeply before explaining the reason. Right: seeing the client off until out of sight.",
+      "scene": "Left: apologizing first deeply before explaining the reason. Right: seeing the departing client off as he walks out toward the elevator.",
       "text": [
         "先（さき）に謝（あやま）る",
         "申（もう）し訳（わけ）ありません",
@@ -460,13 +460,14 @@
     {
       "out": "kuuki_meishi",
       "dest": "public/img/hourensou/kimatsu/kuuki_meishi.webp",
-      "title": "名刺交換の マナー（相手より 少し 下・テーブルに 置く）",
-      "scene": "Left: new engineer presenting business card with both hands clearly lower than client's card. Right: client's business card resting flat on brown card case on meeting table.",
+      "title": "名刺交換の マナー（相手より 少し 下・名刺入れの 上に 置く）",
+      "scene": "Left: new engineer presenting business card clearly lower than client's card. Right: client's business card resting neatly on a slim flat navy business card case on the table.",
       "text": [
         "名刺交換（めいしこうかん）",
         "相手（あいて）より少（すこ）し下（した）",
         "テーブルに置（お）く",
-        "終（お）わったらしまう"
+        "終（お）わったらしまう",
+        "名刺入（めいしい）れの上（うえ）"
       ]
     },
     {

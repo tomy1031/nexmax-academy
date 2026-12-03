@@ -524,8 +524,8 @@ function renderMemo(c){
       const simg = sub.image ? `<img class="memo-illust" src="${imgUrl(sub.image)}" alt="${esc(plain(sub.heading))}">` : '';
       return `<div class="memo-sub"><h5>${R(sub.heading)}</h5>${simg}<ul>${renderMemoPts(sub.points)}</ul></div>`;
     }).join('');
-    return `<section class="memo-block"><h4>${R(e.heading)}</h4>${img}<ul>`+
-      renderMemoPts(e.points)+`</ul>${subs}</section>`;
+    const ul = (e.points && e.points.length) ? `<ul>${renderMemoPts(e.points)}</ul>` : '';
+    return `<section class="memo-block"><h4>${R(e.heading)}</h4>${img}${ul}${subs}</section>`;
   }).join('');
 }
 /* 問題に 添える 簡単な SVG 図解（漢字は SVG の 中に 書かず、figCap に ルビ記法で 渡す） */
