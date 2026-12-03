@@ -484,7 +484,7 @@ const META = {};
 CARTS.forEach(c=>{ META[c.id]={nm:R(c.nm), en:c.en, icon:c.icon, color:c.color, cap:c.cap, sub:R(c.sub), stamp:c.stamp}; });
 
 /* ---------- state ---------- */
-const KEY='kimatsu_matome_v5';
+const KEY='kimatsu_matome_v6';
 let S = load();
 function load(){ try{return JSON.parse(localStorage.getItem(KEY))||{coins:0,carts:{}};}catch(e){return{coins:0,carts:{}};} }
 function save(){ try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){} }
@@ -530,50 +530,75 @@ function renderMemo(c){
 }
 /* 問題に 添える 簡単な SVG 図解（漢字は SVG の 中に 書かず、figCap に ルビ記法で 渡す） */
 const FIGS = {
-  meishi_height: `<svg viewBox="0 0 460 168" width="460" height="168" role="img" aria-label="Business card height and greeting diagram">
-    <rect x="4" y="4" width="452" height="160" rx="14" fill="#fffdf8" stroke="#e8dcc2" stroke-width="2"/>
-    <rect x="26" y="16" width="84" height="24" rx="12" fill="#3e9447"/>
-    <text x="68" y="32" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff" font-family="sans-serif">YOU</text>
-    <rect x="342" y="16" width="92" height="24" rx="12" fill="#3b6ea5"/>
-    <text x="388" y="32" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff" font-family="sans-serif">CLIENT</text>
+  seki_map: `<svg viewBox="0 0 460 194" width="460" height="194" role="img" aria-label="Meeting room seat map with seats A, B, C, D and one door">
+    <rect x="4" y="4" width="452" height="186" rx="14" fill="#fffdf8" stroke="#e8dcc2" stroke-width="2"/>
+    <!-- Room walls -->
+    <rect x="34" y="18" width="392" height="156" rx="10" fill="#fbf6ea" stroke="#8c6239" stroke-width="3"/>
+    <!-- Window on far right wall -->
+    <rect x="421" y="48" width="8" height="96" rx="3" fill="#8fd3f4" stroke="#3b6ea5" stroke-width="1.5"/>
+    <!-- Single DOOR at bottom-left -->
+    <rect x="54" y="170" width="66" height="9" fill="#fffdf8"/>
+    <line x1="54" y1="174" x2="108" y2="146" stroke="#8c6239" stroke-width="4" stroke-linecap="round"/>
+    <path d="M120 174 A66 66 0 0 0 108 146" fill="none" stroke="#c8b08a" stroke-width="2" stroke-dasharray="4 4"/>
+    <rect x="56" y="172" width="62" height="18" rx="6" fill="#d97b38"/>
+    <text x="87" y="185" text-anchor="middle" font-size="11.5" font-weight="800" fill="#ffffff" font-family="sans-serif">DOOR</text>
+    <!-- Wooden meeting table -->
+    <rect x="136" y="66" width="212" height="62" rx="10" fill="#e7c796" stroke="#8c6239" stroke-width="2.5"/>
+    <text x="242" y="102" text-anchor="middle" font-size="13" font-weight="800" fill="#6b4423" font-family="sans-serif">TABLE</text>
+    <!-- Seat B (top-left) -->
+    <rect x="164" y="28" width="56" height="30" rx="8" fill="#ffffff" stroke="#5a3d24" stroke-width="2.2"/>
+    <text x="192" y="49" text-anchor="middle" font-size="16" font-weight="900" fill="#3b2616" font-family="sans-serif">B</text>
+    <!-- Seat A (top-right, farthest from door) -->
+    <rect x="264" y="28" width="56" height="30" rx="8" fill="#ffffff" stroke="#5a3d24" stroke-width="2.2"/>
+    <text x="292" y="49" text-anchor="middle" font-size="16" font-weight="900" fill="#3b2616" font-family="sans-serif">A</text>
+    <!-- Seat D (bottom-left, closest to door) -->
+    <rect x="164" y="136" width="56" height="30" rx="8" fill="#ffffff" stroke="#5a3d24" stroke-width="2.2"/>
+    <text x="192" y="157" text-anchor="middle" font-size="16" font-weight="900" fill="#3b2616" font-family="sans-serif">D</text>
+    <!-- Seat C (bottom-right) -->
+    <rect x="264" y="136" width="56" height="30" rx="8" fill="#ffffff" stroke="#5a3d24" stroke-width="2.2"/>
+    <text x="292" y="157" text-anchor="middle" font-size="16" font-weight="900" fill="#3b2616" font-family="sans-serif">C</text>
+  </svg>`,
+  meishi_height: `<svg viewBox="0 0 460 176" width="460" height="176" role="img" aria-label="Horizontal business card height and greeting diagram">
+    <rect x="4" y="4" width="452" height="168" rx="14" fill="#fffdf8" stroke="#e8dcc2" stroke-width="2"/>
+    <rect x="52" y="14" width="84" height="24" rx="12" fill="#3e9447"/>
+    <text x="94" y="30" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff" font-family="sans-serif">YOU</text>
+    <rect x="316" y="14" width="92" height="24" rx="12" fill="#3b6ea5"/>
+    <text x="362" y="30" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff" font-family="sans-serif">CLIENT</text>
     <!-- Speech bubble near YOU -->
-    <rect x="122" y="14" width="96" height="30" rx="12" fill="#eef9ee" stroke="#4aa956" stroke-width="2"/>
-    <polygon points="134,44 124,52 146,44" fill="#eef9ee" stroke="#4aa956" stroke-width="2" stroke-linejoin="round"/>
-    <line x1="133" y1="43" x2="147" y2="43" stroke="#eef9ee" stroke-width="3"/>
-    <text x="170" y="34" text-anchor="middle" font-size="13" font-weight="800" fill="#2b6e33" font-family="sans-serif">&quot; . . . ? &quot;</text>
-    <!-- Dashed reference line from CLIENT card height -->
-    <line x1="178" y1="88" x2="282" y2="88" stroke="#3b6ea5" stroke-width="2" stroke-dasharray="6 5" opacity="0.65"/>
-    <!-- Vertical height comparison arrows between YOU and CLIENT -->
-    <line x1="230" y1="54" x2="230" y2="122" stroke="#d97b38" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="148" y="12" width="92" height="28" rx="12" fill="#eef9ee" stroke="#4aa956" stroke-width="2"/>
+    <text x="194" y="31" text-anchor="middle" font-size="13" font-weight="800" fill="#2b6e33" font-family="sans-serif">&quot; . . . ? &quot;</text>
+    <!-- Dashed reference line -->
+    <line x1="176" y1="90" x2="286" y2="90" stroke="#3b6ea5" stroke-width="2" stroke-dasharray="6 5" opacity="0.65"/>
+    <!-- Vertical height comparison arrows -->
+    <line x1="230" y1="54" x2="230" y2="124" stroke="#d97b38" stroke-width="2.5" stroke-linecap="round"/>
     <polygon points="230,48 224,59 236,59" fill="#d97b38"/>
-    <polygon points="230,128 224,117 236,117" fill="#d97b38"/>
-    <circle cx="230" cy="88" r="13" fill="#fff4e5" stroke="#d97b38" stroke-width="2"/>
-    <text x="230" y="93" text-anchor="middle" font-size="14" font-weight="800" fill="#b85d19" font-family="sans-serif">?</text>
-    <!-- YOU: two hands holding business card -->
-    <rect x="16" y="72" width="54" height="34" rx="10" fill="#4aa956" stroke="#3b2616" stroke-width="2"/>
-    <ellipse cx="78" cy="82" rx="15" ry="9" fill="#ffe1c4" stroke="#3b2616" stroke-width="2"/>
-    <ellipse cx="78" cy="100" rx="15" ry="9" fill="#ffe1c4" stroke="#3b2616" stroke-width="2"/>
-    <rect x="82" y="61" width="96" height="54" rx="7" fill="#ffffff" stroke="#3b2616" stroke-width="2.2"/>
-    <rect x="92" y="71" width="20" height="16" rx="3" fill="#d6f0d8"/>
-    <line x1="118" y1="77" x2="166" y2="77" stroke="#5a3d24" stroke-width="2.5" stroke-linecap="round"/>
-    <line x1="118" y1="87" x2="154" y2="87" stroke="#9e876d" stroke-width="2" stroke-linecap="round"/>
-    <line x1="92" y1="99" x2="164" y2="99" stroke="#c8b99e" stroke-width="2" stroke-linecap="round"/>
-    <ellipse cx="90" cy="80" rx="9" ry="5.5" fill="#ffe1c4" stroke="#3b2616" stroke-width="1.8"/>
-    <ellipse cx="90" cy="102" rx="9" ry="5.5" fill="#ffe1c4" stroke="#3b2616" stroke-width="1.8"/>
-    <!-- CLIENT: two hands holding business card at reference height -->
-    <rect x="390" y="72" width="54" height="34" rx="10" fill="#3b6ea5" stroke="#3b2616" stroke-width="2"/>
-    <ellipse cx="382" cy="82" rx="15" ry="9" fill="#ffe1c4" stroke="#3b2616" stroke-width="2"/>
-    <ellipse cx="382" cy="100" rx="15" ry="9" fill="#ffe1c4" stroke="#3b2616" stroke-width="2"/>
-    <rect x="282" y="61" width="96" height="54" rx="7" fill="#ffffff" stroke="#3b2616" stroke-width="2.2"/>
-    <rect x="348" y="71" width="20" height="16" rx="3" fill="#d8e9fa"/>
-    <line x1="294" y1="77" x2="342" y2="77" stroke="#5a3d24" stroke-width="2.5" stroke-linecap="round"/>
-    <line x1="306" y1="87" x2="342" y2="87" stroke="#9e876d" stroke-width="2" stroke-linecap="round"/>
-    <line x1="294" y1="99" x2="366" y2="99" stroke="#c8b99e" stroke-width="2" stroke-linecap="round"/>
-    <ellipse cx="370" cy="80" rx="9" ry="5.5" fill="#ffe1c4" stroke="#3b2616" stroke-width="1.8"/>
-    <ellipse cx="370" cy="102" rx="9" ry="5.5" fill="#ffe1c4" stroke="#3b2616" stroke-width="1.8"/>
+    <polygon points="230,130 224,119 236,119" fill="#d97b38"/>
+    <circle cx="230" cy="90" r="13" fill="#fff4e5" stroke="#d97b38" stroke-width="2"/>
+    <text x="230" y="95" text-anchor="middle" font-size="14" font-weight="800" fill="#b85d19" font-family="sans-serif">?</text>
+    <!-- YOU: horizontal card held from bottom-left and bottom-right with BOTH hands -->
+    <rect x="38" y="60" width="114" height="58" rx="7" fill="#ffffff" stroke="#3b2616" stroke-width="2.2"/>
+    <rect x="48" y="70" width="22" height="16" rx="3" fill="#d6f0d8"/>
+    <line x1="78" y1="76" x2="140" y2="76" stroke="#5a3d24" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="78" y1="86" x2="126" y2="86" stroke="#9e876d" stroke-width="2" stroke-linecap="round"/>
+    <line x1="48" y1="99" x2="138" y2="99" stroke="#c8b99e" stroke-width="2" stroke-linecap="round"/>
+    <!-- Left & right sleeves + hands holding bottom corners horizontally -->
+    <rect x="28" y="120" width="32" height="24" rx="8" fill="#4aa956" stroke="#3b2616" stroke-width="2"/>
+    <ellipse cx="48" cy="116" rx="14" ry="8" fill="#ffe1c4" stroke="#3b2616" stroke-width="1.8"/>
+    <rect x="130" y="120" width="32" height="24" rx="8" fill="#4aa956" stroke="#3b2616" stroke-width="2"/>
+    <ellipse cx="142" cy="116" rx="14" ry="8" fill="#ffe1c4" stroke="#3b2616" stroke-width="1.8"/>
+    <!-- CLIENT: horizontal card held from bottom-left and bottom-right with BOTH hands -->
+    <rect x="308" y="60" width="114" height="58" rx="7" fill="#ffffff" stroke="#3b2616" stroke-width="2.2"/>
+    <rect x="318" y="70" width="22" height="16" rx="3" fill="#d8e9fa"/>
+    <line x1="348" y1="76" x2="410" y2="76" stroke="#5a3d24" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="348" y1="86" x2="396" y2="86" stroke="#9e876d" stroke-width="2" stroke-linecap="round"/>
+    <line x1="318" y1="99" x2="408" y2="99" stroke="#c8b99e" stroke-width="2" stroke-linecap="round"/>
+    <rect x="298" y="120" width="32" height="24" rx="8" fill="#3b6ea5" stroke="#3b2616" stroke-width="2"/>
+    <ellipse cx="318" cy="116" rx="14" ry="8" fill="#ffe1c4" stroke="#3b2616" stroke-width="1.8"/>
+    <rect x="400" y="120" width="32" height="24" rx="8" fill="#3b6ea5" stroke="#3b2616" stroke-width="2"/>
+    <ellipse cx="412" cy="116" rx="14" ry="8" fill="#ffe1c4" stroke="#3b2616" stroke-width="1.8"/>
     <!-- Labels below -->
-    <text x="130" y="150" text-anchor="middle" font-size="11.5" font-weight="700" fill="#6b5642" font-family="sans-serif">YOUR CARD</text>
-    <text x="330" y="150" text-anchor="middle" font-size="11.5" font-weight="700" fill="#6b5642" font-family="sans-serif">CLIENT CARD</text>
+    <text x="95" y="160" text-anchor="middle" font-size="11.5" font-weight="700" fill="#6b5642" font-family="sans-serif">YOUR CARD</text>
+    <text x="365" y="160" text-anchor="middle" font-size="11.5" font-weight="700" fill="#6b5642" font-family="sans-serif">CLIENT CARD</text>
   </svg>`,
   meishi_order: `<svg viewBox="0 0 460 132" width="460" height="132" role="img" aria-label="Business card exchange scene diagram">
     <rect x="4" y="4" width="452" height="124" rx="14" fill="#fffdf8" stroke="#e8dcc2" stroke-width="2"/>

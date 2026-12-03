@@ -936,7 +936,7 @@ export const ASSET_VERSIONS: Readonly<Record<string, string>> = {
   "/img/hourensou/kimatsu/kuuki_meishi.webp": "bc25225b",
   "/img/hourensou/kimatsu/kuuki_nomikai.webp": "2367a92a",
   "/img/hourensou/kimatsu/kuuki_office.webp": "48cd3831",
-  "/img/hourensou/kimatsu/kuuki_seki.webp": "f2e39186",
+  "/img/hourensou/kimatsu/kuuki_seki.webp": "88baf647",
   "/img/hourensou/kimatsu/kuuki_shazai.webp": "c9573065",
   "/img/hourensou/kimatsu/renraku_bun.webp": "a08324ee",
   "/img/hourensou/kimatsu/renraku_case.webp": "418c299d",
