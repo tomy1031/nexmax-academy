@@ -20,7 +20,14 @@ import { LIVE_TALK_MODELS, LIVE_TEXT_MODELS, LIVE_TTS_MODELS } from "../../src/l
 import { SAMPLE_TEXT } from "../../src/lib/audio/live-tts";
 import { NARRATOR_INSTRUCTION } from "../../src/lib/audio/narrator";
 import { ASAKAI_TOOL } from "../../src/lib/meeting/asakai-judge";
-import { buildJudgePrompt, CARD_TOOL, JUDGE_TOOL, parseJudge } from "../../src/lib/meeting/judge";
+import {
+  buildJudgePrompt,
+  CARD_TOOL,
+  isKanaOnly,
+  JUDGE_TOOL,
+  kanjiOffenders,
+  parseJudge,
+} from "../../src/lib/meeting/judge";
 import { TALK_TOOL } from "../../src/lib/talkgame/judge";
 import { evalKey } from "./eval-key";
 
@@ -559,6 +566,123 @@ test.describe("Live の 先頭の モデル（鍵が あるときだけ）", () 
         turns.close(new Error("closed"));
         live.close();
       }
+    });
+  }
+
+  /*
+   * AIの みかた: ミーティングと 同じ 頼み（漢字の 言い直しまで）に 期限内に 答える
+   *
+   * 2026-12-03、要望 #830 の PR で、画面の 通し（judge.ai.spec.ts）だけが 4 で
+   * 「みかたが 返らない（reason=timeout）」に なった（3.8 の ころは 毎回 通って いた）。
+   * 上の 混ぜない 検査は 地名の 答えで、漢字の 言い直し（2回目の 頼み）が 起きない。
+   * 画面と 同じ 教材（会社の ほうこく ミーティングの 1問目）・同じ 答え
+   *（「2018年に できました。」）・同じ 言い直しの 手順で、**どこで 止まるか**を 残す。
+   * 画面は 問いごとに つなぎを 張り直すので、ここも 1回ごとに つなぎ直す。
+   */
+  for (const model of LIVE_TEXT_MODELS.slice(0, 3)) {
+    test(`AIの みかた: ${model} が ミーティングと 同じ 頼み（漢字の 言い直しまで）に 期限内に 答える`, async () => {
+      test.setTimeout(150_000);
+      const meeting = JSON.parse(
+        readFileSync(join(process.cwd(), "content/meetings/kaisha_houkoku_meeting.json"), "utf8"),
+      ) as {
+        host: { name: string };
+        judgePrompt?: string;
+        questions: { ask: string; hint: string; keywords: string[] }[];
+      };
+      const first = meeting.questions[0]!;
+      const context = {
+        ask: first.ask,
+        hint: first.hint,
+        keywords: first.keywords,
+        judgePrompt: meeting.judgePrompt ?? "",
+        hostName: meeting.host.name,
+        learnerName: "ソック",
+        utterance: "2018年に できました。",
+        attempt: 1,
+      };
+      const results: string[] = [];
+      let failed = 0;
+      for (let trial = 1; trial <= 3; trial += 1) {
+        const started = Date.now();
+        const timeline: string[] = [];
+        let session: Session | null = null;
+        const turns = createToolTurns({
+          send: (prompt) =>
+            session?.sendClientContent({
+              turns: [{ role: "user", parts: [{ text: prompt }] }],
+              turnComplete: true,
+            }),
+          respond: (calls) => session?.sendToolResponse(silentToolResponse(calls) as never),
+          makeError: (reason) => new Error(reason),
+          replyTimeoutMs: REPLY_TIMEOUT_MS,
+          drainTimeoutMs: DRAIN_TIMEOUT_MS,
+          quietMs: QUIET_MS,
+          onStale: (call, reason) =>
+            timeline.push(
+              `${Date.now() - started}ms 捨てた(${reason}:${String(call.args?.relevance)})`,
+            ),
+        });
+        const live = await openLive(
+          evalKey(),
+          model,
+          {
+            // 画面（judge-api.ts の openSession）と 同じ 設定（字幕も 付けない）
+            responseModalities: [Modality.AUDIO],
+            systemInstruction: JUDGE_SYSTEM,
+            tools: [JUDGE_TOOL] as never,
+            temperature: 0.4,
+          },
+          (message) => {
+            const at = `${Date.now() - started}ms`;
+            const calls = message.toolCall?.functionCalls ?? [];
+            if (calls.length > 0) {
+              timeline.push(
+                `${at} 呼び出し×${calls.length}(${calls.map((c) => String(c.args?.relevance)).join(",")})`,
+              );
+            }
+            const content = message.serverContent;
+            if (content?.modelTurn?.parts?.length && !timeline.at(-1)?.endsWith("声")) {
+              timeline.push(`${at} 声`);
+            }
+            if (content?.outputTranscription?.text) {
+              timeline.push(`${at} 字幕「${content.outputTranscription.text}」`);
+            }
+            if (content?.interrupted) timeline.push(`${at} 割り込み`);
+            if (content?.turnComplete) timeline.push(`${at} 言い終わり`);
+            turns.onMessage(message);
+          },
+        );
+        session = live.session;
+        let outcome = "";
+        try {
+          const raw = await turns.ask(buildJudgePrompt(context));
+          timeline.push(`${Date.now() - started}ms 1回目を 受け取った`);
+          let judge = parseJudge(raw, 1);
+          if (judge && !isKanaOnly(judge)) {
+            timeline.push(`漢字: ${kanjiOffenders(judge).join("・")}`);
+            judge = parseJudge(await turns.ask(buildJudgePrompt(context, true)), 1);
+            timeline.push(`${Date.now() - started}ms 言い直しを 受け取った`);
+          }
+          outcome = !judge
+            ? "形が ちがう"
+            : isKanaOnly(judge)
+              ? `ok ${judge.relevance}`
+              : "漢字が 残った";
+        } catch (error) {
+          failed += 1;
+          outcome = `止まった（${error instanceof Error ? error.message : String(error)}）`;
+        } finally {
+          // 遅れて 届く ものも 残す
+          await sleep(3_000);
+          turns.close(new Error("closed"));
+          live.close();
+        }
+        results.push(
+          `${trial}回目 ${outcome}: ${timeline.join(" / ")}・切断 ${live.closedWith() ?? "なし"}`,
+        );
+      }
+      for (const line of results) console.log(`[live-models] judge-meeting ${model} ${line}`);
+      expect(failed, results.join("\n")).toBe(0);
     });
   }
 
