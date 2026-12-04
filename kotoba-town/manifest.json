@@ -12486,9 +12486,9 @@
    "id": "ww/ja/mem_2_0",
    "who": "gando",
    "voice": "Charon",
-   "text": "騎士よ、お前の愛剣を打ち直したぞ。馬に跨ればランスに変わり、体力が満ちれば光の斬撃を放つ名剣だ。",
+   "text": "騎士よ、お前の愛剣を打ち直したぞ。うまに跨ればランスに変わり、体力が満ちれば光の斬撃を放つ名剣だ。",
    "style": "老鍛冶屋ガンド爺として、渋く温かみのある年配男性の声で頼もしく話してください。",
-   "hash": "16ffadcc9e"
+   "hash": "e531fc8f38"
   },
   {
    "id": "ww/en/mem_2_0",
@@ -12550,9 +12550,9 @@
    "id": "ww/ja/mem_3_1",
    "who": "aria",
    "voice": "Aoede",
-   "text": "湖に落ちた「風の心臓」は、邪悪な怪物じゃないの。砕けてひとりぼっちになり、苦しんで黒い霧を吐いているだけ。",
+   "text": "みずうみに落ちた「風の心臓」は、邪悪な怪物じゃないの。砕けてひとりぼっちになり、苦しんで黒い霧を吐いているだけ。",
    "style": "ファンタジー冒険の風の巫女アリアとして、澄んだ声で優しく芯を込めて自然に語ってください。",
-   "hash": "a53003dec2"
+   "hash": "a0b63a676a"
   },
   {
    "id": "ww/en/mem_3_1",
@@ -12662,25 +12662,25 @@
    "id": "ww/ja/mem_5_2",
    "who": "aria",
    "voice": "Aoede",
-   "text": "伝えてほしいの――『どうか自分を責めないで。四つの風を連れて、もう一度会いに来て』と。",
+   "text": "つたえてほしいの――「どうか自分を責めないで。四つの風を連れて、もう一度会いに来て」と。",
    "style": "ファンタジー冒険の風の巫女アリアとして、澄んだ声で優しく芯を込めて自然に語ってください。",
-   "hash": "f71792b188"
+   "hash": "0b3f943ff7"
   },
   {
    "id": "ww/en/mem_5_2",
    "who": "aria",
    "voice": "Aoede",
-   "text": "Tell them this: \"Please do not blame yourself. Bring the four winds back, and come see me once more.\"",
+   "text": "Tell them this: please do not blame yourself. Bring the four winds back, and come see me once more.",
    "style": "Speak as Aria, a gentle yet resolute wind maiden in a fantasy adventure. Natural, heartfelt, clear.",
-   "hash": "4ec16596f9"
+   "hash": "98104492e1"
   },
   {
    "id": "ww/ja/mem_6_0",
    "who": "aria",
    "voice": "Aoede",
-   "text": "……これが最後の記憶。あの日、暴走した光の刃から私を庇って、あなたはここで倒れたの。",
+   "text": "これが最後の記憶。あの日、暴走した光のやいばから私をかばって、あなたはここで倒れたの。",
    "style": "ファンタジー冒険の風の巫女アリアとして、澄んだ声で優しく芯を込めて自然に語ってください。",
-   "hash": "fb0c4c077e"
+   "hash": "27ed497cb4"
   },
   {
    "id": "ww/en/mem_6_0",
@@ -12694,9 +12694,9 @@
    "id": "ww/ja/mem_6_1",
    "who": "aria",
    "voice": "Aoede",
-   "text": "十年もの間、私は湖の中央で凪の心臓を抱きしめ続けてきたわ。あなたが目を覚まし、風を運んでくれると信じて。",
+   "text": "じゅうねんもの間、私はみずうみの中央で凪の心臓を抱きしめ続けてきたわ。あなたが目を覚まし、風を運んでくれると信じて。",
    "style": "ファンタジー冒険の風の巫女アリアとして、澄んだ声で優しく芯を込めて自然に語ってください。",
-   "hash": "4f1d714e92"
+   "hash": "75f7db3096"
   },
   {
    "id": "ww/en/mem_6_1",
@@ -12726,25 +12726,25 @@
    "id": "ww/ja/gando_mem_0",
    "who": "gando",
    "voice": "Charon",
-   "text": "……十年前の鍛冶場の記憶が戻ったのか。あの夜、お前とアリアを送り出したのを昨日のことのように覚えてるぞ。",
+   "text": "じゅうねん前の鍛冶場の記憶が戻ったのか。あの夜、お前とアリアを送り出したのを昨日のことのように覚えてるぞ。",
    "style": "老鍛冶屋ガンド爺として、渋く温かみのある年配男性の声で頼もしく話してください。",
-   "hash": "1764057c91"
+   "hash": "4c621fc41c"
   },
   {
    "id": "ww/ja/gando_mem_1",
    "who": "gando",
    "voice": "Charon",
-   "text": "お前の剣は馬に乗ればランスに変わり、体力が満タンなら光の斬撃を飛ばせる。",
+   "text": "お前の剣はうまに乗ればランスに変わり、体力が満タンなら光のざんげきを飛ばせる。",
    "style": "老鍛冶屋ガンド爺として、渋く温かみのある年配男性の声で頼もしく話してください。",
-   "hash": "c0ababb4f6"
+   "hash": "7e5abf5317"
   },
   {
    "id": "ww/ja/gando_mem_2",
    "who": "gando",
    "voice": "Charon",
-   "text": "光のかけらを持ってきたら、何度でも鍛え直してやるからな！",
+   "text": "光のかけらを持ってきたら、何度でもきたえ直してやるからな！",
    "style": "老鍛冶屋ガンド爺として、渋く温かみのある年配男性の声で頼もしく話してください。",
-   "hash": "7cd644e8ab"
+   "hash": "20cf9b0ada"
   },
   {
    "id": "ww/en/gando_mem_0",
@@ -12790,9 +12790,9 @@
    "id": "ww/ja/gando_first_2",
    "who": "gando",
    "voice": "Charon",
-   "text": "体力が満タンのときにトリガーを長押しすれば、蒼い光の斬撃波も放てる。いつでも鍛えに来いよ！",
+   "text": "体力が満タンのときにトリガーを長押しすれば、蒼い光の斬撃波も放てる。いつでもきたえに来いよ！",
    "style": "老鍛冶屋ガンド爺として、渋く温かみのある年配男性の声で頼もしく話してください。",
-   "hash": "e7a92e4a85"
+   "hash": "27914f6825"
   },
   {
    "id": "ww/en/gando_first_0",
@@ -12902,9 +12902,9 @@
    "id": "ww/ja/towa_mem1_0",
    "who": "towa",
    "voice": "Laomedeia",
-   "text": "……丘の光の柱で、十年前の約束を思い出したんだね。",
+   "text": "丘の光の柱で、じゅうねん前の約束を思い出したんだね。",
    "style": "アリアの妹トワとして、明るく真っ直ぐな若い女性の声で自然に話してください。",
-   "hash": "f73de5db13"
+   "hash": "11af4cee23"
   },
   {
    "id": "ww/ja/towa_mem1_1",
@@ -12950,17 +12950,17 @@
    "id": "ww/ja/towa_first_0",
    "who": "towa",
    "voice": "Laomedeia",
-   "text": "あっ……やっと目を覚ましたんだね！ 私はアリアの妹、トワだよ。ずっとこの日を待っていたの！",
+   "text": "あっ、やっと目を覚ましたんだね！ 私はアリアの妹、トワだよ。ずっとこの日を待っていたの！",
    "style": "アリアの妹トワとして、明るく真っ直ぐな若い女性の声で自然に話してください。",
-   "hash": "f7791d4b46"
+   "hash": "b3ac718008"
   },
   {
    "id": "ww/ja/towa_first_1",
    "who": "towa",
    "voice": "Laomedeia",
-   "text": "十年前、空の巨輪が砕けて風が止まった日、あなたは姉さんを庇って倒れたの。姉さんは今も湖の奥で黒い霧を抑え続けているわ。",
+   "text": "じゅうねん前、空の巨輪が砕けて風が止まった日、あなたは姉さんをかばって倒れたの。姉さんは今もみずうみの奥で黒い霧を抑え続けているわ。",
    "style": "アリアの妹トワとして、明るく真っ直ぐな若い女性の声で自然に話してください。",
-   "hash": "6c4846207f"
+   "hash": "9bc7ff4144"
   },
   {
    "id": "ww/ja/towa_first_2",
@@ -13061,50 +13061,50 @@
   {
    "id": "ww/ja/hana_first_0",
    "who": "hana",
-   "voice": "Achird",
+   "voice": "Kore",
    "text": "おかえりなさい、騎士様！ 宿屋「風見亭」のハナよ。十年もよく耐えて戻ってきてくれたわね。",
    "style": "宿屋の女将ハナとして、優しく包容力のある落ち着いた女性の声で話してください。",
-   "hash": "22fbddb77a"
+   "hash": "2edbfa7a37"
   },
   {
    "id": "ww/ja/hana_first_1",
    "who": "hana",
-   "voice": "Achird",
+   "voice": "Kore",
    "text": "焚き火のある村の中なら黒い魔物は入ってこないから安心して。",
    "style": "宿屋の女将ハナとして、優しく包容力のある落ち着いた女性の声で話してください。",
-   "hash": "5dc169cc51"
+   "hash": "4dc692ca56"
   },
   {
    "id": "ww/ja/hana_first_2",
    "who": "hana",
-   "voice": "Achird",
+   "voice": "Kore",
    "text": "さあ温かいスープをどうぞ。体力が満タンなら、剣から光の斬撃も放てるようになるわよ！",
    "style": "宿屋の女将ハナとして、優しく包容力のある落ち着いた女性の声で話してください。",
-   "hash": "50e94f57ab"
+   "hash": "8c7b8722fe"
   },
   {
    "id": "ww/en/hana_first_0",
    "who": "hana",
-   "voice": "Achird",
+   "voice": "Kore",
    "text": "Welcome back, Sir Knight! I am Hana of the Windhaven Inn. Ten long years—thank goodness you returned.",
    "style": "Speak as Hana, a warm and motherly village innkeeper.",
-   "hash": "0de8881b1d"
+   "hash": "b2c5ba3e65"
   },
   {
    "id": "ww/en/hana_first_1",
    "who": "hana",
-   "voice": "Achird",
+   "voice": "Kore",
    "text": "Shadow monsters cannot enter villages lit by bonfires, so you are always safe here.",
    "style": "Speak as Hana, a warm and motherly village innkeeper.",
-   "hash": "61b801e3dd"
+   "hash": "8484991317"
   },
   {
    "id": "ww/en/hana_first_2",
    "who": "hana",
-   "voice": "Achird",
+   "voice": "Kore",
    "text": "Have some warm soup to fill your hearts—at full health, your sword unleashes a beam of light!",
    "style": "Speak as Hana, a warm and motherly village innkeeper.",
-   "hash": "c91d5b470a"
+   "hash": "d72fac22cb"
   },
   {
    "id": "ww/ja/kuro_first_0",
@@ -13118,9 +13118,9 @@
    "id": "ww/ja/kuro_first_1",
    "who": "kuro",
    "voice": "Orus",
-   "text": "Yボタン（PCはTab）で時間を止めて装備ボックスを開き、レーザービームで右手・左手の装備を選べるぞ。",
+   "text": "ワイボタン、ピーシーはタブで時間を止めて装備ボックスを開き、レーザービームで右手・左手の装備を選べるぞ。",
    "style": "村の衛兵隊長クロとして、頼もしく落ち着いた低い男性の声で話してください。",
-   "hash": "85f6d4b12c"
+   "hash": "551b714ed6"
   },
   {
    "id": "ww/ja/kuro_first_2",
@@ -13206,9 +13206,9 @@
    "id": "ww/ja/sera_first_0",
    "who": "sera",
    "voice": "Sulafat",
-   "text": "木漏れ日の集落へようこそ、蒼風の騎士様。私は森を守っているセラです。",
+   "text": "こもれびの集落へようこそ、蒼風の騎士様。私は森を守っているセラです。",
    "style": "森の守り手セラとして、静かで凛とした穏やかな女性の声で話してください。",
-   "hash": "b7a8939fe7"
+   "hash": "899840a793"
   },
   {
    "id": "ww/ja/sera_first_1",
@@ -13294,9 +13294,9 @@
    "id": "ww/ja/ruka_first_1",
    "who": "ruka",
    "voice": "Alnilam",
-   "text": "宿のそばに元気な馬がいるから自由に乗ってくれ。馬上なら剣がランスになって突撃できるぞ！",
+   "text": "宿のそばに元気な馬がいるから自由に乗ってくれ。ばじょうなら剣がランスになって突撃できるぞ！",
    "style": "隊商長ルカとして、快活で豪快な男性の声で話してください。",
-   "hash": "f10d32b393"
+   "hash": "e97c6378cd"
   },
   {
    "id": "ww/en/ruka_first_0",
@@ -13326,9 +13326,9 @@
    "id": "ww/ja/doran_first_1",
    "who": "doran",
    "voice": "Schedar",
-   "text": "かつて空に輝いた「蒼天の環」が砕けた十年前から、島は黒い霧に閉ざされておる。",
+   "text": "かつて空に輝いた「蒼天の環」が砕けたじゅうねん前から、島は黒い霧にとざされておる。",
    "style": "歴史を語る老人ドランとして、重厚で落ち着いた語り口で話してください。",
-   "hash": "12cc40a875"
+   "hash": "3b9db9cd1e"
   },
   {
    "id": "ww/ja/doran_first_2",
@@ -13462,9 +13462,9 @@
    "id": "ww/ja/toto_first_0",
    "who": "toto",
    "voice": "Umbriel",
-   "text": "やあ騎士様、港の釣り人トトだよ。十年もの間、この桟橋から湖の小島を見守り続けてきたのさ。",
+   "text": "やあ騎士様、港の釣り人トトだよ。じゅうねんもの間、この桟橋からみずうみの小島を見守り続けてきたのさ。",
    "style": "港の老釣り人トトとして、のんびり温かみのある年配男性の声で話してください。",
-   "hash": "6b3d0811a7"
+   "hash": "241ee4519e"
   },
   {
    "id": "ww/ja/toto_first_1",
