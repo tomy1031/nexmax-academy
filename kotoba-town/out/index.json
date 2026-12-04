@@ -9373,11 +9373,11 @@
   "ratio": 1
  },
  "ww/ja/mem_2_0": {
-  "hash": "16ffadcc9e",
-  "seconds": 10.679625,
+  "hash": "e531fc8f38",
+  "seconds": 12.049958,
   "model": "gemini-3.8-live",
-  "transcript": "騎士よ、お前の愛犬を打ち直したぞ。 無間に跨がれば、ランスに代わり、 体力が満ちれば、光の斬撃を放つ名剣だ。",
-  "ratio": 0.891
+  "transcript": "騎士 よ 、 お前 の 愛犬 を 打ち直し た ぞ 。 馬 に またがれ ば 、 ランス に 変わり 、 体力 が 道 で ば 、 光 の 斬撃 を 放つ 名犬 だ 。",
+  "ratio": 0.822
  },
  "ww/en/mem_2_0": {
   "hash": "c9d21dac6a",
@@ -9429,11 +9429,11 @@
   "ratio": 0.949
  },
  "ww/ja/mem_3_1": {
-  "hash": "a53003dec2",
-  "seconds": 11.104167,
+  "hash": "a0b63a676a",
+  "seconds": 10.30475,
   "model": "gemini-3.8-live",
-  "transcript": "こみず に 落ち た 風 の 心臓 は 、 じゃあく な 怪物 じゃ ない の ? くだけ て 1人ぼっち に なり 苦しん で 黒い 霧 を 吐い て いる だけ 。",
-  "ratio": 0.784
+  "transcript": "湖 に 落ち た 風 の 心臓 は 、 じゃあ - く な 怪物 じゃ ない の 。 砕け て 1人ぼっち に なり 、 苦しん で 黒い 霧 を 吐い て いる だけ 。",
+  "ratio": 0.82
  },
  "ww/en/mem_3_1": {
   "hash": "2d5e9f7922",
@@ -9527,25 +9527,25 @@
   "ratio": 0.988
  },
  "ww/ja/mem_5_2": {
-  "hash": "f71792b188",
-  "seconds": 8.192583,
+  "hash": "0b3f943ff7",
+  "seconds": 9.601958,
   "model": "gemini-3.8-live",
-  "transcript": "届けて 欲しい の どう か 自分 を 攻め ない で 4 つ の 風 を 連れ て もう 1度 会い に 来 て と",
-  "ratio": 0.789
+  "transcript": " つたえてほしいの 「どうか自分を責めないで。四つの風を連れて、もう一度会いに来て」と。",
+  "ratio": 0.949
  },
  "ww/en/mem_5_2": {
-  "hash": "4ec16596f9",
-  "seconds": 6.344,
+  "hash": "98104492e1",
+  "seconds": 7.118208,
   "model": "gemini-3.8-live",
-  "transcript": " Please do not blame yourself. Bring the four winds back, and come see me once more.",
-  "ratio": 0.844
+  "transcript": "Tell them this: Please do not blame yourself. Bring the four winds back and come see me once more.",
+  "ratio": 1
  },
  "ww/ja/mem_6_0": {
-  "hash": "fb0c4c077e",
-  "seconds": 9.80425,
+  "hash": "27ed497cb4",
+  "seconds": 9.049958,
   "model": "gemini-3.8-live",
-  "transcript": "これが最後の記憶\nあの日\n暴走した光の波から私を庇って\nあなたはここで倒れたの",
-  "ratio": 0.972
+  "transcript": "これが最後の記憶。あの日、暴走した光のやいばから私をかばって、あなたはここで倒れたの。",
+  "ratio": 1
  },
  "ww/en/mem_6_0": {
   "hash": "0bf5fb9a9a",
@@ -9555,11 +9555,11 @@
   "ratio": 0.978
  },
  "ww/ja/mem_6_1": {
-  "hash": "4f1d714e92",
-  "seconds": 11.779417,
+  "hash": "75f7db3096",
+  "seconds": 12.741083,
   "model": "gemini-3.8-live",
-  "transcript": "とうとうの 間 だ 。 私 は 湖 の 中央 で 凪 の 心臓 を 抱きしめ 続け て き た わ 。 あなた が 目 を 覚まし 風 を 運ん で くれる と 信じ て 。",
-  "ratio": 0.9
+  "transcript": "10年 も の あい だ 私 は 湖 の 中央 で 渚 の 心臓 を 抱きしめ 続け て き た わ あなた が 目 を 覚まし 風 を 運ん で くれる と 信じ て",
+  "ratio": 0.796
  },
  "ww/en/mem_6_1": {
   "hash": "bec4fc7056",
@@ -9583,25 +9583,25 @@
   "ratio": 0.934
  },
  "ww/ja/gando_mem_0": {
-  "hash": "1764057c91",
-  "seconds": 8.985208,
+  "hash": "4c621fc41c",
+  "seconds": 9.748,
   "model": "gemini-3.8-live",
-  "transcript": "ずいぶん 前 の 梶場 の 記憶 が 戻っ た の か 。 あの 夜 お前 と アリア を 送り出し た の を 昨日 の こと の よう に 覚え てる ぞ 。",
-  "ratio": 0.896
+  "transcript": "10 年 前 の 梶原 の 記憶 が 戻っ た の か 。 あの 夜 お前 と アリア を 送り出し た の を 昨日 の こと の よう に 覚え てる ぞ 。",
+  "ratio": 0.84
  },
  "ww/ja/gando_mem_1": {
-  "hash": "c0ababb4f6",
-  "seconds": 7.339375,
+  "hash": "7e5abf5317",
+  "seconds": 8.213458,
   "model": "gemini-3.8-live",
-  "transcript": "お前 の 剣 は 馬 に 乗れ ば ランス に 変わり 体力 が 満タン なら 光 の 下撃 を 飛ばせる 。",
-  "ratio": 0.971
+  "transcript": "お前の剣はうまに乗ればランスに変わり、体力が満タンなら光のざんげきを飛ばせる。",
+  "ratio": 1
  },
  "ww/ja/gando_mem_2": {
-  "hash": "7cd644e8ab",
-  "seconds": 6.091,
+  "hash": "20cf9b0ada",
+  "seconds": 4.3625,
   "model": "gemini-3.8-live",
-  "transcript": "光 の かけら を 持っ て き たら 何 度 で も 高え 直し て やる から な 。",
-  "ratio": 0.962
+  "transcript": "光のかけらを持ってきたら、何度でもきたえ直してやるからな！",
+  "ratio": 1
  },
  "ww/en/gando_mem_0": {
   "hash": "732150ccef",
@@ -9639,11 +9639,11 @@
   "ratio": 0.977
  },
  "ww/ja/gando_first_2": {
-  "hash": "e7a92e4a85",
-  "seconds": 7.997375,
+  "hash": "27914f6825",
+  "seconds": 8.9445,
   "model": "gemini-3.8-live",
-  "transcript": "体力 が 満タン の 時 に トリガー を 長押し すれ ば 、 青い 光 の 残撃 波 も 放てる 。 いつ で も 機体 に 来い よ 。",
-  "ratio": 0.854
+  "transcript": "体力 が 満タン の とき に トリガー を 長 押し すれ ば 青い 光 の 斬撃 波 も 放てる 。 いつ で も 機体 に 来い よ 。",
+  "ratio": 0.905
  },
  "ww/en/gando_first_0": {
   "hash": "be98c06556",
@@ -9737,10 +9737,10 @@
   "ratio": 1
  },
  "ww/ja/towa_mem1_0": {
-  "hash": "f73de5db13",
-  "seconds": 6.278875,
+  "hash": "11af4cee23",
+  "seconds": 4.79175,
   "model": "gemini-3.8-live",
-  "transcript": "そら 。 岡 の 光 の 柱 で 10 年 前 の 約束 を 思い出し た ん だ ね 。",
+  "transcript": "丘 の 光 の 柱 で 10 年 前 の 約束 を 思い出し た ん だ ね 。",
   "ratio": 0.792
  },
  "ww/ja/towa_mem1_1": {
@@ -9779,18 +9779,18 @@
   "ratio": 1
  },
  "ww/ja/towa_first_0": {
-  "hash": "f7791d4b46",
-  "seconds": 8.318125,
+  "hash": "b3ac718008",
+  "seconds": 7.697833,
   "model": "gemini-3.8-live",
-  "transcript": "あっ とやっと目を覚ましたんだね。私はアリアの妹とわだよ。ずっとこの日を待っていたの。",
-  "ratio": 0.923
+  "transcript": "やっ と 目 を 覚まし た ん だ ね 。 私 は アリア の 妹 トワ だ よ 。 ずっと この 日 を 待っ て い た の 。",
+  "ratio": 0.947
  },
  "ww/ja/towa_first_1": {
-  "hash": "6c4846207f",
-  "seconds": 11.986167,
+  "hash": "9bc7ff4144",
+  "seconds": 13.256,
   "model": "gemini-3.8-live",
-  "transcript": "10 年 前 空 の 巨神 が 砕け て 風 が 止まっ た 日 、 あなた は 姉さん を 逆っ て 倒れ た の 。 姉さん は 今 も 水 の 奥 で 黒い 霧 を 抑え 続け て いる わ 。",
-  "ratio": 0.911
+  "transcript": "10 年 前 空 の 巨神 が 砕け て 風 が 止まっ た 日 あなた は 姉さん を かばっ て 倒れ た の 。 姉さん は 今 も 湖 の 奥 で 黒い 霧 を 抑え 続け て いる わ 。",
+  "ratio": 0.839
  },
  "ww/ja/towa_first_2": {
   "hash": "7ea06d3ac7",
@@ -9877,45 +9877,45 @@
   "ratio": 1
  },
  "ww/ja/hana_first_0": {
-  "hash": "22fbddb77a",
-  "seconds": 8.391167,
+  "hash": "2edbfa7a37",
+  "seconds": 8.713958,
   "model": "gemini-3.8-live",
-  "transcript": " おかえりなさい、騎士様! 宿屋「風見亭」のハナよ。十年もよく耐えて戻ってきてくれたわね。",
-  "ratio": 1
+  "transcript": "おかえりなさい騎士様宿屋風見亭の花よ10年もよく耐えて戻ってきてくれたわね",
+  "ratio": 0.919
  },
  "ww/ja/hana_first_1": {
-  "hash": "5dc169cc51",
-  "seconds": 4.565833,
+  "hash": "4dc692ca56",
+  "seconds": 4.914583,
   "model": "gemini-3.8-live",
-  "transcript": "焚き火のある村の中なら黒い魔物は入ってこないから安心し て 。",
+  "transcript": " 焚き火のある村の中なら黒い魔物は入ってこないから安心して。",
   "ratio": 1
  },
  "ww/ja/hana_first_2": {
-  "hash": "50e94f57ab",
-  "seconds": 7.596708,
-  "model": "gemini-3.8-live",
-  "transcript": "さあ 、 温かい スープ を どうぞ 。 体力 が 満たん なら 剣 から 光 の 斬撃 も 放てる よう に なる わ よ 。",
-  "ratio": 0.946
+  "hash": "8c7b8722fe",
+  "seconds": 8.560083,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "さあ、温かいスープをどうぞ。体力が満タンなら、剣から光の斬撃も放てるようになるわよ!",
+  "ratio": 1
  },
  "ww/en/hana_first_0": {
-  "hash": "0de8881b1d",
-  "seconds": 7.866208,
+  "hash": "b2c5ba3e65",
+  "seconds": 8.851042,
   "model": "gemini-3.8-live",
   "transcript": " Welcome back, Sir Knight! I am Hana of the Windhaven Inn. Ten long years—thank goodness you returned.",
   "ratio": 1
  },
  "ww/en/hana_first_1": {
-  "hash": "61b801e3dd",
-  "seconds": 6.710292,
+  "hash": "8484991317",
+  "seconds": 7.034375,
   "model": "gemini-3.8-live",
-  "transcript": "Shadow monsters cannot enter villages lit by bonfires, so you are always safe here.",
+  "transcript": " Shadow monsters cannot enter villages lit by bonfires, so you are always safe here.",
   "ratio": 1
  },
  "ww/en/hana_first_2": {
-  "hash": "c91d5b470a",
-  "seconds": 7.586083,
+  "hash": "d72fac22cb",
+  "seconds": 7.391375,
   "model": "gemini-3.8-live",
-  "transcript": "have some warm soup to fill your hearts. At full health your sword unleashes a beam of light.",
+  "transcript": "have some warm soup to fill your hearts. At full health, your sword unleashes a beam of light.",
   "ratio": 1
  },
  "ww/ja/kuro_first_0": {
@@ -9926,10 +9926,10 @@
   "ratio": 0.889
  },
  "ww/ja/kuro_first_1": {
-  "hash": "85f6d4b12c",
-  "seconds": 9.092708,
+  "hash": "551b714ed6",
+  "seconds": 9.538375,
   "model": "gemini-3.8-live",
-  "transcript": "要求 ボタン PC は タブ で 時間 を 止め て 装備 ボックス を 開き レーザー ビーム で 右手 左手 の 装備 を 選べる ぞ 。",
+  "transcript": "Y ボタン 、 PC は タブ で 時間 を 止め て 装備 ボックス を 開き 、 レーザー ビーム で 右手 左手 の 装備 を 選べる ぞ 。",
   "ratio": 0.907
  },
  "ww/ja/kuro_first_2": {
@@ -10003,11 +10003,11 @@
   "ratio": 1
  },
  "ww/ja/sera_first_0": {
-  "hash": "b7a8939fe7",
-  "seconds": 7.724792,
+  "hash": "899840a793",
+  "seconds": 6.84775,
   "model": "gemini-3.8-live",
-  "transcript": "モロビビ の 集落 へ ようこそ 。 草原 の 騎士 様 。 私 は 森 を 守っ て いる セラ です 。",
-  "ratio": 0.806
+  "transcript": "こもれびの集落 へ ようこそ。 送風の 騎士 様。 私 は 森 を 守っ て いる せら です。",
+  "ratio": 0.903
  },
  "ww/ja/sera_first_1": {
   "hash": "0634821d1a",
@@ -10080,11 +10080,11 @@
   "ratio": 1
  },
  "ww/ja/ruka_first_1": {
-  "hash": "f10d32b393",
-  "seconds": 7.444958,
+  "hash": "e97c6378cd",
+  "seconds": 7.520708,
   "model": "gemini-3.8-live",
-  "transcript": "宿 の そば に 元気 な 馬 が いる から 、 自由 に 乗っ て くれ 。 魔女 なら 剣 が ランス に なっ て 突撃 できる ぞ 。",
-  "ratio": 0.951
+  "transcript": "宿のそばに元気な馬がいるから自由に乗ってくれ。馬乗なら剣がランスになって突撃できるぞ！",
+  "ratio": 0.907
  },
  "ww/en/ruka_first_0": {
   "hash": "8765f85b77",
@@ -10108,11 +10108,11 @@
   "ratio": 1
  },
  "ww/ja/doran_first_1": {
-  "hash": "12cc40a875",
-  "seconds": 8.411708,
+  "hash": "3b9db9cd1e",
+  "seconds": 8.794792,
   "model": "gemini-3.8-live",
-  "transcript": "かつて 、 空 に 輝い た 蒼天 の 和 が 砕け た 10 年 前 から 島 は 黒い 霧 に 包ま れ て おる 。",
-  "ratio": 0.853
+  "transcript": "かつて 空 に 輝い た 蒼天 の 環 が 砕け た 10 年 前 から 島 は 黒い 霧 に 閉ざさ れ て おる 。",
+  "ratio": 0.838
  },
  "ww/ja/doran_first_2": {
   "hash": "d7c1ec0129",
@@ -10227,10 +10227,10 @@
   "ratio": 1
  },
  "ww/ja/toto_first_0": {
-  "hash": "6b3d0811a7",
-  "seconds": 9.457958,
+  "hash": "241ee4519e",
+  "seconds": 9.674958,
   "model": "gemini-3.8-live",
-  "transcript": "やあ騎士様、港の釣り人トトだよ。十年もの間、この桟橋から湖の小島を見守り続けてきたのさ。",
+  "transcript": "やあ騎士様、港の釣り人トトだよ。じゅうねんもの間、この桟橋からみずうみの小島を見守り続けてきたのさ。",
   "ratio": 1
  },
  "ww/ja/toto_first_1": {
