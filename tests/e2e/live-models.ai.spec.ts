@@ -1,14 +1,33 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import { GoogleGenAI, Modality, type LiveConnectConfig, type Session } from "@google/genai";
+import {
+  GoogleGenAI,
+  Modality,
+  type LiveConnectConfig,
+  type LiveServerMessage,
+  type Session,
+} from "@google/genai";
 import { expect, test } from "@playwright/test";
-import { JUDGE_SYSTEM } from "../../src/components/meeting/judge-api";
+import {
+  DRAIN_TIMEOUT_MS,
+  JUDGE_SYSTEM,
+  QUIET_MS,
+  REPLY_TIMEOUT_MS,
+} from "../../src/components/meeting/judge-api";
 import { createLiveToken } from "../../src/lib/ai/live-token";
+import { createToolTurns, silentToolResponse } from "../../src/lib/ai/live-tool-turns";
 import { LIVE_TALK_MODELS, LIVE_TEXT_MODELS, LIVE_TTS_MODELS } from "../../src/lib/ai/models";
 import { SAMPLE_TEXT } from "../../src/lib/audio/live-tts";
 import { NARRATOR_INSTRUCTION } from "../../src/lib/audio/narrator";
 import { ASAKAI_TOOL } from "../../src/lib/meeting/asakai-judge";
-import { buildJudgePrompt, CARD_TOOL, JUDGE_TOOL, parseJudge } from "../../src/lib/meeting/judge";
+import {
+  buildJudgePrompt,
+  CARD_TOOL,
+  isKanaOnly,
+  JUDGE_TOOL,
+  kanjiOffenders,
+  parseJudge,
+} from "../../src/lib/meeting/judge";
 import { TALK_TOOL } from "../../src/lib/talkgame/judge";
 import { evalKey } from "./eval-key";
 
@@ -27,7 +46,8 @@ import { evalKey } from "./eval-key";
  *
  * - ミーティング・対話ゲームの 声 … `use-live-voice.ts`（押して 話す・自動の 区切りを 切る）
  * - たいわ（要件定義 など） ……… `use-live-session.ts`（押して 話す・書いて 送る。2026-09-16 から 🎤 が オンの あいだだけ）
- * - AIの みかた ……………………… `judge-api.ts`（道具で 見かたを 返させる・つなぎを 使い回す）
+ * - AIの みかた ……………………… `judge-api.ts`（道具で 見かたを 返させる・つなぎを 使い回す。
+ *   頼みと 答えの 結びつけは `live-tool-turns.ts` を そのまま 使う）
  * - 音声づくり ……………………… `live-tts.ts`（書いて ある とおりに 読む）
  *
  * 鍵は 学習者と 同じく **短命トークンに 替えて** 使う（作れない 鍵の ときだけ 鍵で 直接）。
@@ -85,7 +105,13 @@ interface Live {
 
 const sleep = (ms: number) => new Promise((wait) => setTimeout(wait, ms));
 
-async function openLive(key: string, model: string, config: LiveConnectConfig): Promise<Live> {
+async function openLive(
+  key: string,
+  model: string,
+  config: LiveConnectConfig,
+  /** 届いた ものを そのまま 見たい とき（AIの みかたの 守りに 渡す）。 */
+  listen?: (message: LiveServerMessage) => void,
+): Promise<Live> {
   const minted = await createLiveToken({ apiKey: key });
   const canUseKey =
     !minted.ok && (minted.reason === "tokenRejected" || minted.reason === "invalidRequest");
@@ -108,6 +134,7 @@ async function openLive(key: string, model: string, config: LiveConnectConfig): 
     config,
     callbacks: {
       onmessage: (message) => {
+        listen?.(message);
         const content = message.serverContent;
         for (const part of content?.modelTurn?.parts ?? []) {
           if (!part.inlineData?.data) continue;
@@ -424,76 +451,240 @@ test.describe("Live の 先頭の モデル（鍵が あるときだけ）", () 
     });
   }
 
-  test(`AIの みかた: ${LIVE_TEXT_MODELS[0]} が 同じ つなぎで 2回 頼んでも 答えを 混ぜない`, async () => {
-    const model = LIVE_TEXT_MODELS[0];
-    const live = await openLive(evalKey(), model, {
-      responseModalities: [Modality.AUDIO],
-      systemInstruction: JUDGE_SYSTEM,
-      tools: [JUDGE_TOOL] as never,
-      temperature: 0.4,
-    });
-    const ask = (utterance: string) =>
-      live.session.sendClientContent({
-        turns: [
-          {
-            role: "user",
-            parts: [
-              {
-                text: buildJudgePrompt({
-                  ask: "しゅっしんは どこですか。",
-                  hint: "わたしは ◯◯から きました。",
-                  keywords: [],
-                  judgePrompt: "",
-                  hostName: "ヘンディ",
-                  learnerName: "ソック",
-                  utterance,
-                  attempt: 1,
-                }),
-              },
-            ],
-          },
-        ],
-        turnComplete: true,
+  /*
+   * AIの みかた: 同じ つなぎで 続けて 2回 頼んでも 答えを 混ぜない
+   *
+   * 2026-12-03、4 は **空の 返事の あとに 同じ 見かたを もう 一度 送って きた**（3回中1回）。
+   * 画面は 同じ つなぎで 続けて 頼む（カード・朝礼・漢字の 言い直し）ので、その 2回目を
+   * 次の 答えに すると 前の 答えの 判定が 学生に 出る。そこで 画面には 古い 呼び出しを
+   * 捨てる 守り（`src/lib/ai/live-tool-turns.ts`）を 入れた。ここでは **画面と 同じ 守りを
+   * 通して**、本物の モデルで 混ざらない ことを 見る。
+   *
+   * 前は「空の 返事の あとに もう 一度 呼ばれたら 失敗」だった。守りが 入ったので、
+   * よけいな 呼び出しは 失敗に せず 記録に 残し、失敗の 条件は「2回目の 判定に 1回目の
+   * 判定が 混ざる」に した。4 だけで なく 控えの 3.8・3.1 でも 見る。
+   * この 書き換えは tomy さんの 了承ずみ（2026-12-03「書き換えてよい」・要望 #830）。
+   */
+  for (const model of LIVE_TEXT_MODELS.slice(0, 3)) {
+    test(`AIの みかた: ${model} が 同じ つなぎで 続けて 頼んでも 答えを 混ぜない`, async () => {
+      const started = Date.now();
+      /** 届いた 順（呼び出し・声・言い終わり）。4 の 二重の 呼び出しが どこで 来るかを 残す。 */
+      const timeline: string[] = [];
+      const stale: string[] = [];
+      let session: Session | null = null;
+      // 画面（judge-api.ts の openSession）と 同じ 守り・同じ 空の 返事・同じ 上限
+      const turns = createToolTurns({
+        send: (prompt) =>
+          session?.sendClientContent({
+            turns: [{ role: "user", parts: [{ text: prompt }] }],
+            turnComplete: true,
+          }),
+        respond: (calls) => session?.sendToolResponse(silentToolResponse(calls) as never),
+        makeError: (reason) => new Error(`AIの みかたの 頼みが 終わらない（${reason}）`),
+        replyTimeoutMs: REPLY_TIMEOUT_MS,
+        drainTimeoutMs: DRAIN_TIMEOUT_MS,
+        quietMs: QUIET_MS,
+        onStale: (call, reason) => stale.push(`${reason}:${String(call.args?.relevance)}`),
       });
-    /** 画面の 実装と 同じく、受け取ったら すぐ 空の 返事を 返す。 */
-    const answerTool = (call: ToolCall) =>
-      live.session.sendToolResponse({
-        functionResponses: [{ id: call.id, name: call.name, response: { ok: true } }],
-      });
-
-    try {
-      ask("わたしは プノンペンから きました。");
-      await waitFor(live, "1回目の 道具の 呼び出し", () => live.toolCalls().length > 0);
-      const first = live.toolCalls()[0]!;
-      answerTool(first);
-      /*
-       * 3.8 は 道具の 呼び出しが **非同期（NON_BLOCKING）が 既定**。空の 返事の あとに
-       * もう 1回 呼ばれると、画面は それを つぎの 答えの 見かたと 取りちがえる。
-       * 少し 待って、よけいな 呼び出しが 来ない ことを 見る（検収 2026-09-16 の 指摘）。
-       */
-      await sleep(6_000);
-      const extra = live.toolCalls().length - 1;
-      console.log(
-        `[live-models] judge ${model} 1回目 → ${JSON.stringify(first.args)}（よけい ${extra}）`,
+      const live = await openLive(
+        evalKey(),
+        model,
+        {
+          responseModalities: [Modality.AUDIO],
+          systemInstruction: JUDGE_SYSTEM,
+          tools: [JUDGE_TOOL] as never,
+          temperature: 0.4,
+        },
+        (message) => {
+          const at = `${Date.now() - started}ms`;
+          const calls = message.toolCall?.functionCalls ?? [];
+          if (calls.length > 0) timeline.push(`${at} 呼び出し×${calls.length}`);
+          if (message.serverContent?.modelTurn?.parts?.length && !timeline.at(-1)?.endsWith("声")) {
+            timeline.push(`${at} 声`);
+          }
+          if (message.serverContent?.turnComplete) timeline.push(`${at} 言い終わり`);
+          turns.onMessage(message);
+        },
       );
-      expect(first.name).toBe("nihongo_no_mikata");
-      expect(parseJudge(first.args, 1), "見かたの 形が 受け口（zod）を 通らない").not.toBeNull();
-      expect(extra, "空の 返事の あとに 道具が もう 一度 呼ばれた").toBe(0);
+      session = live.session;
+      const prompt = (utterance: string) =>
+        buildJudgePrompt({
+          ask: "しゅっしんは どこですか。",
+          hint: "わたしは ◯◯から きました。",
+          keywords: [],
+          judgePrompt: "",
+          hostName: "ヘンディ",
+          learnerName: "ソック",
+          utterance,
+          attempt: 1,
+        });
 
-      // 2回目（同じ つなぎ・かみ合わない 答え）は 2回目の 見かたが 返る
-      live.reset();
-      ask("うるさいです。");
-      await waitFor(live, "2回目の 道具の 呼び出し", () => live.toolCalls().length > 0);
-      const second = live.toolCalls()[0]!;
-      answerTool(second);
-      console.log(`[live-models] judge ${model} 2回目 → ${JSON.stringify(second.args)}`);
-      expect(parseJudge(second.args, 1)).not.toBeNull();
-      expect(first.args?.relevance).toBe("onTopic");
-      expect(second.args?.relevance, "2回目に 1回目の 見かたが 返った").not.toBe("onTopic");
-    } finally {
-      live.close();
-    }
-  });
+      try {
+        /*
+         * かみ合う 答えと かみ合わない 答えを 交互に、**受け取って すぐ 次を** 頼む
+         *（漢字の 言い直しと 同じ 間合い。言い終わりと 静かな 間は 守りが 待つ）。
+         * 4 の 二重の 呼び出しは 3回に 1回 ほど なので、1往復だけでは 来ないまま 通って
+         * しまう（2026-12-03 の 別の AI による チェックの 指摘）。同じ つなぎで 3往復 する。
+         * 前の 答えが 次の 答えに なると、onTopic と offTopic が 入れかわって 見える。
+         */
+        const rounds = [
+          { utterance: "わたしは プノンペンから きました。", onTopic: true },
+          { utterance: "うるさいです。", onTopic: false },
+          { utterance: "わたしは シェムリアップから きました。", onTopic: true },
+          { utterance: "きょうは あめです。", onTopic: false },
+          { utterance: "わたしは バッタンバンから きました。", onTopic: true },
+          { utterance: "ねこが すきです。", onTopic: false },
+        ];
+        const answers: Record<string, unknown>[] = [];
+        for (const [index, round] of rounds.entries()) {
+          answers.push(await turns.ask(prompt(round.utterance)));
+          timeline.push(`${Date.now() - started}ms ${index + 1}回目を 受け取った`);
+        }
+        // 遅れて 届く 呼び出しも 記録に 残す（前は ここで 6秒 待って 数えて いた）
+        await sleep(6_000);
+        for (const [index, answer] of answers.entries()) {
+          console.log(`[live-models] judge ${model} ${index + 1}回目 → ${JSON.stringify(answer)}`);
+        }
+        console.log(
+          `[live-models] judge ${model} 流れ: ${timeline.join(" / ")}・捨てた 呼び出し ${stale.length}（${stale.join(", ") || "なし"}）`,
+        );
+        for (const [index, round] of rounds.entries()) {
+          const answer = answers[index]!;
+          expect(
+            parseJudge(answer, 1),
+            `${index + 1}回目の 見かたの 形が 受け口（zod）を 通らない`,
+          ).not.toBeNull();
+          if (round.onTopic) {
+            expect(answer.relevance, `${index + 1}回目に 前の 見かたが 返った`).toBe("onTopic");
+          } else {
+            expect(answer.relevance, `${index + 1}回目に 前の 見かたが 返った`).not.toBe("onTopic");
+          }
+        }
+        // 空の 返事（SILENT）の 形を 断られて いない
+        expect(live.closedWith(), "空の 返事の 形を 断られた").toBeNull();
+      } finally {
+        turns.close(new Error("closed"));
+        live.close();
+      }
+    });
+  }
+
+  /*
+   * AIの みかた: ミーティングと 同じ 頼み（漢字の 言い直しまで）に 期限内に 答える
+   *
+   * 2026-12-03、要望 #830 の PR で、画面の 通し（judge.ai.spec.ts）だけが 4 で
+   * 「みかたが 返らない（reason=timeout）」に なった（3.8 の ころは 毎回 通って いた）。
+   * 上の 混ぜない 検査は 地名の 答えで、漢字の 言い直し（2回目の 頼み）が 起きない。
+   * 画面と 同じ 教材（会社の ほうこく ミーティングの 1問目）・同じ 答え
+   *（「2018年に できました。」）・同じ 言い直しの 手順で、**どこで 止まるか**を 残す。
+   * 画面は 問いごとに つなぎを 張り直すので、ここも 1回ごとに つなぎ直す。
+   */
+  for (const model of LIVE_TEXT_MODELS.slice(0, 3)) {
+    test(`AIの みかた: ${model} が ミーティングと 同じ 頼み（漢字の 言い直しまで）に 期限内に 答える`, async () => {
+      test.setTimeout(150_000);
+      const meeting = JSON.parse(
+        readFileSync(join(process.cwd(), "content/meetings/kaisha_houkoku_meeting.json"), "utf8"),
+      ) as {
+        host: { name: string };
+        judgePrompt?: string;
+        questions: { ask: string; hint: string; keywords: string[] }[];
+      };
+      const first = meeting.questions[0]!;
+      const context = {
+        ask: first.ask,
+        hint: first.hint,
+        keywords: first.keywords,
+        judgePrompt: meeting.judgePrompt ?? "",
+        hostName: meeting.host.name,
+        learnerName: "ソック",
+        utterance: "2018年に できました。",
+        attempt: 1,
+      };
+      const results: string[] = [];
+      let failed = 0;
+      for (let trial = 1; trial <= 3; trial += 1) {
+        const started = Date.now();
+        const timeline: string[] = [];
+        let session: Session | null = null;
+        const turns = createToolTurns({
+          send: (prompt) =>
+            session?.sendClientContent({
+              turns: [{ role: "user", parts: [{ text: prompt }] }],
+              turnComplete: true,
+            }),
+          respond: (calls) => session?.sendToolResponse(silentToolResponse(calls) as never),
+          makeError: (reason) => new Error(reason),
+          replyTimeoutMs: REPLY_TIMEOUT_MS,
+          drainTimeoutMs: DRAIN_TIMEOUT_MS,
+          quietMs: QUIET_MS,
+          onStale: (call, reason) =>
+            timeline.push(
+              `${Date.now() - started}ms 捨てた(${reason}:${String(call.args?.relevance)})`,
+            ),
+        });
+        const live = await openLive(
+          evalKey(),
+          model,
+          {
+            // 画面（judge-api.ts の openSession）と 同じ 設定（字幕も 付けない）
+            responseModalities: [Modality.AUDIO],
+            systemInstruction: JUDGE_SYSTEM,
+            tools: [JUDGE_TOOL] as never,
+            temperature: 0.4,
+          },
+          (message) => {
+            const at = `${Date.now() - started}ms`;
+            const calls = message.toolCall?.functionCalls ?? [];
+            if (calls.length > 0) {
+              timeline.push(
+                `${at} 呼び出し×${calls.length}(${calls.map((c) => String(c.args?.relevance)).join(",")})`,
+              );
+            }
+            const content = message.serverContent;
+            if (content?.modelTurn?.parts?.length && !timeline.at(-1)?.endsWith("声")) {
+              timeline.push(`${at} 声`);
+            }
+            if (content?.outputTranscription?.text) {
+              timeline.push(`${at} 字幕「${content.outputTranscription.text}」`);
+            }
+            if (content?.interrupted) timeline.push(`${at} 割り込み`);
+            if (content?.turnComplete) timeline.push(`${at} 言い終わり`);
+            turns.onMessage(message);
+          },
+        );
+        session = live.session;
+        let outcome = "";
+        try {
+          const raw = await turns.ask(buildJudgePrompt(context));
+          timeline.push(`${Date.now() - started}ms 1回目を 受け取った`);
+          let judge = parseJudge(raw, 1);
+          if (judge && !isKanaOnly(judge)) {
+            timeline.push(`漢字: ${kanjiOffenders(judge).join("・")}`);
+            judge = parseJudge(await turns.ask(buildJudgePrompt(context, true)), 1);
+            timeline.push(`${Date.now() - started}ms 言い直しを 受け取った`);
+          }
+          outcome = !judge
+            ? "形が ちがう"
+            : isKanaOnly(judge)
+              ? `ok ${judge.relevance}`
+              : "漢字が 残った";
+        } catch (error) {
+          failed += 1;
+          outcome = `止まった（${error instanceof Error ? error.message : String(error)}）`;
+        } finally {
+          // 遅れて 届く ものも 残す
+          await sleep(3_000);
+          turns.close(new Error("closed"));
+          live.close();
+        }
+        results.push(
+          `${trial}回目 ${outcome}: ${timeline.join(" / ")}・切断 ${live.closedWith() ?? "なし"}`,
+        );
+      }
+      for (const line of results) console.log(`[live-models] judge-meeting ${model} ${line}`);
+      expect(failed, results.join("\n")).toBe(0);
+    });
+  }
 
   test(`道具の 形: ${LIVE_TEXT_MODELS[0]} が 見かた・札・対話・朝礼の 4つを 受け付ける`, async () => {
     const model = LIVE_TEXT_MODELS[0];

@@ -63,27 +63,32 @@ vi.mock("@google/genai", () => ({
             sdk.asks.push({ model, at: Date.now(), text });
             const n = sdk.asks.length;
             const review = text.includes("# 見る ところ");
-            setTimeout(
-              () =>
-                callbacks.onmessage({
-                  toolCall: {
-                    functionCalls: [
-                      review
-                        ? {
-                            id: `c${n}`,
-                            name: "kotae_no_check",
-                            args: {
-                              ok: true,
-                              items: [{ id: "ketsuron", ok: true, note: "" }],
-                              polished: `へんじ${n}`,
-                            },
-                          }
-                        : { id: `c${n}`, name: "asakai", args: { saidIds: [`k${n}`] } },
-                    ],
-                  },
-                }),
-              sdk.replyAfterMs,
-            );
+            setTimeout(() => {
+              callbacks.onmessage({
+                toolCall: {
+                  functionCalls: [
+                    review
+                      ? {
+                          id: `c${n}`,
+                          name: "kotae_no_check",
+                          args: {
+                            ok: true,
+                            items: [{ id: "ketsuron", ok: true, note: "" }],
+                            polished: `へんじ${n}`,
+                          },
+                        }
+                      : { id: `c${n}`, name: "asakai", args: { saidIds: [`k${n}`] } },
+                  ],
+                },
+              });
+              /*
+               * 本物と 同じく、呼び出しの あとに 言い終わりの 合図を 送る。判定の 接続は
+               * この 合図を 見てから 次の 頼みを 送る（要望 #830・二重の 呼び出しへの 守り）。
+               * 作り物に この 合図を 足すのは tomy さんの 了承ずみ（2026-12-03「足してよい」）。
+               * 各テストの 期待値は 変えて いない。
+               */
+              callbacks.onmessage({ serverContent: { turnComplete: true } });
+            }, sdk.replyAfterMs);
           },
           sendToolResponse: () => {},
           close: () => {
