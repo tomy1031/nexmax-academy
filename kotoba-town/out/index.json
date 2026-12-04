@@ -9329,5 +9329,593 @@
   "seconds": 5.358125,
   "model": "gemini-3.8-live",
   "transcript": "わたしはミンです。ベトナムじんです。"
+ },
+ "ww/ja/mem_1_0": {
+  "hash": "f367cb3fba",
+  "seconds": 10.390125,
+  "model": "gemini-3.8-live",
+  "transcript": "空の環が砕けて、黒い霧が島を飲み込んだ……私を庇って倒れたあなたは、この丘の眠りで必ず助かるわ。",
+  "ratio": 1
+ },
+ "ww/en/mem_1_0": {
+  "hash": "2d4ca43a9e",
+  "seconds": 10.027333,
+  "model": "gemini-3.8-live",
+  "transcript": " The Sky-Ring shattered and the black mist swallowed our island... You fell protecting me, so this sacred slumber will save your life.",
+  "ratio": 1
+ },
+ "ww/ja/mem_1_1": {
+  "hash": "3c895cd8b6",
+  "seconds": 7.405708,
+  "model": "gemini-3.8-live",
+  "transcript": "お姉ちゃん 、 1人 で 湖 へ 行く の ? 騎士 様 が 目覚める まで 私 が ずっと この 丘 で 待っ てる から 。",
+  "ratio": 0.974
+ },
+ "ww/en/mem_1_1": {
+  "hash": "f7f891faec",
+  "seconds": 7.813708,
+  "model": "gemini-3.8-live",
+  "transcript": "Sister, you are going to the lake alone? I promise I will wait right here on this hill until the night wakes up.",
+  "ratio": 0.989
+ },
+ "ww/ja/mem_1_2": {
+  "hash": "df1da84ced",
+  "seconds": 10.941,
+  "model": "gemini-3.8-live",
+  "transcript": "お 願い 目 を 覚まし たら 4 つ の 金 の 塔 を 鳴らし て 湖 の 奥 で 待つ 私 を 助け に 来 て 剣 と 翼 は ここ に 残す わ 。",
+  "ratio": 0.913
+ },
+ "ww/en/mem_1_2": {
+  "hash": "9edc6b5bf0",
+  "seconds": 9.635958,
+  "model": "gemini-3.8-live",
+  "transcript": "Please, when you awaken, ring the four bell towers and come save me at the heart of the lake. I leave your sword and glider here.",
+  "ratio": 1
+ },
+ "ww/ja/mem_2_0": {
+  "hash": "16ffadcc9e",
+  "seconds": 10.679625,
+  "model": "gemini-3.8-live",
+  "transcript": "騎士よ、お前の愛犬を打ち直したぞ。 無間に跨がれば、ランスに代わり、 体力が満ちれば、光の斬撃を放つ名剣だ。",
+  "ratio": 0.891
+ },
+ "ww/en/mem_2_0": {
+  "hash": "c9d21dac6a",
+  "seconds": 12.668792,
+  "model": "gemini-3.8-live",
+  "transcript": " Knight, I have reforged your blade. Mount a steed and it becomes a lance; at full strength, it fires a beam of azure wind.",
+  "ratio": 1
+ },
+ "ww/ja/mem_2_1": {
+  "hash": "cfe252f8f2",
+  "seconds": 9.035042,
+  "model": "gemini-3.8-live",
+  "transcript": "ガンジ、黒、村の みんなを お願い。 私たち 2人で 湖 へ 行き、暴走した 光の核を 必ず 封じて 来るわ。",
+  "ratio": 0.854
+ },
+ "ww/en/mem_2_1": {
+  "hash": "c0bfe3a252",
+  "seconds": 7.673333,
+  "model": "gemini-3.8-live",
+  "transcript": " Gando, Kuro, please keep the villagers safe. The two of us will ride to the lake and seal the runaway core.",
+  "ratio": 1
+ },
+ "ww/ja/mem_2_2": {
+  "hash": "354054dff4",
+  "seconds": 8.494875,
+  "model": "gemini-3.8-live",
+  "transcript": "約束 だ ぞ 。 2人 とも 生き て 戻っ て こい 。 村 の 焚き火 は お前 たち が 帰る 日 まで 絶対 に 絶やさ ん 。",
+  "ratio": 0.974
+ },
+ "ww/en/mem_2_2": {
+  "hash": "2fbdb66f18",
+  "seconds": 8.801625,
+  "model": "gemini-3.8-live",
+  "transcript": "Swear you will both come back alive. We will never let the village bonfires go out until the day you return!",
+  "ratio": 1
+ },
+ "ww/ja/mem_3_0": {
+  "hash": "966597489d",
+  "seconds": 9.745958,
+  "model": "gemini-3.8-live",
+  "transcript": "アリア様、森の風が止まり、動物たちまで怯えています。空の環はなぜ落ちてしまったのですか？",
+  "ratio": 1
+ },
+ "ww/en/mem_3_0": {
+  "hash": "75221d763e",
+  "seconds": 8.630375,
+  "model": "gemini-3.8-live",
+  "transcript": " Lady Aria, the forest winds have died and even the animals are trembling. Why did the Sky-Ring",
+  "ratio": 0.949
+ },
+ "ww/ja/mem_3_1": {
+  "hash": "a53003dec2",
+  "seconds": 11.104167,
+  "model": "gemini-3.8-live",
+  "transcript": "こみず に 落ち た 風 の 心臓 は 、 じゃあく な 怪物 じゃ ない の ? くだけ て 1人ぼっち に なり 苦しん で 黒い 霧 を 吐い て いる だけ 。",
+  "ratio": 0.784
+ },
+ "ww/en/mem_3_1": {
+  "hash": "2d5e9f7922",
+  "seconds": 8.877083,
+  "model": "gemini-3.8-live",
+  "transcript": "The wind heart that fell into the lake is not an evil monster. It was shattered and left alone, weeping dark mist in pain.",
+  "ratio": 1
+ },
+ "ww/ja/mem_3_2": {
+  "hash": "8b86d3b125",
+  "seconds": 9.143083,
+  "model": "gemini-3.8-live",
+  "transcript": "だから滅ぼすのではなく、4つの鐘の音で心を鎮めるの。森の鐘が再び鳴る日を信じていて。",
+  "ratio": 0.974
+ },
+ "ww/en/mem_3_2": {
+  "hash": "dcb09159d4",
+  "seconds": 8.995667,
+  "model": "gemini-3.8-live",
+  "transcript": " So we must not destroy it—we must soothe it with the four Bell Towers. Hold faith until the forest bell rings again.",
+  "ratio": 1
+ },
+ "ww/ja/mem_4_0": {
+  "hash": "09e29164ff",
+  "seconds": 8.780042,
+  "model": "gemini-3.8-live",
+  "transcript": " アリア、騎士よ！ 黒い魔物の群れが谷を塞いだ！ まだ避難しきれない仲間がいるんだ！",
+  "ratio": 1
+ },
+ "ww/en/mem_4_0": {
+  "hash": "f077d3f949",
+  "seconds": 5.868417,
+  "model": "gemini-3.8-live",
+  "transcript": "Aria, knight. A horde of shadow beasts has blocked the canyon, and our people are still evacuating.",
+  "ratio": 1
+ },
+ "ww/ja/mem_4_1": {
+  "hash": "b63ff451ce",
+  "seconds": 8.380708,
+  "model": "gemini-3.8-live",
+  "transcript": "俺 が 崖 の 上道 を 作っ て 、 皆 を 逃がす 。 あんた たち は 、 馬 を 飛ばし て 、 湖 の 心臓 を 止め に 行っ て くれ 。",
+  "ratio": 0.976
+ },
+ "ww/en/mem_4_1": {
+  "hash": "e67658764d",
+  "seconds": 6.006458,
+  "model": "gemini-3.8-live",
+  "transcript": " I will lead everyone up the cliffs to safety! Ride your horses straight to the lake and stop that core!",
+  "ratio": 1
+ },
+ "ww/ja/mem_4_2": {
+  "hash": "8f362ea2b7",
+  "seconds": 6.853833,
+  "model": "gemini-3.8-live",
+  "transcript": "ありがとう、2人とも。最高。私たちの背中を信じてくれたみんなの明日のために。",
+  "ratio": 0.795
+ },
+ "ww/en/mem_4_2": {
+  "hash": "83aae56691",
+  "seconds": 5.780292,
+  "model": "gemini-3.8-live",
+  "transcript": "Thank you both. Come, my Knight, for the tomorrow of everyone who trusted our backs.",
+  "ratio": 1
+ },
+ "ww/ja/mem_5_0": {
+  "hash": "20ede341aa",
+  "seconds": 11.858625,
+  "model": "gemini-3.8-live",
+  "transcript": "古い星図の解読が終わりました。四つの鐘の塔が同時に響けば、湖へ光の橋が架かり、封印を解けます。",
+  "ratio": 1
+ },
+ "ww/en/mem_5_0": {
+  "hash": "252dd70526",
+  "seconds": 9.775542,
+  "model": "gemini-3.8-live",
+  "transcript": " I finished decoding the ancient star chart. When all four Bell Towers chime together, a bridge of light opens",
+  "ratio": 0.873
+ },
+ "ww/ja/mem_5_1": {
+  "hash": "86449726a9",
+  "seconds": 9.433958,
+  "model": "gemini-3.8-live",
+  "transcript": "でも 今 の 私 1人 で は 封印 を 維持 する の が 精 いっぱい 。 いつ か 騎士 が 目覚め た 時 の ため に この 記録 を 残し て 。",
+  "ratio": 0.848
+ },
+ "ww/en/mem_5_1": {
+  "hash": "3d6a25ff6a",
+  "seconds": 7.332417,
+  "model": "gemini-3.8-live",
+  "transcript": "Right now, holding the seal takes everything I have. Leave this record for the day my night awakens.",
+  "ratio": 0.988
+ },
+ "ww/ja/mem_5_2": {
+  "hash": "f71792b188",
+  "seconds": 8.192583,
+  "model": "gemini-3.8-live",
+  "transcript": "届けて 欲しい の どう か 自分 を 攻め ない で 4 つ の 風 を 連れ て もう 1度 会い に 来 て と",
+  "ratio": 0.789
+ },
+ "ww/en/mem_5_2": {
+  "hash": "4ec16596f9",
+  "seconds": 6.344,
+  "model": "gemini-3.8-live",
+  "transcript": " Please do not blame yourself. Bring the four winds back, and come see me once more.",
+  "ratio": 0.844
+ },
+ "ww/ja/mem_6_0": {
+  "hash": "fb0c4c077e",
+  "seconds": 9.80425,
+  "model": "gemini-3.8-live",
+  "transcript": "これが最後の記憶\nあの日\n暴走した光の波から私を庇って\nあなたはここで倒れたの",
+  "ratio": 0.972
+ },
+ "ww/en/mem_6_0": {
+  "hash": "0bf5fb9a9a",
+  "seconds": 8.929958,
+  "model": "gemini-3.8-live",
+  "transcript": " ...This is our final memory. That day, you stepped in front of the runaway blade of light and fell right here to save",
+  "ratio": 0.978
+ },
+ "ww/ja/mem_6_1": {
+  "hash": "4f1d714e92",
+  "seconds": 11.779417,
+  "model": "gemini-3.8-live",
+  "transcript": "とうとうの 間 だ 。 私 は 湖 の 中央 で 凪 の 心臓 を 抱きしめ 続け て き た わ 。 あなた が 目 を 覚まし 風 を 運ん で くれる と 信じ て 。",
+  "ratio": 0.9
+ },
+ "ww/en/mem_6_1": {
+  "hash": "bec4fc7056",
+  "seconds": 9.394625,
+  "model": "gemini-3.8-live",
+  "transcript": " For ten long years, I have held the Stillheart at the center of the lake—believing you would wake and carry the wind back.",
+  "ratio": 1
+ },
+ "ww/ja/mem_6_2": {
+  "hash": "117204c45d",
+  "seconds": 11.326417,
+  "model": "gemini-3.8-live",
+  "transcript": "さあ 、 光 の 端 を 渡っ て き て あなた の 歩み と 4 つ の 金 の 値 で 今 こそ ユラ 島 に 本当 の 朝 を 取り戻し ましょう 。",
+  "ratio": 0.889
+ },
+ "ww/en/mem_6_2": {
+  "hash": "3c2229096c",
+  "seconds": 8.110458,
+  "model": "gemini-3.8-live",
+  "transcript": " Now cross the bridge of light. With your footsteps and the four bells, let us bring a true dawn back to Yura",
+  "ratio": 0.934
+ },
+ "ww/ja/gando_mem_0": {
+  "hash": "1764057c91",
+  "seconds": 8.985208,
+  "model": "gemini-3.8-live",
+  "transcript": "ずいぶん 前 の 梶場 の 記憶 が 戻っ た の か 。 あの 夜 お前 と アリア を 送り出し た の を 昨日 の こと の よう に 覚え てる ぞ 。",
+  "ratio": 0.896
+ },
+ "ww/ja/gando_mem_1": {
+  "hash": "c0ababb4f6",
+  "seconds": 7.339375,
+  "model": "gemini-3.8-live",
+  "transcript": "お前 の 剣 は 馬 に 乗れ ば ランス に 変わり 体力 が 満タン なら 光 の 下撃 を 飛ばせる 。",
+  "ratio": 0.971
+ },
+ "ww/ja/gando_mem_2": {
+  "hash": "7cd644e8ab",
+  "seconds": 6.091,
+  "model": "gemini-3.8-live",
+  "transcript": "光 の かけら を 持っ て き たら 何 度 で も 高え 直し て やる から な 。",
+  "ratio": 0.962
+ },
+ "ww/en/gando_mem_0": {
+  "hash": "732150ccef",
+  "seconds": 13.365792,
+  "model": "gemini-3.8-live",
+  "transcript": " ...So you remembered that night at the forge ten years ago. I remember sending you and Aria off like it was yesterday.",
+  "ratio": 1
+ },
+ "ww/en/gando_mem_1": {
+  "hash": "07af81952b",
+  "seconds": 8.382375,
+  "model": "gemini-3.8-live",
+  "transcript": "Your blade transforms into a lance on horseback and fires a charged beam when your hearts are full.",
+  "ratio": 1
+ },
+ "ww/en/gando_mem_2": {
+  "hash": "bb2df9d1a0",
+  "seconds": 7.186417,
+  "model": "gemini-3.8-live",
+  "transcript": " Bring me Light Shards anytime, and I will temper your blade even sharper!",
+  "ratio": 1
+ },
+ "ww/ja/gando_first_0": {
+  "hash": "67875ca00d",
+  "seconds": 7.711167,
+  "model": "gemini-3.8-live",
+  "transcript": "おお 10 年 眠っ て い た 騎士 様 が 本当 に 目 を 覚まし た の か ? わし は 鍛冶屋 の ガンド だ 。",
+  "ratio": 0.944
+ },
+ "ww/ja/gando_first_1": {
+  "hash": "ddc571c06c",
+  "seconds": 10.0825,
+  "model": "gemini-3.8-live",
+  "transcript": "右肩の後ろに剣 左肩の後ろに盾を背負えるように整えておいたぞ。 馬に乗れば剣はランスに 変化する。",
+  "ratio": 0.977
+ },
+ "ww/ja/gando_first_2": {
+  "hash": "e7a92e4a85",
+  "seconds": 7.997375,
+  "model": "gemini-3.8-live",
+  "transcript": "体力 が 満タン の 時 に トリガー を 長押し すれ ば 、 青い 光 の 残撃 波 も 放てる 。 いつ で も 機体 に 来い よ 。",
+  "ratio": 0.854
+ },
+ "ww/en/gando_first_0": {
+  "hash": "be98c06556",
+  "seconds": 8.699208,
+  "model": "gemini-3.8-live",
+  "transcript": "By the wind, the knight who slept for 10 years is finally awake. I am old Gando, the village smith.",
+  "ratio": 0.961
+ },
+ "ww/en/gando_first_1": {
+  "hash": "7eb19d818d",
+  "seconds": 8.855917,
+  "model": "gemini-3.8-live",
+  "transcript": " Your sword rests over your right shoulder and your shield over your left. Ride a horse, and that sword becomes a lance!",
+  "ratio": 1
+ },
+ "ww/en/gando_first_2": {
+  "hash": "5da835189e",
+  "seconds": 8.419292,
+  "model": "gemini-3.8-live",
+  "transcript": " Hold the trigger at full health to unleash an Azure Wind Beam. Come by anytime to temper your gear!",
+  "ratio": 1
+ },
+ "ww/ja/gando_drill_0": {
+  "hash": "ef5d3924e0",
+  "seconds": 7.212042,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "いい筋だ！ 盾はただ構えるだけじゃなく、当たる瞬間に前へ押し出すんだ。",
+  "ratio": 1
+ },
+ "ww/ja/gando_drill_1": {
+  "hash": "ab10fe26cf",
+  "seconds": 4.733458,
+  "model": "gemini-3.8-live",
+  "transcript": "そう すりゃ 魔物 も 大きく ひるん で 、 反撃 の 隙 が できる ぞ 。",
+  "ratio": 1
+ },
+ "ww/en/gando_drill_0": {
+  "hash": "83b5df78ba",
+  "seconds": 6.934833,
+  "model": "gemini-3.8-live",
+  "transcript": "Fine form! Do not just hold the shield, shove it forward the instant a blow lands.",
+  "ratio": 1
+ },
+ "ww/en/gando_drill_1": {
+  "hash": "6c10b70ef4",
+  "seconds": 4.549875,
+  "model": "gemini-3.8-live",
+  "transcript": "That sends monsters reeling wide open for a counterattack.",
+  "ratio": 1
+ },
+ "ww/ja/towa_n4_0": {
+  "hash": "12596e3c46",
+  "seconds": 5.75975,
+  "model": "gemini-3.8-live",
+  "transcript": "やったよ。4つの鐘が全部鳴って、鏡の湖に光の橋がかかった。",
+  "ratio": 0.923
+ },
+ "ww/ja/towa_n4_1": {
+  "hash": "130b9ccdfc",
+  "seconds": 5.886708,
+  "model": "gemini-3.8-live",
+  "transcript": "みずうみ の 中央 の 小島 で 姉 の アリア が 10 年 ずっと あなた を 待ち 続け て いる よ 。",
+  "ratio": 0.829
+ },
+ "ww/ja/towa_n4_2": {
+  "hash": "54ab0c8d45",
+  "seconds": 4.191333,
+  "model": "gemini-3.8-live",
+  "transcript": "村のみんなで祈ってる。どうか、姉さんを助け出して。",
+  "ratio": 1
+ },
+ "ww/en/towa_n4_0": {
+  "hash": "6a4349c461",
+  "seconds": 6.574708,
+  "model": "gemini-3.8-live",
+  "transcript": " You did it! All four bells rang, and the bridge of light has appeared across Mirror Lake!",
+  "ratio": 1
+ },
+ "ww/en/towa_n4_1": {
+  "hash": "b5bb1577cb",
+  "seconds": 5.085667,
+  "model": "gemini-3.8-live",
+  "transcript": " On the central islet, my sister Aria has been waiting ten whole years for you.",
+  "ratio": 1
+ },
+ "ww/en/towa_n4_2": {
+  "hash": "2fc7051dcb",
+  "seconds": 5.062667,
+  "model": "gemini-3.8-live",
+  "transcript": " The whole village is praying for you. Please bring her back safely!",
+  "ratio": 1
+ },
+ "ww/ja/towa_mem1_0": {
+  "hash": "f73de5db13",
+  "seconds": 6.278875,
+  "model": "gemini-3.8-live",
+  "transcript": "そら 。 岡 の 光 の 柱 で 10 年 前 の 約束 を 思い出し た ん だ ね 。",
+  "ratio": 0.792
+ },
+ "ww/ja/towa_mem1_1": {
+  "hash": "7c0ed9a8b5",
+  "seconds": 8.490667,
+  "model": "gemini-3.8-live",
+  "transcript": "空の環が砕けた日、あなたは姉さんを庇って倒れ、姉さんはあなたを救うため十年の眠りにつかせたの。",
+  "ratio": 1
+ },
+ "ww/ja/towa_mem1_2": {
+  "hash": "cdd120b8c0",
+  "seconds": 6.18625,
+  "model": "gemini-3.8-live",
+  "transcript": "4 つ の 金 の 塔 を 鳴らせ ば 、 水海 の 封印 が 解ける よ 。 ねえ さん を 一緒 に 助け に 行こう 。",
+  "ratio": 0.829
+ },
+ "ww/en/towa_mem1_0": {
+  "hash": "cf30ea2753",
+  "seconds": 4.2935,
+  "model": "gemini-3.8-live",
+  "transcript": "So you saw our 10-year-old promise in the Pillar of Light?",
+  "ratio": 0.935
+ },
+ "ww/en/towa_mem1_1": {
+  "hash": "76754aaa7b",
+  "seconds": 8.281958,
+  "model": "gemini-3.8-live",
+  "transcript": "When the sky ring broke, you fell saving my sister, and she put you in a 10-year slumber to heal you.",
+  "ratio": 0.962
+ },
+ "ww/en/towa_mem1_2": {
+  "hash": "27d457017e",
+  "seconds": 6.710083,
+  "model": "gemini-3.8-live",
+  "transcript": "\nRing all four Bell Towers to open the seal on Mirror Lake. Let us go save Aria together!",
+  "ratio": 1
+ },
+ "ww/ja/towa_first_0": {
+  "hash": "f7791d4b46",
+  "seconds": 8.318125,
+  "model": "gemini-3.8-live",
+  "transcript": "あっ とやっと目を覚ましたんだね。私はアリアの妹とわだよ。ずっとこの日を待っていたの。",
+  "ratio": 0.923
+ },
+ "ww/ja/towa_first_1": {
+  "hash": "6c4846207f",
+  "seconds": 11.986167,
+  "model": "gemini-3.8-live",
+  "transcript": "10 年 前 空 の 巨神 が 砕け て 風 が 止まっ た 日 、 あなた は 姉さん を 逆っ て 倒れ た の 。 姉さん は 今 も 水 の 奥 で 黒い 霧 を 抑え 続け て いる わ 。",
+  "ratio": 0.911
+ },
+ "ww/ja/towa_first_2": {
+  "hash": "7ea06d3ac7",
+  "seconds": 8.243792,
+  "model": "gemini-3.8-live",
+  "transcript": "まずは道端の青い光の柱に触れて記憶を取り戻して それからすぐ先の鐘の塔を鳴らしてみよう。",
+  "ratio": 0.953
+ },
+ "ww/en/towa_first_0": {
+  "hash": "d7111383d8",
+  "seconds": 8.867708,
+  "model": "gemini-3.8-live",
+  "transcript": " Oh... you finally woke up! I am Towa, Aria's younger sister. I have waited ten years for this day!",
+  "ratio": 1
+ },
+ "ww/en/towa_first_1": {
+  "hash": "1e806ac07f",
+  "seconds": 9.591667,
+  "model": "gemini-3.8-live",
+  "transcript": "10 years ago when the skyring shattered, you fell protecting Arya. She is still holding back the dark mist at the center of the lake.",
+  "ratio": 0.963
+ },
+ "ww/en/towa_first_2": {
+  "hash": "ee549bec68",
+  "seconds": 7.131083,
+  "model": "gemini-3.8-live",
+  "transcript": " Touch the glowing blue memory pillar on the hill first, then climb the nearby Bell Tower to awaken the wind!",
+  "ratio": 1
+ },
+ "ww/ja/mio_first_0": {
+  "hash": "1e86449544",
+  "seconds": 3.730167,
+  "model": "gemini-3.8-live",
+  "transcript": "ねね 、アリア お姉ちゃん の パラ セール 持っ てる ん でしょ ?",
+  "ratio": 0.92
+ },
+ "ww/ja/mio_first_1": {
+  "hash": "4be78cef88",
+  "seconds": 6.865958,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "高い木や崖の上まで登ってジャンプしたら、空をふわっと飛べるんだって！ 見せてー！",
+  "ratio": 1
+ },
+ "ww/en/mio_first_0": {
+  "hash": "7d7a0b9359",
+  "seconds": 3.693,
+  "model": "gemini-3.8-live",
+  "transcript": "Hey, hey. You have Lady Aria's paraglider, right?",
+  "ratio": 1
+ },
+ "ww/en/mio_first_1": {
+  "hash": "d8f4ebeb23",
+  "seconds": 7.2755,
+  "model": "gemini-3.8-live",
+  "transcript": " Climb a tall tree or cliff and leap off—they say you can soar through the sky! Show me!",
+  "ratio": 1
+ },
+ "ww/ja/sora_first_0": {
+  "hash": "e61e5850de",
+  "seconds": 6.2155,
+  "model": "gemini-3.8-live",
+  "transcript": "村 の 入り口 に 蔵 の つい た 馬 が いる よ 。 近づく だけ で 簡単 に 乗れる ん だっ て 。",
+  "ratio": 0.938
+ },
+ "ww/ja/sora_first_1": {
+  "hash": "5abc80dffb",
+  "seconds": 8.583958,
+  "model": "gemini-3.8-live",
+  "transcript": "umaに 乗っ てる 時 は 降りる ボタン を 長押し し ない と 降り ない から 安心 だ よ 。 剣 が 長い ランス に なる の も かっこ いい ん だ 。",
+  "ratio": 0.887
+ },
+ "ww/en/sora_first_0": {
+  "hash": "ddd4ae2ff1",
+  "seconds": 6.221208,
+  "model": "gemini-3.8-live",
+  "transcript": " There is a saddled horse right by the village gate! Just walk up and press to hop right on!",
+  "ratio": 1
+ },
+ "ww/en/sora_first_1": {
+  "hash": "41ce16372a",
+  "seconds": 8.222833,
+  "model": "gemini-3.8-live",
+  "transcript": "You have to hold the dismount button to get off so you never fall by mistake and your sword turns into a huge lance.",
+  "ratio": 1
+ },
+ "ww/ja/hana_first_0": {
+  "hash": "22fbddb77a",
+  "seconds": 8.391167,
+  "model": "gemini-3.8-live",
+  "transcript": " おかえりなさい、騎士様! 宿屋「風見亭」のハナよ。十年もよく耐えて戻ってきてくれたわね。",
+  "ratio": 1
+ },
+ "ww/ja/hana_first_1": {
+  "hash": "5dc169cc51",
+  "seconds": 4.565833,
+  "model": "gemini-3.8-live",
+  "transcript": "焚き火のある村の中なら黒い魔物は入ってこないから安心し て 。",
+  "ratio": 1
+ },
+ "ww/ja/hana_first_2": {
+  "hash": "50e94f57ab",
+  "seconds": 7.596708,
+  "model": "gemini-3.8-live",
+  "transcript": "さあ 、 温かい スープ を どうぞ 。 体力 が 満たん なら 剣 から 光 の 斬撃 も 放てる よう に なる わ よ 。",
+  "ratio": 0.946
+ },
+ "ww/en/hana_first_0": {
+  "hash": "0de8881b1d",
+  "seconds": 7.866208,
+  "model": "gemini-3.8-live",
+  "transcript": " Welcome back, Sir Knight! I am Hana of the Windhaven Inn. Ten long years—thank goodness you returned.",
+  "ratio": 1
+ },
+ "ww/en/hana_first_1": {
+  "hash": "61b801e3dd",
+  "seconds": 6.710292,
+  "model": "gemini-3.8-live",
+  "transcript": "Shadow monsters cannot enter villages lit by bonfires, so you are always safe here.",
+  "ratio": 1
+ },
+ "ww/en/hana_first_2": {
+  "hash": "c91d5b470a",
+  "seconds": 7.586083,
+  "model": "gemini-3.8-live",
+  "transcript": "have some warm soup to fill your hearts. At full health your sword unleashes a beam of light.",
+  "ratio": 1
  }
 }
