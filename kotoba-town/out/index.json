@@ -9917,5 +9917,341 @@
   "model": "gemini-3.8-live",
   "transcript": "have some warm soup to fill your hearts. At full health your sword unleashes a beam of light.",
   "ratio": 1
+ },
+ "ww/ja/kuro_first_0": {
+  "hash": "5eff4426e5",
+  "seconds": 7.249958,
+  "model": "gemini-3.8-live",
+  "transcript": "日 久し ぶり だ な 相棒 村 の 栄誉 隊長 の 黒 だ 。 外 は 黒い 魔物 だらけ だ から 気 を つけろ よ 。",
+  "ratio": 0.889
+ },
+ "ww/ja/kuro_first_1": {
+  "hash": "85f6d4b12c",
+  "seconds": 9.092708,
+  "model": "gemini-3.8-live",
+  "transcript": "要求 ボタン PC は タブ で 時間 を 止め て 装備 ボックス を 開き レーザー ビーム で 右手 左手 の 装備 を 選べる ぞ 。",
+  "ratio": 0.907
+ },
+ "ww/ja/kuro_first_2": {
+  "hash": "9b52d114ea",
+  "seconds": 7.37075,
+  "model": "gemini-3.8-live",
+  "transcript": "フックショット は 木 に も 建物 に も 崖 に も 引っ掛け られる 木登り も 上手 に 使っ て 戦え 。",
+  "ratio": 0.919
+ },
+ "ww/en/kuro_first_0": {
+  "hash": "5d48f1acd1",
+  "seconds": 8.175708,
+  "model": "gemini-3.8-live",
+  "transcript": "Good to see you awake, partner. I am Kuro, captain of the guard. Watch out for shadow beasts beyond the gate.",
+  "ratio": 1
+ },
+ "ww/en/kuro_first_1": {
+  "hash": "6885a967f2",
+  "seconds": 10.028125,
+  "model": "gemini-3.8-live",
+  "transcript": "Press Y or Tab on PC to freeze time, open your item box, and aim your laser beam to equip left and right hands.",
+  "ratio": 1
+ },
+ "ww/en/kuro_first_2": {
+  "hash": "ea42cf036f",
+  "seconds": 6.985958,
+  "model": "gemini-3.8-live",
+  "transcript": "Your hook shot latches onto trees, roofs, rocks, and cliffs, and you can climb trees directly, too.",
+  "ratio": 1
+ },
+ "ww/ja/lina_first_0": {
+  "hash": "361576f1e7",
+  "seconds": 7.235375,
+  "model": "gemini-3.8-live",
+  "transcript": "まあ 、 本当 に 目覚め られ た の です ね 。 約束 通り の リナ です 。 ちょうど 甘い リンゴ が 取れ た ところ な の 。",
+  "ratio": 0.81
+ },
+ "ww/ja/lina_first_1": {
+  "hash": "4ce0559493",
+  "seconds": 8.093125,
+  "model": "gemini-3.8-live",
+  "transcript": "体力 が 減っ たら 装備 ボックス から すぐ 食べ られ ます よ 。 満タン を 保て ば 剣 の チャージ 攻撃 も 打て ます から ね 。",
+  "ratio": 0.978
+ },
+ "ww/ja/lina_first_2": {
+  "hash": "dd0749ca02",
+  "seconds": 2.276875,
+  "model": "gemini-3.8-live",
+  "transcript": "はい 、 旅 の お とも に どうぞ 。",
+  "ratio": 0.818
+ },
+ "ww/en/lina_first_0": {
+  "hash": "634653e790",
+  "seconds": 6.775833,
+  "model": "gemini-3.8-live",
+  "transcript": " Oh, you really have awakened! I am Lina the herbalist, and I just picked fresh Sun Apples.",
+  "ratio": 1
+ },
+ "ww/en/lina_first_1": {
+  "hash": "1ddbdcc84f",
+  "seconds": 6.815042,
+  "model": "gemini-3.8-live",
+  "transcript": "item straight from your item box anytime. Keeping your hearts full unlocks your sword's charged beam.",
+  "ratio": 0.953
+ },
+ "ww/en/lina_first_2": {
+  "hash": "9fcfae9a17",
+  "seconds": 2.123208,
+  "model": "gemini-3.8-live",
+  "transcript": "Here, take one for the road.",
+  "ratio": 1
+ },
+ "ww/ja/sera_first_0": {
+  "hash": "b7a8939fe7",
+  "seconds": 7.724792,
+  "model": "gemini-3.8-live",
+  "transcript": "モロビビ の 集落 へ ようこそ 。 草原 の 騎士 様 。 私 は 森 を 守っ て いる セラ です 。",
+  "ratio": 0.806
+ },
+ "ww/ja/sera_first_1": {
+  "hash": "0634821d1a",
+  "seconds": 6.431125,
+  "model": "gemini-3.8-live",
+  "transcript": "この 森 の 高い 木々 は 直接 登る こと も 福 ショット で 飛び移る こと も でき ます よ 。",
+  "ratio": 0.917
+ },
+ "ww/ja/sera_first_2": {
+  "hash": "5cb2a3f3ae",
+  "seconds": 9.001958,
+  "model": "gemini-3.8-live",
+  "transcript": "祠の前の青い光の柱に、十年前アリア様が気づいた「核の正体」が残っています。",
+  "ratio": 1
+ },
+ "ww/en/sera_first_0": {
+  "hash": "14e0638a9f",
+  "seconds": 7.6475,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Welcome to Canopy Hamlet, Azure Knight. I am Sera, keeper of the Whispering Forest.",
+  "ratio": 1
+ },
+ "ww/en/sera_first_1": {
+  "hash": "5372a3a71b",
+  "seconds": 5.810208,
+  "model": "gemini-3.8-live",
+  "transcript": " You can climb the tall trees here directly or zip from trunk to trunk with your Hookshot.",
+  "ratio": 1
+ },
+ "ww/en/sera_first_2": {
+  "hash": "dcda7cc56c",
+  "seconds": 8.132042,
+  "model": "gemini-3.8-live",
+  "transcript": " Touch the blue pillar before the shrine to witness the truth Lady Aria discovered ten years ago.",
+  "ratio": 1
+ },
+ "ww/ja/ren_first_0": {
+  "hash": "0eb4adc9c9",
+  "seconds": 8.341458,
+  "model": "gemini-3.8-live",
+  "transcript": "あんたが噂の騎士か。俺は森の弓使い、レンだ。奥には光弾を撃ってくる浮遊魔物がいるぞ。",
+  "ratio": 1
+ },
+ "ww/ja/ren_first_1": {
+  "hash": "fec01fa9fb",
+  "seconds": 7.65075,
+  "model": "gemini-3.8-live",
+  "transcript": "木に登って上から弓で狙うか ブーメラン や チャージ 斬撃 で 動き を 止める と 戦い やすい ぜ",
+  "ratio": 1
+ },
+ "ww/en/ren_first_0": {
+  "hash": "ec40de89f6",
+  "seconds": 10.545083,
+  "model": "gemini-3.8-live",
+  "transcript": " So you are the awakened knight. I am Ren, ranger of these woods. Watch out for floating shadow wisps ahead.",
+  "ratio": 1
+ },
+ "ww/en/ren_first_1": {
+  "hash": "7ad783e42d",
+  "seconds": 6.631292,
+  "model": "gemini-3.8-live",
+  "transcript": " Climb a tree for a vantage point with your bow, or stun them with your Boomerang and charged sword beam.",
+  "ratio": 1
+ },
+ "ww/ja/ruka_first_0": {
+  "hash": "204e369d21",
+  "seconds": 7.391625,
+  "model": "gemini-3.8-live",
+  "transcript": " 茜の隊商宿へようこそ！ 隊商長のルカだ。あんたが生きて戻ってくれて本当に嬉しいぜ！",
+  "ratio": 1
+ },
+ "ww/ja/ruka_first_1": {
+  "hash": "f10d32b393",
+  "seconds": 7.444958,
+  "model": "gemini-3.8-live",
+  "transcript": "宿 の そば に 元気 な 馬 が いる から 、 自由 に 乗っ て くれ 。 魔女 なら 剣 が ランス に なっ て 突撃 できる ぞ 。",
+  "ratio": 0.951
+ },
+ "ww/en/ruka_first_0": {
+  "hash": "8765f85b77",
+  "seconds": 7.135042,
+  "model": "gemini-3.8-live",
+  "transcript": " Welcome to Madder Outpost! I am Ruka, Caravan Master. Seeing you back on your feet makes my day!",
+  "ratio": 1
+ },
+ "ww/en/ruka_first_1": {
+  "hash": "fa5c6c6cce",
+  "seconds": 6.084083,
+  "model": "gemini-3.8-live",
+  "transcript": "Take the saddled horse by the inn whenever you want. On horseback your sword becomes a jousting lance.",
+  "ratio": 1
+ },
+ "ww/ja/doran_first_0": {
+  "hash": "86a76282ad",
+  "seconds": 6.392208,
+  "model": "gemini-3.8-live",
+  "transcript": "ほう、蒼風の騎士が帰ってきたか。わしは島の歴史を語り継ぐドランじゃ。",
+  "ratio": 1
+ },
+ "ww/ja/doran_first_1": {
+  "hash": "12cc40a875",
+  "seconds": 8.411708,
+  "model": "gemini-3.8-live",
+  "transcript": "かつて 、 空 に 輝い た 蒼天 の 和 が 砕け た 10 年 前 から 島 は 黒い 霧 に 包ま れ て おる 。",
+  "ratio": 0.853
+ },
+ "ww/ja/doran_first_2": {
+  "hash": "d7c1ec0129",
+  "seconds": 8.277667,
+  "model": "gemini-3.8-live",
+  "transcript": "島 中 の 6 つ の 青い 光 の 柱 を 巡れ ば 失わ れ た お前 の 記憶 が 全て 蘇る ぞ 。",
+  "ratio": 0.818
+ },
+ "ww/en/doran_first_0": {
+  "hash": "b4f985f374",
+  "seconds": 7.192583,
+  "model": "gemini-3.8-live",
+  "transcript": "Ah, the Azure Knight returns! I am Doran, chronicler of Yura Island.",
+  "ratio": 1
+ },
+ "ww/en/doran_first_1": {
+  "hash": "340b3c6467",
+  "seconds": 7.379917,
+  "model": "gemini-3.8-live",
+  "transcript": " Ever since the Sky-Ring shattered ten years ago, dark mist has stilled our winds.",
+  "ratio": 1
+ },
+ "ww/en/doran_first_2": {
+  "hash": "c06f680a9e",
+  "seconds": 8.04225,
+  "model": "gemini-3.8-live",
+  "transcript": "Seek all six glowing memory pillars across the island to piece together everything you lost.",
+  "ratio": 1
+ },
+ "ww/ja/zaji_first_0": {
+  "hash": "4fd2f5be51",
+  "seconds": 8.124125,
+  "model": "gemini-3.8-live",
+  "transcript": "よお 、 相棒 。 崖 登り の ざじ だ 。 急 な 崖 も 太い 気 も 手 を 伸ばし て 掴め ば どこ で も 自由 に 登れる ぜ 。",
+  "ratio": 0.897
+ },
+ "ww/ja/zaji_first_1": {
+  "hash": "9c446a8e3c",
+  "seconds": 6.245708,
+  "model": "gemini-3.8-live",
+  "transcript": " てっぺんまで登ったらそのまま飛び出してパラセールを開きな。最高に気持ちいいぞ！",
+  "ratio": 1
+ },
+ "ww/en/zaji_first_0": {
+  "hash": "c7eb1d4d1f",
+  "seconds": 6.550625,
+  "model": "gemini-3.8-live",
+  "transcript": "Hey partner, Zaji the Mountaineer here. Reach out and grab any steep cliff or tree trunk to climb freely.",
+  "ratio": 1
+ },
+ "ww/en/zaji_first_1": {
+  "hash": "d4af0f21e1",
+  "seconds": 5.2305,
+  "model": "gemini-3.8-live",
+  "transcript": "Once you crest the top, leap straight into your paraglider. There is nothing like it.",
+  "ratio": 1
+ },
+ "ww/ja/yukime_first_0": {
+  "hash": "91e317732a",
+  "seconds": 6.751375,
+  "model": "gemini-3.8-live",
+  "transcript": "よくぞ雪山の観測所まで登って来られましたね、騎士様。観測者の雪目です。",
+  "ratio": 0.879
+ },
+ "ww/ja/yukime_first_1": {
+  "hash": "baf89ae6de",
+  "seconds": 9.662417,
+  "model": "gemini-3.8-live",
+  "transcript": "氷を纏った魔物には炎が効果的ですよ。 観測所の横の青い光にアリア様の大切な伝言が残っています。",
+  "ratio": 0.956
+ },
+ "ww/en/yukime_first_0": {
+  "hash": "c239fe0b21",
+  "seconds": 7.05125,
+  "model": "gemini-3.8-live",
+  "transcript": " You climbed all the way to Frost Watch, Sir Knight. I am Yukime, observatory keeper.",
+  "ratio": 1
+ },
+ "ww/en/yukime_first_1": {
+  "hash": "04c381d8f9",
+  "seconds": 8.458,
+  "model": "gemini-3.8-live",
+  "transcript": " Fire works best against frost-armored foes. Beside this lodge lies the message Lady Aria left for you.",
+  "ratio": 1
+ },
+ "ww/ja/toto_n4_0": {
+  "hash": "6a08c64b02",
+  "seconds": 6.945542,
+  "model": "gemini-3.8-live",
+  "transcript": "おおっ！ 四つの鐘がそろって、湖の真ん中へ光の橋が現れたぞ！",
+  "ratio": 1
+ },
+ "ww/ja/toto_n4_1": {
+  "hash": "1a0f3b38a2",
+  "seconds": 5.581208,
+  "model": "gemini-3.8-live",
+  "transcript": "三橋 の 最後 の 記憶 を 見 て から 渡る と いい 。 アリア 様 が 待っ てる ぞ 。 行っ て こい 。",
+  "ratio": 0.97
+ },
+ "ww/en/toto_n4_0": {
+  "hash": "7225d66922",
+  "seconds": 6.564292,
+  "model": "gemini-3.8-live",
+  "transcript": "Look at that. All four bells chimed and the Bridge of Light spans Mirror Lake.",
+  "ratio": 1
+ },
+ "ww/en/toto_n4_1": {
+  "hash": "d6effe898e",
+  "seconds": 6.509,
+  "model": "gemini-3.8-live",
+  "transcript": "Witness the final memory right here on the pier. Then go bring Lady Aria home.",
+  "ratio": 1
+ },
+ "ww/ja/toto_first_0": {
+  "hash": "6b3d0811a7",
+  "seconds": 9.457958,
+  "model": "gemini-3.8-live",
+  "transcript": "やあ騎士様、港の釣り人トトだよ。十年もの間、この桟橋から湖の小島を見守り続けてきたのさ。",
+  "ratio": 1
+ },
+ "ww/ja/toto_first_1": {
+  "hash": "0b622cd1ed",
+  "seconds": 9.875167,
+  "model": "gemini-3.8-live",
+  "transcript": "4 つ の 金 が 全て なら ば 光 の 橋 が かかる 3橋 の 田 の 青い 光 に あの 日 最後 の 記憶 が 残っ てる よ 。",
+  "ratio": 0.744
+ },
+ "ww/en/toto_first_0": {
+  "hash": "833876c0b1",
+  "seconds": 7.888458,
+  "model": "gemini-3.8-live",
+  "transcript": " Ah, Sir Knight I am Toto the fisherman. For ten years I have kept watch over that islet from this pier.",
+  "ratio": 1
+ },
+ "ww/en/toto_first_1": {
+  "hash": "3ca4e60497",
+  "seconds": 8.653375,
+  "model": "gemini-3.8-live",
+  "transcript": "Ring all four bells to summon the Lightbridge. The final memory from that fateful night glows right beside this dock.",
+  "ratio": 1
  }
 }
