@@ -1,8 +1,8 @@
 {
-  "note": "Controls the 'Kotoba Town voices' workflow. Change a value and push to run it again.",
+  "note": "WINDWALKER JA+EN (132 lines) voice generation with strict per-line transcript verification",
   "selfcheck": false,
   "generate": true,
-  "only": "",
+  "only": "ww/",
   "rounds": 6,
   "roundMinutes": 22,
   "interviewCheck": []

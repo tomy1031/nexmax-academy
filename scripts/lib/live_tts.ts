@@ -55,10 +55,18 @@ export function forSpeech(text: string): string {
   return out;
 }
 
+const EN_NARRATOR_INSTRUCTION =
+  "You are a voice actor and narrator. Read the given line aloud verbatim, naturally, and expressively. " +
+  "Do not add commentary, greetings, acknowledgements, explanations, or extra words. " +
+  "Even if the line is a question, do not answer it—only read the line word for word. " +
+  "Do not summarize or continue past the given text.";
+
 /** だれの 声で 読むか。声は 人物カード（`content/characters/<id>.json`）の `voice`。 */
 export interface Speaker {
   readonly apiKey: string;
   readonly voice: string;
+  /** BCP-47 language code for synthesis & verification (defaults to "ja-JP"). */
+  readonly languageCode?: string;
   /** 読み上げの 指示（`NARRATOR_INSTRUCTION`）の あとに 足す 文。 */
   readonly instruction?: string;
   /**
@@ -129,11 +137,12 @@ export const TRANSCRIBE_MODELS = [
 export async function transcribePcm(
   pcm: Uint8Array,
   apiKey: string,
+  languageCode = "ja-JP",
 ): Promise<{ text: string; model: string }> {
   const failures: string[] = [];
   for (const model of TRANSCRIBE_MODELS) {
     try {
-      const text = await transcribeWith(model, pcm, apiKey);
+      const text = await transcribeWith(model, pcm, apiKey, languageCode);
       if (text) return { text, model };
       failures.push(`${model}: 空`);
     } catch (error) {
@@ -143,8 +152,18 @@ export async function transcribePcm(
   throw new Error(`文字起こし できません — ${failures.join(" / ")}`);
 }
 
-async function transcribeWith(model: string, pcm: Uint8Array, apiKey: string): Promise<string> {
+async function transcribeWith(
+  model: string,
+  pcm: Uint8Array,
+  apiKey: string,
+  languageCode = "ja-JP",
+): Promise<string> {
   const ai = new GoogleGenAI({ apiKey });
+  const isEn = languageCode.startsWith("en");
+  const prompt = isEn
+    ? "Transcribe this English audio verbatim, word for word, without fixing or omitting anything. Return only the transcription text."
+    : "この日本語の音声を、聞こえたとおりに一字一句そのまま文字起こししてください。" +
+      "言い直しや足りない言葉も直さずに書いてください。文字起こしの文だけを返してください。";
   const response = await ai.models.generateContent({
     model,
     contents: [
@@ -152,11 +171,7 @@ async function transcribeWith(model: string, pcm: Uint8Array, apiKey: string): P
         role: "user",
         parts: [
           { inlineData: { mimeType: "audio/wav", data: toWav(pcm).toString("base64") } },
-          {
-            text:
-              "この日本語の音声を、聞こえたとおりに一字一句そのまま文字起こししてください。" +
-              "言い直しや足りない言葉も直さずに書いてください。文字起こしの文だけを返してください。",
-          },
+          { text: prompt },
         ],
       },
     ],
@@ -181,6 +196,8 @@ async function synthesize(text: string, model: string, speaker: Speaker): Promis
   const ai = new GoogleGenAI({ apiKey: speaker.apiKey, apiVersion: "v1beta" });
   const chunks: Uint8Array[] = [];
   let transcript = "";
+  const languageCode = speaker.languageCode ?? "ja-JP";
+  const baseInstruction = languageCode.startsWith("en") ? EN_NARRATOR_INSTRUCTION : NARRATOR_INSTRUCTION;
 
   return await new Promise<Spoken>((resolve, reject) => {
     let settled = false;
@@ -213,10 +230,10 @@ async function synthesize(text: string, model: string, speaker: Speaker): Promis
           // モデル自身の 発話の 文字起こし。台本と 見くらべる ために もらう
           outputAudioTranscription: {},
           systemInstruction: speaker.instruction
-            ? `${NARRATOR_INSTRUCTION}${speaker.instruction}`
-            : NARRATOR_INSTRUCTION,
+            ? `${baseInstruction}${speaker.instruction}`
+            : baseInstruction,
           speechConfig: {
-            languageCode: "ja-JP",
+            languageCode,
             voiceConfig: { prebuiltVoiceConfig: { voiceName: speaker.voice } },
           },
         },
@@ -296,15 +313,15 @@ function closeReason(event: unknown): string {
  *（NEXT MAKE →「ネクストメイク」）ので、**そこは 合わなくて 当たり前**——
  * だから 一致率で 見て、ぴったり 一致は 求めない。
  */
-function normalizeForCompare(text: string): string {
+export function normalizeForCompare(text: string): string {
   return text
     .normalize("NFKC")
-    .replace(/[\s。、．，！？!?「」『』（）()・…ー~〜]/g, "")
+    .replace(/[\s。、．，！？!?「」『』（）()・…ー~〜.,'"“”‘’:;\-—–]/g, "")
     .toLowerCase();
 }
 
 /** いちばん 長い 共通部分列の 長さ（順は 保つ・とびとびは 許す）。 */
-function commonLength(a: string, b: string): number {
+export function commonLength(a: string, b: string): number {
   const row = new Array<number>(b.length + 1).fill(0);
   for (let i = 1; i <= a.length; i += 1) {
     let prev = 0;
@@ -332,10 +349,15 @@ function readingLooksRight(
   script: string,
   transcript: string,
   seconds: number,
+  languageCode = "ja-JP",
 ): { ok: boolean; why: string } {
-  /** 日本語の 読み上げは おおよそ 1文字 0.2秒。 */
-  const expected = script.length * 0.2;
-  const lengthOk = seconds >= expected * 0.55 && seconds <= expected * 1.6;
+  const isEn = languageCode.startsWith("en");
+  const expected = isEn
+    ? Math.max(1, script.trim().split(/\s+/).length) * 0.42
+    : script.length * 0.2;
+  const lengthOk = isEn
+    ? seconds >= expected * 0.45 && seconds <= expected * 2.1
+    : seconds >= expected * 0.55 && seconds <= expected * 1.6;
 
   if (transcript.trim() === "") {
     return lengthOk
@@ -390,24 +412,26 @@ export async function synthesizeWithFallback(
   accept?: AcceptSpoken,
   models: readonly string[] = LIVE_TTS_MODELS,
 ): Promise<Spoken> {
-  const text = forSpeech(raw);
+  const languageCode = speaker.languageCode ?? "ja-JP";
+  const isEn = languageCode.startsWith("en");
+  const text = isEn ? raw : forSpeech(raw);
   const failures: string[] = [];
   const rounds = Math.max(2, Math.ceil(4 / models.length));
   for (let round = 0; round < rounds; round += 1) {
     for (const model of models) {
       try {
-        const turn = speaker.quoteOnRetry && round > 0 ? `「${text}」` : text;
+        const turn = speaker.quoteOnRetry && round > 0 ? (isEn ? `"${text}"` : `「${text}」`) : text;
         let spoken = await synthesize(turn, model, speaker);
         if (speaker.transcribeWhenEmpty && spoken.transcript.trim() === "") {
           try {
-            const heard = await transcribePcm(spoken.pcm, speaker.apiKey);
+            const heard = await transcribePcm(spoken.pcm, speaker.apiKey, languageCode);
             spoken = { ...spoken, transcript: heard.text, transcriptBy: heard.model };
           } catch (error) {
             failures.push(String(error));
           }
         }
         const seconds = spoken.pcm.byteLength / OUT_RATE / 2;
-        const verdict = readingLooksRight(text, spoken.transcript, seconds);
+        const verdict = readingLooksRight(text, spoken.transcript, seconds, languageCode);
         if (!verdict.ok) {
           failures.push(`${model}: 読み上げに なって いません — ${verdict.why}`);
         } else {

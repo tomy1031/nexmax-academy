@@ -14,7 +14,7 @@ import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
-import { synthesizeWithFallback, toWav } from "./lib/live_tts";
+import { commonLength, normalizeForCompare, synthesizeWithFallback, toWav } from "./lib/live_tts";
 
 interface Line {
   id: string;
@@ -28,6 +28,7 @@ interface Made {
   seconds: number;
   model: string;
   transcript: string;
+  ratio?: number;
 }
 
 const arg = (name: string): string | undefined => {
@@ -79,31 +80,53 @@ for (const line of todo) {
     console.log("時間の 区切り。ここまでを 入れる");
     break;
   }
+  const isEn = line.id.includes("/en/");
+  const isWw = line.id.startsWith("ww/");
   try {
     // 長すぎる 音は 捨てる（途中で 10 秒 以上 だまった 例が あった・l03b/n8_tea_0）
-    const maxSeconds = Math.max(3, [...line.text].length * 0.28 + 1.2); // a doubled sentence must not fit
+    const maxSeconds = isEn
+      ? Math.max(4, line.text.trim().split(/\s+/).length * 0.65 + 2.5)
+      : Math.max(3, [...line.text].length * 0.28 + 1.2);
     const spoken = await synthesizeWithFallback(
       line.text,
       {
         apiKey,
         voice: line.voice,
-        instruction: `\n話し方の 指示（読み上げる 文には 入れない）: ${line.style}`,
+        languageCode: isEn ? "en-US" : "ja-JP",
+        instruction: isEn
+          ? `\nDelivery style (do NOT speak this): ${line.style}`
+          : `\n話し方の 指示（読み上げる 文には 入れない）: ${line.style}`,
         quoteOnRetry: true,
         transcribeWhenEmpty: true,
       },
       (s) => {
         const sec = s.pcm.byteLength / 2 / 24_000;
-        return sec <= maxSeconds ? { ok: true, why: "" } : { ok: false, why: `長すぎる（${sec.toFixed(1)}秒／上限 ${maxSeconds.toFixed(1)}秒）` };
+        if (sec > maxSeconds) return { ok: false, why: `長すぎる（${sec.toFixed(1)}秒／上限 ${maxSeconds.toFixed(1)}秒）` };
+        if (isWw) {
+          const tr = (s.transcript || "").trim();
+          if (!tr) return { ok: false, why: "文字起こしが空のため却下" };
+          const a = normalizeForCompare(line.text);
+          const b = normalizeForCompare(tr);
+          const ratio = commonLength(a, b) / Math.max(a.length, b.length, 1);
+          const minRatio = isEn ? 0.72 : 0.62;
+          if (ratio < minRatio) {
+            return { ok: false, why: `一致率不足 ${(ratio * 100).toFixed(0)}% < ${(minRatio * 100).toFixed(0)}%: ${tr}` };
+          }
+        }
+        return { ok: true, why: "" };
       },
     );
     const wav = join(tmpdir(), `kt-${process.pid}.wav`);
     writeFileSync(wav, toWav(spoken.pcm));
     const seconds = encode(wav, join(OUT, "voice", `${line.id}.mp3`));
     rmSync(wav, { force: true });
-    index[line.id] = { hash: line.hash, seconds, model: spoken.model, transcript: spoken.transcript };
+    const a = normalizeForCompare(line.text);
+    const b = normalizeForCompare(spoken.transcript || "");
+    const ratio = Number((commonLength(a, b) / Math.max(a.length, b.length, 1)).toFixed(3));
+    index[line.id] = { hash: line.hash, seconds, model: spoken.model, transcript: spoken.transcript, ratio };
     delete failures[line.id];
     made += 1;
-    console.log(`✓ ${line.id} (${line.voice}, ${seconds.toFixed(1)}s, ${spoken.model}) ${line.text}`);
+    console.log(`✓ ${line.id} (${line.voice}, ${seconds.toFixed(1)}s, ${(ratio * 100).toFixed(0)}%, ${spoken.model}) ${line.text}`);
   } catch (error) {
     failures[line.id] = String(error instanceof Error ? error.message : error).slice(0, 600);
     console.log(`✗ ${line.id}: ${failures[line.id]?.split("\n")[0]}`);
@@ -113,7 +136,7 @@ for (const line of todo) {
   await new Promise((wait) => setTimeout(wait, 2_500));
 }
 save();
-const remaining = manifest.lines.filter((l) => index[l.id]?.hash !== l.hash).length;
+const remaining = manifest.lines.filter((l) => l.id.startsWith(only) && index[l.id]?.hash !== l.hash).length;
 console.log(`できた: ${made} ／ のこり: ${remaining}`);
 console.log(`MADE=${made}`);
 console.log(`REMAINING=${remaining}`);
