@@ -10577,11 +10577,11 @@
   "ratio": 1
  },
  "ww/ja/v4_marco_first_0": {
-  "hash": "e3739bfe31",
-  "seconds": 6.215958,
-  "model": "gemini-3.8-live",
-  "transcript": "いらっしゃい 。緑の城の道具武器屋マルコ だ よ 。元気 に なっ て 本当 に よかっ た 。",
-  "ratio": 0.857
+  "hash": "ebb2099e8f",
+  "seconds": 6.897667,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "いらっしゃい！ みどりのまちの道具・武器屋マルコだよ。元気になって本当によかった！",
+  "ratio": 1
  },
  "ww/ja/v4_marco_first_1": {
   "hash": "f7752f4c1a",
@@ -10759,11 +10759,11 @@
   "ratio": 1
  },
  "ww/ja/v4_gando_shield_0": {
-  "hash": "da5eafa0de",
-  "seconds": 7.145542,
-  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
-  "transcript": "いい 。そこの木人で、盾の弾き返し（パリィ）を練習していくか？",
-  "ratio": 0.781
+  "hash": "58cfd8e906",
+  "seconds": 7.532292,
+  "model": "gemini-3.8-live",
+  "transcript": "いい盾を持ってる なあ 。 そこ の 鬼人 で 、 盾 の 弾き返し パリ を 練習 し て いく か 。",
+  "ratio": 0.879
  },
  "ww/en/v4_gando_shield_0": {
   "hash": "1283291e6c",
@@ -10843,11 +10843,11 @@
   "ratio": 1
  },
  "ww/ja/v4_kuro_first_0": {
-  "hash": "6318cb18a1",
-  "seconds": 8.883792,
+  "hash": "b071e74809",
+  "seconds": 9.838625,
   "model": "gemini-3.8-live",
-  "transcript": "久しぶりだな。緑の街の兵隊長クロだ。街の中は俺たちが守っているから、魔物は一切入ってこないぞ。",
-  "ratio": 0.848
+  "transcript": "久しぶりだな。緑の街の衛兵隊長黒だ。街の中は俺たちが守っているから、魔物は一切入ってこないぞ。",
+  "ratio": 0.755
  },
  "ww/ja/v4_kuro_first_1": {
   "hash": "7cf7a49690",
@@ -11095,11 +11095,11 @@
   "ratio": 1
  },
  "ww/ja/v4_ruka_first_0": {
-  "hash": "5ae5bbbfb1",
-  "seconds": 7.208042,
+  "hash": "bbd1589c0b",
+  "seconds": 7.115167,
   "model": "gemini-3.8-live",
-  "transcript": "赤根の宿場町へようこそ。大一場 の 証人 だ し ルカ だ 。 ここ まで 来 られ た と は 頼もしい な 。",
-  "ratio": 0.838
+  "transcript": "赤根野宿場町へようこそ。大市場の商人頭ルカだ。ここまで来られたとは頼り甲斐だな。",
+  "ratio": 0.643
  },
  "ww/ja/v4_ruka_first_1": {
   "hash": "15111420a9",
@@ -11221,11 +11221,11 @@
   "ratio": 1
  },
  "ww/ja/v4_yukime_first_0": {
-  "hash": "8f4be9962b",
-  "seconds": 6.446583,
+  "hash": "c13447df6c",
+  "seconds": 7.039042,
   "model": "gemini-3.8-live",
-  "transcript": " シロユキの砦町までよく登ってこられましたね。 北の砦の司令官ユキメです。",
-  "ratio": 1
+  "transcript": "白雪 の 鳥 で まで よく 登っ て こ られ まし た ね 。 北 の 鳥 で の 司令 官 雪目 です 。",
+  "ratio": 0.667
  },
  "ww/ja/v4_yukime_first_1": {
   "hash": "90b47d7066",
