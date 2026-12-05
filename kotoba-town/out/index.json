@@ -10253,5 +10253,586 @@
   "model": "gemini-3.8-live",
   "transcript": "Ring all four bells to summon the Lightbridge. The final memory from that fateful night glows right beside this dock.",
   "ratio": 1
+ },
+ "ww/ja/mem_v4_1_0": {
+  "hash": "28be6d557d",
+  "seconds": 8.92275,
+  "model": "gemini-3.8-live",
+  "transcript": "魔王の魔物たちが町に攻めてきたの……！ 私がみずうみの城へ行くから、みんなを逃がして。ケガをしたあなたはここでしっかり休んで！",
+  "ratio": 1
+ },
+ "ww/en/mem_v4_1_0": {
+  "hash": "4359033f1e",
+  "seconds": 8.427625,
+  "model": "gemini-3.8-live",
+  "transcript": " The Shadow King's monsters are attacking our town! I will go to Lake Castle to buy time—please rest here until your wounds heal!",
+  "ratio": 1
+ },
+ "ww/ja/mem_v4_1_1": {
+  "hash": "ffe017b138",
+  "seconds": 10.259125,
+  "model": "gemini-3.8-live",
+  "transcript": "おねえ ちゃん 、 一人 で 魔王 の 城 に 行く なんて だめ だ よ 。 分かっ た 。 騎士 さん が 目 を 覚ます まで 私 が 絶対 に ここ で 看病 する から ね 。",
+  "ratio": 0.907
+ },
+ "ww/en/mem_v4_1_1": {
+  "hash": "eef832c59b",
+  "seconds": 9.856542,
+  "model": "gemini-3.8-live",
+  "transcript": "Mina, you cannot go to the Shadow King's castle alone. Okay. I promise, I will take care of our friend here until they wake up.",
+  "ratio": 1
+ },
+ "ww/ja/mem_v4_1_2": {
+  "hash": "6f149f8153",
+  "seconds": 10.505625,
+  "model": "gemini-3.8-live",
+  "transcript": " ごめんね、トワ。目が覚めたら伝えて――「よっつの結界塔を壊せば、みずうみの城への橋が開く。必ず助けに来て」って！",
+  "ratio": 1
+ },
+ "ww/en/mem_v4_1_2": {
+  "hash": "565c740247",
+  "seconds": 8.75825,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Thank you, Towa. When they wake up, tell them: \"Break the 4 Barrier Towers to open the bridge to Lake Castle, and come rescue me!\"",
+  "ratio": 1
+ },
+ "ww/ja/mem_v4_2_0": {
+  "hash": "7f4a8870cd",
+  "seconds": 10.735333,
+  "model": "gemini-3.8-live",
+  "transcript": "お前のために特製の剣を鍛え直したぞ。馬に乗れば長いランスに変わり、体力が満タンなら光の斬撃を飛ばせるんだ。",
+  "ratio": 0.923
+ },
+ "ww/en/mem_v4_2_0": {
+  "hash": "a833f848c4",
+  "seconds": 10.072917,
+  "model": "gemini-3.8-live",
+  "transcript": " I forged a special blade for you. On horseback it becomes a long lance, and at full health it fires a wave of light.",
+  "ratio": 1
+ },
+ "ww/ja/mem_v4_2_1": {
+  "hash": "14c6c92a3d",
+  "seconds": 7.969958,
+  "model": "gemini-3.8-live",
+  "transcript": " ガンドさん、クロさん、町の防衛をお願いします。私たちは橋の向こうで魔物の親玉を食い止めてきます！",
+  "ratio": 1
+ },
+ "ww/en/mem_v4_2_1": {
+  "hash": "26869569e8",
+  "seconds": 5.807083,
+  "model": "gemini-3.8-live",
+  "transcript": "Gando Koro, please keep the townsfolk safe. We will hold the monsters back at the lake bridge.",
+  "ratio": 0.935
+ },
+ "ww/ja/mem_v4_2_2": {
+  "hash": "b21e0ea305",
+  "seconds": 8.763417,
+  "model": "gemini-3.8-live",
+  "transcript": "無茶 は する な よ 。 2人 と も 絶対 に 生き て 緑 の 街 へ 帰っ て こい 。 街 の 明かり は 私 が 守り抜く 。",
+  "ratio": 0.732
+ },
+ "ww/en/mem_v4_2_2": {
+  "hash": "a0bf34805c",
+  "seconds": 6.675458,
+  "model": "gemini-3.8-live",
+  "transcript": "Don't not be reckless. Both of you swear you will come back to Greenfield alive. We will guard the town.",
+  "ratio": 0.975
+ },
+ "ww/ja/mem_v4_3_0": {
+  "hash": "1427acc3b9",
+  "seconds": 10.430292,
+  "model": "gemini-3.8-live",
+  "transcript": "ミナさん、調べてわかりました。みずうみの城を覆う結界は、島の東西南北にあるよっつの塔から魔力を送られています。",
+  "ratio": 1
+ },
+ "ww/en/mem_v4_3_0": {
+  "hash": "d3fc0c5609",
+  "seconds": 8.9415,
+  "model": "gemini-3.8-live",
+  "transcript": "Miner, I found the truth. The barrier around Lake Castle is powered by the four towers across the island.",
+  "ratio": 0.929
+ },
+ "ww/ja/mem_v4_3_1": {
+  "hash": "6b78e070ba",
+  "seconds": 6.749833,
+  "model": "gemini-3.8-live",
+  "transcript": "それ じゃあ 、 4 つ の 塔 の てっぺん に ある 装置 を 解放 すれ ば 、 結界 を 消し て 湖 の 白 へ 渡れる の ね 。",
+  "ratio": 0.841
+ },
+ "ww/en/mem_v4_3_1": {
+  "hash": "02dbb636e7",
+  "seconds": 7.19975,
+  "model": "gemini-3.8-live",
+  "transcript": " Then if we climb all 4 towers and unlock them, the barrier will vanish and we can cross to Lake Castle!",
+  "ratio": 1
+ },
+ "ww/ja/mem_v4_3_2": {
+  "hash": "ab9d3c2eee",
+  "seconds": 10.238417,
+  "model": "gemini-3.8-live",
+  "transcript": "はい！ 森の魔物にはファイアやアイス、盾を構える騎士にはサンダーが効きます。魔法と剣を組み合わせて戦ってください。",
+  "ratio": 1
+ },
+ "ww/en/mem_v4_3_2": {
+  "hash": "2955649cd8",
+  "seconds": 9.660083,
+  "model": "gemini-3.8-live",
+  "transcript": " Yes! Fire and Ice work wonders on forest monsters, and Thunder shatters enemy guards. Combine sword and magic!",
+  "ratio": 1
+ },
+ "ww/ja/mem_v4_4_0": {
+  "hash": "2efaa899e9",
+  "seconds": 8.050917,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "魔王軍の騎馬隊が谷を塞いだ！ 町の商人と旅人たちを安全な高台へ逃がす時間を稼いでくれ！",
+  "ratio": 1
+ },
+ "ww/en/mem_v4_4_0": {
+  "hash": "5cf8fe5170",
+  "seconds": 6.639792,
+  "model": "gemini-3.8-live",
+  "transcript": " The Shadow King's raiders blocked the canyon! Buy us time to get the merchants and travelers up",
+  "ratio": 0.906
+ },
+ "ww/ja/mem_v4_4_1": {
+  "hash": "4a3402e3ca",
+  "seconds": 5.686083,
+  "model": "gemini-3.8-live",
+  "transcript": "避難路は俺が確保した。みんな、馬とフックショットを使って、どんどん上登るんだ。",
+  "ratio": 0.972
+ },
+ "ww/en/mem_v4_4_1": {
+  "hash": "8bb2c2cef8",
+  "seconds": 5.706125,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "I cleared a path up the cliff. Use horses and your hook shot to climb above the canyon.",
+  "ratio": 1
+ },
+ "ww/ja/mem_v4_4_2": {
+  "hash": "c515650fad",
+  "seconds": 7.092083,
+  "model": "gemini-3.8-live",
+  "transcript": " ありがとう、みんなのおかげで誰一人ケガせずに済んだわ。次はみずうみの城で決着をつけましょう！",
+  "ratio": 1
+ },
+ "ww/en/mem_v4_4_2": {
+  "hash": "36fac0bcf9",
+  "seconds": 5.378917,
+  "model": "gemini-3.8-live",
+  "transcript": "Thank you both, everyone made it out safely. Now, let us head to the lake and end this.",
+  "ratio": 1
+ },
+ "ww/ja/mem_v4_5_0": {
+  "hash": "b0a405ff54",
+  "seconds": 10.476875,
+  "model": "gemini-3.8-live",
+  "transcript": "魔王 は 4 つ の 塔 すべて に 強力 な 魔物 を 配置 し て い ます 。 レベル を 上げ 、 街 の お 店 で 武器 や 指輪 を 強化 し て から 挑む の が 確実 です 。",
+  "ratio": 0.945
+ },
+ "ww/en/mem_v4_5_0": {
+  "hash": "21166b0747",
+  "seconds": 9.182542,
+  "model": "gemini-3.8-live",
+  "transcript": "The Shadow King stationed strong guards at every tower. Level up and upgrade your gear in town before challenging the castle.",
+  "ratio": 1
+ },
+ "ww/ja/mem_v4_5_1": {
+  "hash": "b4a2c10ee5",
+  "seconds": 5.313708,
+  "model": "gemini-3.8-live",
+  "transcript": "雪 目 さん 、 も し 私 に 何 か あっ たら あの 子 に この 言葉 を 伝え て ほしい の 。",
+  "ratio": 0.903
+ },
+ "ww/en/mem_v4_5_1": {
+  "hash": "655c5072d1",
+  "seconds": 7.282542,
+  "model": "gemini-3.8-live",
+  "transcript": "Yukime, if anything happens to me, please make sure our friend hears this message.",
+  "ratio": 1
+ },
+ "ww/ja/mem_v4_5_2": {
+  "hash": "1f2cc5b8ac",
+  "seconds": 9.279542,
+  "model": "gemini-3.8-live",
+  "transcript": "絶対 無理 し ない で 仲間 と 冒険 者 ギルド の 力 を 借り て 強く なっ て 私 湖 の 城 で ずっと 信じ て 待っ てる から 。",
+  "ratio": 0.898
+ },
+ "ww/en/mem_v4_5_2": {
+  "hash": "5dac122cce",
+  "seconds": 7.289792,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Do not push yourself alone. Grow stronger with the guild and our friends. I will wait for you at Lake Castle.",
+  "ratio": 1
+ },
+ "ww/ja/mem_v4_6_0": {
+  "hash": "0bfd68013d",
+  "seconds": 11.932833,
+  "model": "gemini-3.8-live",
+  "transcript": "あの 日 、 魔王 の 一撃 から 私 を かばっ て あなた は この 三橋 で 倒れ た の 。 私 が 城 へ 行く 代わり に あなた の 命 だけ は 救っ た わ 。",
+  "ratio": 0.98
+ },
+ "ww/en/mem_v4_6_0": {
+  "hash": "fd3d8c8c1d",
+  "seconds": 7.497542,
+  "model": "gemini-3.8-live",
+  "transcript": " That day, you took the Shadow King's strike for me right here on this pier. I surrendered myself so they would spare your life.",
+  "ratio": 1
+ },
+ "ww/ja/mem_v4_6_1": {
+  "hash": "d1127973eb",
+  "seconds": 9.177833,
+  "model": "gemini-3.8-live",
+  "transcript": " あれから1年、私は城の中からずっと祈っていたよ。あなたが元気になって、もう一度この桟橋に立ってくれる日を。",
+  "ratio": 1
+ },
+ "ww/en/mem_v4_6_1": {
+  "hash": "4e6054cecc",
+  "seconds": 6.891,
+  "model": "gemini-3.8-live",
+  "transcript": "For an entire year inside the castle, I prayed you would recover and stand on this pier once more.",
+  "ratio": 1
+ },
+ "ww/ja/mem_v4_6_2": {
+  "hash": "d258926a82",
+  "seconds": 9.176417,
+  "model": "gemini-3.8-live",
+  "transcript": "さあ 4 つ の 塔 を 解放 し て 光 の 橋 を 渡っ て き て 一緒 に 魔王 を 倒し て みんな で 緑 の 街 へ 帰ろう 。",
+  "ratio": 0.814
+ },
+ "ww/en/mem_v4_6_2": {
+  "hash": "aa02a4117b",
+  "seconds": 8.519333,
+  "model": "gemini-3.8-live",
+  "transcript": " Unlock all 4 towers and cross the bridge of light! Let us defeat the Shadow King and go home to Greenfield together!",
+  "ratio": 1
+ },
+ "ww/ja/v4_leon_first_0": {
+  "hash": "7fa7d2816d",
+  "seconds": 6.698458,
+  "model": "gemini-3.8-live",
+  "transcript": "お、ようやく目を覚ましたか。 俺は、緑の街の冒険者ギルド長レオンだ。",
+  "ratio": 0.813
+ },
+ "ww/ja/v4_leon_first_1": {
+  "hash": "23c2af10b1",
+  "seconds": 6.342208,
+  "model": "gemini-3.8-live",
+  "transcript": "君 が 眠っ て い た 1 年 の 間 俺 たち は 魔物 に 対抗 する ため に この ギルド を 立ち上げ た ん だ 。",
+  "ratio": 0.833
+ },
+ "ww/ja/v4_leon_first_2": {
+  "hash": "ef855e793d",
+  "seconds": 7.628875,
+  "model": "gemini-3.8-live",
+  "transcript": "魔物 を 倒し て レベル を 上げ 、 ギルド 依頼 の 報酬 で ゴールド と 経験 値 を 稼ごう 。 依頼 ボード を 開く ぞ 。",
+  "ratio": 1
+ },
+ "ww/en/v4_leon_first_0": {
+  "hash": "14eb521a80",
+  "seconds": 6.486833,
+  "model": "gemini-3.8-live",
+  "transcript": " You are finally awake! I am Leon, Master of the Greenfield Adventurers' Guild.",
+  "ratio": 1
+ },
+ "ww/en/v4_leon_first_1": {
+  "hash": "cc48d77935",
+  "seconds": 6.693417,
+  "model": "gemini-3.8-live",
+  "transcript": " While you recovered over the past year, we built this Guild to stand against the Shadow King's monsters.",
+  "ratio": 1
+ },
+ "ww/en/v4_leon_first_2": {
+  "hash": "3cfe098cde",
+  "seconds": 7.194667,
+  "model": "gemini-3.8-live",
+  "transcript": " Level up by fighting monsters and claim Guild quest bounties for Gold and EXP. Let us open the Quest Board!",
+  "ratio": 1
+ },
+ "ww/ja/v4_leon_idle_0": {
+  "hash": "7203f1bd0b",
+  "seconds": 7.321958,
+  "model": "gemini-3.8-live",
+  "transcript": "よく来たな。ギルド の 依頼 は 達成 し たら ここ で 報酬 ゴールド & 経験 値 を 受け取れる ぞ。",
+  "ratio": 1
+ },
+ "ww/ja/v4_leon_idle_1": {
+  "hash": "aef1277a9d",
+  "seconds": 4.181917,
+  "model": "gemini-3.8-live",
+  "transcript": "さあ 、 冒険 者 ギルド の 依頼 ボード を 確認 しよう 。",
+  "ratio": 1
+ },
+ "ww/en/v4_leon_idle_0": {
+  "hash": "904b4b232c",
+  "seconds": 5.262417,
+  "model": "gemini-3.8-live",
+  "transcript": " Welcome back to the Guild! Turn in completed quests here for Gold and EXP.",
+  "ratio": 1
+ },
+ "ww/en/v4_leon_idle_1": {
+  "hash": "fe0174fbf0",
+  "seconds": 3.3805,
+  "model": "gemini-3.8-live",
+  "transcript": " Let us check the Adventurers' Guild Quest Board!",
+  "ratio": 1
+ },
+ "ww/ja/v4_marco_first_0": {
+  "hash": "e3739bfe31",
+  "seconds": 6.215958,
+  "model": "gemini-3.8-live",
+  "transcript": "いらっしゃい 。緑の城の道具武器屋マルコ だ よ 。元気 に なっ て 本当 に よかっ た 。",
+  "ratio": 0.857
+ },
+ "ww/ja/v4_marco_first_1": {
+  "hash": "f7752f4c1a",
+  "seconds": 8.741792,
+  "model": "gemini-3.8-live",
+  "transcript": "ここではゴールドを使って回復ポーションや、矢、爆弾、それに剣、盾、魔力の指輪の永久強化が買えるんだ。",
+  "ratio": 1
+ },
+ "ww/ja/v4_marco_first_2": {
+  "hash": "9fcd607003",
+  "seconds": 5.918333,
+  "model": "gemini-3.8-live",
+  "transcript": "町の中は安全だから、冒険の前にしっかり準備していってね。お店を開くよ。",
+  "ratio": 1
+ },
+ "ww/en/v4_marco_first_0": {
+  "hash": "4a1ab37f4f",
+  "seconds": 7.210708,
+  "model": "gemini-3.8-live",
+  "transcript": "Welcome. I am Marco of the Greenfield Item in Gear Shop. So glad you are back on your feet.",
+  "ratio": 0.971
+ },
+ "ww/en/v4_marco_first_1": {
+  "hash": "68c07cfda2",
+  "seconds": 10.240708,
+  "model": "gemini-3.8-live",
+  "transcript": "Spend gold here on healing potions, mana potions, arrows, bombs, and permanent sword, shield, and magic ring upgrades.",
+  "ratio": 1
+ },
+ "ww/en/v4_marco_first_2": {
+  "hash": "90d302b6f0",
+  "seconds": 5.349917,
+  "model": "gemini-3.8-live",
+  "transcript": " Towns are completely safe from monsters, so stock up anytime! Opening the shop",
+  "ratio": 0.955
+ },
+ "ww/ja/v4_marco_idle_0": {
+  "hash": "a3eb57b03e",
+  "seconds": 4.177958,
+  "model": "gemini-3.8-live",
+  "transcript": "いらっしゃいませ。旅の道具や装備の強化が必要かな?",
+  "ratio": 1
+ },
+ "ww/ja/v4_marco_idle_1": {
+  "hash": "7af5749f47",
+  "seconds": 2.771958,
+  "model": "gemini-3.8-live",
+  "transcript": "さっそく品ぞろえを見ていってくれ！",
+  "ratio": 1
+ },
+ "ww/en/v4_marco_idle_0": {
+  "hash": "3ac2ccb5f3",
+  "seconds": 5.039542,
+  "model": "gemini-3.8-live",
+  "transcript": " Welcome! Need potions, arrows, or stronger gear for the road?",
+  "ratio": 1
+ },
+ "ww/en/v4_marco_idle_1": {
+  "hash": "2f51f24647",
+  "seconds": 1.942,
+  "model": "gemini-3.8-live",
+  "transcript": "Take a look at what is in stock.",
+  "ratio": 1
+ },
+ "ww/ja/v4_towa_n4_0": {
+  "hash": "0643c681e3",
+  "seconds": 7.19325,
+  "model": "gemini-3.8-live",
+  "transcript": "やったね。4つの結界島が全て解放されて、湖の白い光の橋がかかったよ。",
+  "ratio": 0.667
+ },
+ "ww/ja/v4_towa_n4_1": {
+  "hash": "4f51909bb3",
+  "seconds": 7.28575,
+  "model": "gemini-3.8-live",
+  "transcript": "中央 の 港町 の 三条 から 湖 の 白 へ 渡れる わ 。 姉 の 港 を 必ず 助け出し て 。",
+  "ratio": 0.657
+ },
+ "ww/en/v4_towa_n4_0": {
+  "hash": "a14ce66529",
+  "seconds": 7.518042,
+  "model": "gemini-3.8-live",
+  "transcript": " You did it! All 4 Barrier Towers are unlocked, and the bridge of light to Lake Castle has appeared!",
+  "ratio": 1
+ },
+ "ww/en/v4_towa_n4_1": {
+  "hash": "607f67f5a9",
+  "seconds": 4.537958,
+  "model": "gemini-3.8-live",
+  "transcript": "cross from Harbertown pier, and bring my sister Mina home safely.",
+  "ratio": 0.981
+ },
+ "ww/ja/v4_towa_first_0": {
+  "hash": "bea148b25d",
+  "seconds": 7.261583,
+  "model": "gemini-3.8-live",
+  "transcript": "は、やっと目を覚ましたんだね。みなの妹の都だよ。1年間ずっと心配してたんだから。",
+  "ratio": 0.707
+ },
+ "ww/ja/v4_towa_first_1": {
+  "hash": "c5d6eddae2",
+  "seconds": 10.842042,
+  "model": "gemini-3.8-live",
+  "transcript": "1 年 前 魔王 軍 が 街 を 襲っ た 時 、 あなた は 橋 で みんな を 守っ て 倒れ て しまっ た の 。 姉 の 未ナ は 今 も 湖 の 城 に 囚われ て いる わ 。",
+  "ratio": 0.763
+ },
+ "ww/ja/v4_towa_first_2": {
+  "hash": "c6518fa289",
+  "seconds": 11.521958,
+  "model": "gemini-3.8-live",
+  "transcript": "まずは緑の町の冒険者ギルドと道具武器屋によってそれから4つの結界塔を目指そう 1から4キー、または音声で魔法を使えるよ",
+  "ratio": 0.803
+ },
+ "ww/en/v4_towa_first_0": {
+  "hash": "8356082c51",
+  "seconds": 9.356292,
+  "model": "gemini-3.8-live",
+  "transcript": " Oh... you are finally awake! I am Towa, Mina's younger sister. We have been looking after you for a whole",
+  "ratio": 0.952
+ },
+ "ww/en/v4_towa_first_1": {
+  "hash": "034e5eae37",
+  "seconds": 8.587875,
+  "model": "gemini-3.8-live",
+  "transcript": "One year ago, you fell on the lake bridge, saving everyone from the Shadow Kings monsters, and Mina was taken to Lake Castle.",
+  "ratio": 1
+ },
+ "ww/en/v4_towa_first_2": {
+  "hash": "66d2f4a4f1",
+  "seconds": 11.626708,
+  "model": "gemini-3.8-live",
+  "transcript": "Visit the Adventurers Guild and shop right here in Greenfield Town, then head for the Four Barrier Towers. Try your magic with keys one to four or voice casting, too.",
+  "ratio": 0.902
+ },
+ "ww/ja/v4_gando_first_0": {
+  "hash": "906bc61bc9",
+  "seconds": 8.248917,
+  "model": "gemini-3.8-live",
+  "transcript": "お 、 やっと 起き た か 。 鍛冶屋 の が だ 。 1 年 も 寝込ん で た と は 思え ん 良い 目 を し てる な 。",
+  "ratio": 0.78
+ },
+ "ww/ja/v4_gando_first_1": {
+  "hash": "e5a597c39c",
+  "seconds": 14.0265,
+  "model": "gemini-3.8-live",
+  "transcript": "右後ろに剣、左後ろに盾を背負えるように整えてある。うまに乗れば剣はランスに変形し、エイチピー満タンで長押しすれば光の斬撃も放てるぞ！",
+  "ratio": 1
+ },
+ "ww/ja/v4_gando_first_2": {
+  "hash": "0b58110203",
+  "seconds": 9.514375,
+  "model": "gemini-3.8-live",
+  "transcript": "強敵 の 剣士 は 盾 で 防御 し て くる から 強 攻撃 や ファイアー サンダー で 防御 を 崩し て 戦う ん だ ぞ 。",
+  "ratio": 1
+ },
+ "ww/en/v4_gando_first_0": {
+  "hash": "34d4d70fec",
+  "seconds": 6.237458,
+  "model": "gemini-3.8-live",
+  "transcript": "Well, look who finally woke up. I am Gondo the Blacksmith. Glad to see you back in action.",
+  "ratio": 0.986
+ },
+ "ww/en/v4_gando_first_1": {
+  "hash": "fdf39ac29c",
+  "seconds": 15.322833,
+  "model": "gemini-3.8-live",
+  "transcript": " Your sword rests over your right shoulder and shield over your left. Ride a horse to turn it into a lance, or hold trigger at full HP for a Sword Beam!",
+  "ratio": 1
+ },
+ "ww/en/v4_gando_first_2": {
+  "hash": "0d4a094dc2",
+  "seconds": 8.514667,
+  "model": "gemini-3.8-live",
+  "transcript": "Tough swordsmen guard frontal slashes, break their stance with heavy swings, fire or thunder.",
+  "ratio": 1
+ },
+ "ww/ja/v4_gando_shield_0": {
+  "hash": "da5eafa0de",
+  "seconds": 7.145542,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "いい 。そこの木人で、盾の弾き返し（パリィ）を練習していくか？",
+  "ratio": 0.781
+ },
+ "ww/en/v4_gando_shield_0": {
+  "hash": "1283291e6c",
+  "seconds": 4.917167,
+  "model": "gemini-3.8-live",
+  "transcript": " That is a fine shield. Want to practice shield parrying on the training dummy?",
+  "ratio": 1
+ },
+ "ww/ja/v4_gando_idle_0": {
+  "hash": "960a74e168",
+  "seconds": 9.286833,
+  "model": "gemini-3.8-live",
+  "transcript": "光 の かけら が あれ ば ここ で 剣 を 鍛え られる ぞ 。 ゴールド なら マルコ の 道具 武器 屋 で も 強化 できる から な 。",
+  "ratio": 0.956
+ },
+ "ww/en/v4_gando_idle_0": {
+  "hash": "878f7e37ec",
+  "seconds": 7.462292,
+  "model": "gemini-3.8-live",
+  "transcript": "Bring light shards to temper your sword here, or visit Marco's shop to upgrade gear with gold.",
+  "ratio": 1
+ },
+ "ww/ja/v4_hana_first_0": {
+  "hash": "09e90d56b7",
+  "seconds": 8.185958,
+  "model": "gemini-3.8-live",
+  "transcript": "おかえりなさい!宿屋のハナよ。いちねんかんよく頑張ったわね、目が覚めて本当に安心したわ。",
+  "ratio": 1
+ },
+ "ww/ja/v4_hana_first_1": {
+  "hash": "979ecd5c9c",
+  "seconds": 7.959792,
+  "model": "gemini-3.8-live",
+  "transcript": "街の中 は 結界 と ヘイヘイ の おかげ で 魔物 は 絶対 に 入っ て こない から いつ で も 休み に 来 て ね 。",
+  "ratio": 0.875
+ },
+ "ww/ja/v4_hana_first_2": {
+  "hash": "fa462fbf22",
+  "seconds": 6.499,
+  "model": "gemini-3.8-live",
+  "transcript": "さあ 、 温かい シチュー を どうぞ 。 HP も MP も 全 回復 し て あげる わ 。",
+  "ratio": 0.767
+ },
+ "ww/en/v4_hana_first_0": {
+  "hash": "468256e448",
+  "seconds": 7.6215,
+  "model": "gemini-3.8-live",
+  "transcript": "Welcome back. I am Hanna of the Greenfield Inn. I am so relieved to see you awake after a whole year.",
+  "ratio": 0.987
+ },
+ "ww/en/v4_hana_first_1": {
+  "hash": "f566539893",
+  "seconds": 5.871958,
+  "model": "gemini-3.8-live",
+  "transcript": "Monsters can never enter our towns, so come rest whenever you are tired.",
+  "ratio": 1
+ },
+ "ww/en/v4_hana_first_2": {
+  "hash": "fb559c1124",
+  "seconds": 5.010542,
+  "model": "gemini-3.8-live",
+  "transcript": "Have some warm stew. It will restore all your HP and MP.",
+  "ratio": 1
+ },
+ "ww/ja/v4_hana_idle_0": {
+  "hash": "b50ce9f437",
+  "seconds": 8.288292,
+  "model": "gemini-3.8-live",
+  "transcript": " おかえりなさい！ 冒険で疲れたら、いつでも話しかけてね。エイチピーとエムピーを全回復",
+  "ratio": 0.857
  }
 }
