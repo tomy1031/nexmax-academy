@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-26T14:55:11.241Z",
- "count": 1554,
+ "generated": "2026-12-05T12:06:18.989Z",
+ "count": 1708,
  "lines": [
   {
    "id": "l01a/n1_0",
@@ -12435,1060 +12435,1236 @@
    "hash": "3d5537cb25"
   },
   {
-   "id": "ww/ja/mem_1_0",
+   "id": "ww/ja/mem_v4_1_0",
    "who": "aria",
    "voice": "Aoede",
-   "text": "空の環が砕けて、黒い霧が島を飲み込んだ……私を庇って倒れたあなたは、この丘の眠りで必ず助かるわ。",
-   "style": "ファンタジー冒険の風の巫女アリアとして、澄んだ声で優しく芯を込めて自然に語ってください。",
-   "hash": "f367cb3fba"
+   "text": "魔王の魔物たちが町に攻めてきたの……！ 私がみずうみの城へ行くから、みんなを逃がして。ケガをしたあなたはここでしっかり休んで！",
+   "style": "主人公の幼なじみ・ミナとして、澄んだ声で優しく芯を込めて自然に語ってください。",
+   "hash": "28be6d557d"
   },
   {
-   "id": "ww/en/mem_1_0",
+   "id": "ww/en/mem_v4_1_0",
    "who": "aria",
    "voice": "Aoede",
-   "text": "The Sky-Ring shattered and the black mist swallowed our island... You fell protecting me, so this sacred slumber will save your life.",
-   "style": "Speak as Aria, a gentle yet resolute wind maiden in a fantasy adventure. Natural, heartfelt, clear.",
-   "hash": "2d4ca43a9e"
+   "text": "The Shadow King's monsters are attacking our town! I will go to Lake Castle to buy time—please rest here until your wounds heal!",
+   "style": "Speak as Mina, the hero's warm, brave childhood friend and healer in a classic RPG. Natural, heartfelt, clear.",
+   "hash": "4359033f1e"
   },
   {
-   "id": "ww/ja/mem_1_1",
+   "id": "ww/ja/mem_v4_1_1",
    "who": "towa",
    "voice": "Laomedeia",
-   "text": "お姉ちゃん、一人で湖へ行くの！？ 騎士様が目覚めるまで、私がずっとこの丘で待ってるから！",
-   "style": "アリアの妹トワとして、明るく真っ直ぐな若い女性の声で自然に話してください。",
-   "hash": "3c895cd8b6"
+   "text": "お姉ちゃん、一人で魔王の城に行くなんてダメだよ！ ……わかった、騎士さんが目を覚ますまで私が絶対にここで看病するからね！",
+   "style": "ミナの妹トワとして、明るく真っ直ぐな若い女性の声で自然に話してください。",
+   "hash": "ffe017b138"
   },
   {
-   "id": "ww/en/mem_1_1",
+   "id": "ww/en/mem_v4_1_1",
    "who": "towa",
    "voice": "Laomedeia",
-   "text": "Sister, you are going to the lake alone?! I promise I will wait right here on this hill until the knight wakes up!",
-   "style": "Speak as Towa, Aria's warm and earnest younger sister. Bright, clear, encouraging young woman.",
-   "hash": "f7f891faec"
+   "text": "Mina, you cannot go to the Shadow King's castle alone! ...Okay, I promise I will take care of our friend here until they wake up!",
+   "style": "Speak as Towa, Mina's warm and earnest younger sister. Bright, clear, encouraging young woman.",
+   "hash": "eef832c59b"
   },
   {
-   "id": "ww/ja/mem_1_2",
+   "id": "ww/ja/mem_v4_1_2",
    "who": "aria",
    "voice": "Aoede",
-   "text": "お願い、目を覚ましたら――四つの鐘の塔を鳴らして、湖の奥で待つ私を助けに来て。剣と翼はここに残すわ。",
-   "style": "ファンタジー冒険の風の巫女アリアとして、澄んだ声で優しく芯を込めて自然に語ってください。",
-   "hash": "df1da84ced"
+   "text": "ごめんね、トワ。目が覚めたら伝えて――「よっつの結界塔を壊せば、みずうみの城への橋が開く。必ず助けに来て」って！",
+   "style": "主人公の幼なじみ・ミナとして、澄んだ声で優しく芯を込めて自然に語ってください。",
+   "hash": "6f149f8153"
   },
   {
-   "id": "ww/en/mem_1_2",
+   "id": "ww/en/mem_v4_1_2",
    "who": "aria",
    "voice": "Aoede",
-   "text": "Please, when you awaken... ring the four Bell Towers and come save me at the heart of the lake. I leave your sword and glider here.",
-   "style": "Speak as Aria, a gentle yet resolute wind maiden in a fantasy adventure. Natural, heartfelt, clear.",
-   "hash": "9edc6b5bf0"
+   "text": "Thank you, Towa. When they wake up, tell them: \"Break the 4 Barrier Towers to open the bridge to Lake Castle, and come rescue me!\"",
+   "style": "Speak as Mina, the hero's warm, brave childhood friend and healer in a classic RPG. Natural, heartfelt, clear.",
+   "hash": "565c740247"
   },
   {
-   "id": "ww/ja/mem_2_0",
+   "id": "ww/ja/mem_v4_2_0",
    "who": "gando",
    "voice": "Charon",
-   "text": "騎士よ、お前の愛剣を打ち直したぞ。うまに跨ればランスに変わり、体力が満ちれば光の斬撃を放つ名剣だ。",
+   "text": "お前のために特製の剣をきたえ直したぞ。うまに乗れば長いランスに変わり、体力が満タンなら光の斬撃を飛ばせるんだ。",
    "style": "老鍛冶屋ガンド爺として、渋く温かみのある年配男性の声で頼もしく話してください。",
-   "hash": "e531fc8f38"
+   "hash": "7f4a8870cd"
   },
   {
-   "id": "ww/en/mem_2_0",
+   "id": "ww/en/mem_v4_2_0",
    "who": "gando",
    "voice": "Charon",
-   "text": "Knight, I have reforged your blade. Mount a steed and it becomes a lance; at full strength, it fires a beam of azure wind.",
-   "style": "Speak as Old Gando, a gruff yet warm-hearted elderly village blacksmith.",
-   "hash": "c9d21dac6a"
+   "text": "I forged a special blade for you. On horseback it becomes a long lance, and at full health it fires a wave of light.",
+   "style": "Speak as Old Gando, a gruff yet warm-hearted elderly town blacksmith.",
+   "hash": "a833f848c4"
   },
   {
-   "id": "ww/ja/mem_2_1",
+   "id": "ww/ja/mem_v4_2_1",
    "who": "aria",
    "voice": "Aoede",
-   "text": "ガンド爺、クロ、村のみんなをお願い。私たち二人で湖へ行き、暴走した光の核を必ず封じてくるわ。",
-   "style": "ファンタジー冒険の風の巫女アリアとして、澄んだ声で優しく芯を込めて自然に語ってください。",
-   "hash": "cfe252f8f2"
+   "text": "ガンドさん、クロさん、町の防衛をお願いします。私たちは橋の向こうで魔物の親玉を食い止めてきます！",
+   "style": "主人公の幼なじみ・ミナとして、澄んだ声で優しく芯を込めて自然に語ってください。",
+   "hash": "14c6c92a3d"
   },
   {
-   "id": "ww/en/mem_2_1",
+   "id": "ww/en/mem_v4_2_1",
    "who": "aria",
    "voice": "Aoede",
-   "text": "Gando, Kuro, please keep the villagers safe. The two of us will ride to the lake and seal the runaway core.",
-   "style": "Speak as Aria, a gentle yet resolute wind maiden in a fantasy adventure. Natural, heartfelt, clear.",
-   "hash": "c0bfe3a252"
+   "text": "Gando, Kuro, please keep the townspeople safe. We will hold the monsters back at the lake bridge!",
+   "style": "Speak as Mina, the hero's warm, brave childhood friend and healer in a classic RPG. Natural, heartfelt, clear.",
+   "hash": "26869569e8"
   },
   {
-   "id": "ww/ja/mem_2_2",
+   "id": "ww/ja/mem_v4_2_2",
    "who": "gando",
    "voice": "Charon",
-   "text": "約束だぞ、二人とも生きて戻ってこい。村の焚き火は、お前たちが帰る日まで絶対に絶やさん！",
+   "text": "無茶はするなよ。二人とも絶対に生きてミドリノ町へ帰ってこい！ 町の灯りはわしらが守り抜く！",
    "style": "老鍛冶屋ガンド爺として、渋く温かみのある年配男性の声で頼もしく話してください。",
-   "hash": "354054dff4"
+   "hash": "b21e0ea305"
   },
   {
-   "id": "ww/en/mem_2_2",
+   "id": "ww/en/mem_v4_2_2",
    "who": "gando",
    "voice": "Charon",
-   "text": "Swear you will both come back alive. We will never let the village bonfires go out until the day you return!",
-   "style": "Speak as Old Gando, a gruff yet warm-hearted elderly village blacksmith.",
-   "hash": "2fbdb66f18"
+   "text": "Do not be reckless. Both of you swear you will come back to Greenfield alive! We will guard the town!",
+   "style": "Speak as Old Gando, a gruff yet warm-hearted elderly town blacksmith.",
+   "hash": "a0bf34805c"
   },
   {
-   "id": "ww/ja/mem_3_0",
+   "id": "ww/ja/mem_v4_3_0",
    "who": "sera",
    "voice": "Sulafat",
-   "text": "アリア様、森の風が止まり、動物たちまで怯えています。空の環はなぜ落ちてしまったのですか？",
-   "style": "森の守り手セラとして、静かで凛とした穏やかな女性の声で話してください。",
-   "hash": "966597489d"
+   "text": "ミナさん、調べてわかりました。みずうみの城を覆う結界は、島の東西南北にあるよっつの塔から魔力を送られています。",
+   "style": "キノハの町の魔法学者セラとして、知的で穏やかな女性の声で話してください。",
+   "hash": "1427acc3b9"
   },
   {
-   "id": "ww/en/mem_3_0",
+   "id": "ww/en/mem_v4_3_0",
    "who": "sera",
    "voice": "Sulafat",
-   "text": "Lady Aria, the forest winds have died and even the animals are trembling. Why did the Sky-Ring fall?",
-   "style": "Speak as Sera, a serene and dignified forest keeper.",
-   "hash": "75221d763e"
+   "text": "Mina, I found the truth. The barrier around Lake Castle is powered by the 4 towers across the island.",
+   "style": "Speak as Sera, a calm and knowledgeable scholar at the forest Guild branch.",
+   "hash": "d3fc0c5609"
   },
   {
-   "id": "ww/ja/mem_3_1",
+   "id": "ww/ja/mem_v4_3_1",
    "who": "aria",
    "voice": "Aoede",
-   "text": "みずうみに落ちた「風の心臓」は、邪悪な怪物じゃないの。砕けてひとりぼっちになり、苦しんで黒い霧を吐いているだけ。",
-   "style": "ファンタジー冒険の風の巫女アリアとして、澄んだ声で優しく芯を込めて自然に語ってください。",
-   "hash": "a0b63a676a"
+   "text": "それじゃあ、よっつの塔のてっぺんにある装置を解放すれば、結界を消してみずうみの城へ渡れるのね！",
+   "style": "主人公の幼なじみ・ミナとして、澄んだ声で優しく芯を込めて自然に語ってください。",
+   "hash": "6b78e070ba"
   },
   {
-   "id": "ww/en/mem_3_1",
+   "id": "ww/en/mem_v4_3_1",
    "who": "aria",
    "voice": "Aoede",
-   "text": "The Windheart that fell into the lake is not an evil monster. It was shattered and left alone, weeping dark mist in pain.",
-   "style": "Speak as Aria, a gentle yet resolute wind maiden in a fantasy adventure. Natural, heartfelt, clear.",
-   "hash": "2d5e9f7922"
+   "text": "Then if we climb all 4 towers and unlock them, the barrier will vanish and we can cross to Lake Castle!",
+   "style": "Speak as Mina, the hero's warm, brave childhood friend and healer in a classic RPG. Natural, heartfelt, clear.",
+   "hash": "02dbb636e7"
   },
   {
-   "id": "ww/ja/mem_3_2",
-   "who": "aria",
-   "voice": "Aoede",
-   "text": "だから滅ぼすのではなく、四つの鐘の音で心を鎮めるの。森の鐘が再び鳴る日を信じていて。",
-   "style": "ファンタジー冒険の風の巫女アリアとして、澄んだ声で優しく芯を込めて自然に語ってください。",
-   "hash": "8b86d3b125"
+   "id": "ww/ja/mem_v4_3_2",
+   "who": "sera",
+   "voice": "Sulafat",
+   "text": "はい！ 森の魔物にはファイアやアイス、盾を構える騎士にはサンダーが効きます。魔法と剣を組み合わせて戦ってください。",
+   "style": "キノハの町の魔法学者セラとして、知的で穏やかな女性の声で話してください。",
+   "hash": "ab9d3c2eee"
   },
   {
-   "id": "ww/en/mem_3_2",
-   "who": "aria",
-   "voice": "Aoede",
-   "text": "So we must not destroy it—we must soothe it with the four Bell Towers. Hold faith until the forest bell rings again.",
-   "style": "Speak as Aria, a gentle yet resolute wind maiden in a fantasy adventure. Natural, heartfelt, clear.",
-   "hash": "dcb09159d4"
+   "id": "ww/en/mem_v4_3_2",
+   "who": "sera",
+   "voice": "Sulafat",
+   "text": "Yes! Fire and Ice work wonders on forest monsters, and Thunder shatters enemy guards. Combine sword and magic!",
+   "style": "Speak as Sera, a calm and knowledgeable scholar at the forest Guild branch.",
+   "hash": "2955649cd8"
   },
   {
-   "id": "ww/ja/mem_4_0",
+   "id": "ww/ja/mem_v4_4_0",
    "who": "ruka",
    "voice": "Alnilam",
-   "text": "アリア、騎士よ！ 黒い魔物の群れが谷を塞いだ！ まだ避難しきれない仲間がいるんだ！",
-   "style": "隊商長ルカとして、快活で豪快な男性の声で話してください。",
-   "hash": "09e29164ff"
+   "text": "魔王軍の騎馬隊が谷を塞いだ！ 町の商人と旅人たちを安全な高台へ逃がす時間を稼いでくれ！",
+   "style": "大市場の商人頭ルカとして、快活で豪快な男性の声で話してください。",
+   "hash": "2efaa899e9"
   },
   {
-   "id": "ww/en/mem_4_0",
+   "id": "ww/en/mem_v4_4_0",
    "who": "ruka",
    "voice": "Alnilam",
-   "text": "Aria! Knight! A horde of shadow beasts has blocked the canyon, and our people are still evacuating!",
-   "style": "Speak as Ruka, a spirited and friendly caravan master.",
-   "hash": "f077d3f949"
+   "text": "The Shadow King's raiders blocked the canyon! Buy us time to get the merchants and travelers up to safety!",
+   "style": "Speak as Ruka, a spirited and friendly market town chief merchant.",
+   "hash": "5cf8fe5170"
   },
   {
-   "id": "ww/ja/mem_4_1",
+   "id": "ww/ja/mem_v4_4_1",
    "who": "zaji",
    "voice": "Sadachbia",
-   "text": "俺が崖の上へ道を作って皆を逃がす！ あんたたちは馬を飛ばして、湖の心臓を止めに行ってくれ！",
-   "style": "崖登りの名人ザジとして、エネルギッシュで気さくな男性の声で話してください。",
-   "hash": "b63ff451ce"
+   "text": "避難路は俺が確保した！ みんな、馬とフックショットを使ってどんどん上へ登るんだ！",
+   "style": "峡谷ガイドのザジとして、エネルギッシュで気さくな男性の声で話してください。",
+   "hash": "4a3402e3ca"
   },
   {
-   "id": "ww/en/mem_4_1",
+   "id": "ww/en/mem_v4_4_1",
    "who": "zaji",
    "voice": "Sadachbia",
-   "text": "I will lead everyone up the cliffs to safety! Ride your horses straight to the lake and stop that core!",
-   "style": "Speak as Zaji, an upbeat and adventurous mountaineer.",
-   "hash": "e67658764d"
+   "text": "I cleared a path up the cliff! Use horses and your Hookshot to climb above the canyon!",
+   "style": "Speak as Zaji, an upbeat and adventurous canyon mountaineer.",
+   "hash": "8bb2c2cef8"
   },
   {
-   "id": "ww/ja/mem_4_2",
+   "id": "ww/ja/mem_v4_4_2",
    "who": "aria",
    "voice": "Aoede",
-   "text": "ありがとう、二人とも！ さあ行こう――私たちの背中を信じてくれたみんなの明日のために！",
-   "style": "ファンタジー冒険の風の巫女アリアとして、澄んだ声で優しく芯を込めて自然に語ってください。",
-   "hash": "8f362ea2b7"
+   "text": "ありがとう、みんなのおかげで誰一人ケガせずに済んだわ。次はみずうみの城で決着をつけましょう！",
+   "style": "主人公の幼なじみ・ミナとして、澄んだ声で優しく芯を込めて自然に語ってください。",
+   "hash": "c515650fad"
   },
   {
-   "id": "ww/en/mem_4_2",
+   "id": "ww/en/mem_v4_4_2",
    "who": "aria",
    "voice": "Aoede",
-   "text": "Thank you both! Come, my knight—for the tomorrow of everyone who trusted our backs!",
-   "style": "Speak as Aria, a gentle yet resolute wind maiden in a fantasy adventure. Natural, heartfelt, clear.",
-   "hash": "83aae56691"
+   "text": "Thank you both—everyone made it out safely. Now let us head to the lake and end this!",
+   "style": "Speak as Mina, the hero's warm, brave childhood friend and healer in a classic RPG. Natural, heartfelt, clear.",
+   "hash": "36fac0bcf9"
   },
   {
-   "id": "ww/ja/mem_5_0",
+   "id": "ww/ja/mem_v4_5_0",
    "who": "yukime",
    "voice": "Erinome",
-   "text": "古い星図の解読が終わりました。四つの鐘の塔が同時に響けば、湖へ光の橋が架かり、封印を解けます。",
-   "style": "雪山の観測者ユキメとして、知的で落ち着いた澄んだ女性の声で話してください。",
-   "hash": "20ede341aa"
+   "text": "魔王はよっつの塔すべてに強力な魔物を配置しています。レベルを上げ、町の店で武器や指輪を強化してから挑むのが確実です。",
+   "style": "北の砦の司令官ユキメとして、知的で凛とした澄んだ女性の声で話してください。",
+   "hash": "b0a405ff54"
   },
   {
-   "id": "ww/en/mem_5_0",
+   "id": "ww/en/mem_v4_5_0",
    "who": "yukime",
    "voice": "Erinome",
-   "text": "I finished decoding the ancient star chart. When all four Bell Towers chime together, a bridge of light opens across the lake.",
-   "style": "Speak as Yukime, a calm, observant scholar at a snowy mountain outpost.",
-   "hash": "252dd70526"
+   "text": "The Shadow King stationed strong guards at every tower. Level up and upgrade your gear in town before challenging the castle.",
+   "style": "Speak as Yukime, a calm, resolute commander of the northern snow bastion.",
+   "hash": "21166b0747"
   },
   {
-   "id": "ww/ja/mem_5_1",
+   "id": "ww/ja/mem_v4_5_1",
    "who": "aria",
    "voice": "Aoede",
-   "text": "でも、今の私ひとりでは封印を維持するのが精一杯。いつか騎士が目覚めたときのために、この記録を残して。",
-   "style": "ファンタジー冒険の風の巫女アリアとして、澄んだ声で優しく芯を込めて自然に語ってください。",
-   "hash": "86449726a9"
+   "text": "ユキメさん、もし私に何かあったら、あの子にこの言葉を伝えてほしいの。",
+   "style": "主人公の幼なじみ・ミナとして、澄んだ声で優しく芯を込めて自然に語ってください。",
+   "hash": "b4a2c10ee5"
   },
   {
-   "id": "ww/en/mem_5_1",
+   "id": "ww/en/mem_v4_5_1",
    "who": "aria",
    "voice": "Aoede",
-   "text": "Right now, holding the seal takes everything I have. Leave this record for the day my knight awakens.",
-   "style": "Speak as Aria, a gentle yet resolute wind maiden in a fantasy adventure. Natural, heartfelt, clear.",
-   "hash": "3d6a25ff6a"
+   "text": "Yukime, if anything happens to me, please make sure our friend hears this message.",
+   "style": "Speak as Mina, the hero's warm, brave childhood friend and healer in a classic RPG. Natural, heartfelt, clear.",
+   "hash": "655c5072d1"
   },
   {
-   "id": "ww/ja/mem_5_2",
+   "id": "ww/ja/mem_v4_5_2",
    "who": "aria",
    "voice": "Aoede",
-   "text": "つたえてほしいの――「どうか自分を責めないで。四つの風を連れて、もう一度会いに来て」と。",
-   "style": "ファンタジー冒険の風の巫女アリアとして、澄んだ声で優しく芯を込めて自然に語ってください。",
-   "hash": "0b3f943ff7"
+   "text": "「絶対に無理しないで、仲間と冒険者ギルドの力を借りて強くなって。私、みずうみの城でずっと信じて待ってるから！」",
+   "style": "主人公の幼なじみ・ミナとして、澄んだ声で優しく芯を込めて自然に語ってください。",
+   "hash": "1f2cc5b8ac"
   },
   {
-   "id": "ww/en/mem_5_2",
+   "id": "ww/en/mem_v4_5_2",
    "who": "aria",
    "voice": "Aoede",
-   "text": "Tell them this: please do not blame yourself. Bring the four winds back, and come see me once more.",
-   "style": "Speak as Aria, a gentle yet resolute wind maiden in a fantasy adventure. Natural, heartfelt, clear.",
-   "hash": "98104492e1"
+   "text": "\"Do not push yourself alone—grow stronger with the Guild and our friends. I will wait for you at Lake Castle!\"",
+   "style": "Speak as Mina, the hero's warm, brave childhood friend and healer in a classic RPG. Natural, heartfelt, clear.",
+   "hash": "5dac122cce"
   },
   {
-   "id": "ww/ja/mem_6_0",
+   "id": "ww/ja/mem_v4_6_0",
    "who": "aria",
    "voice": "Aoede",
-   "text": "これが最後の記憶。あの日、暴走した光のやいばから私をかばって、あなたはここで倒れたの。",
-   "style": "ファンタジー冒険の風の巫女アリアとして、澄んだ声で優しく芯を込めて自然に語ってください。",
-   "hash": "27ed497cb4"
+   "text": "あの日、魔王の一撃から私をかばって、あなたはこの桟橋で倒れたの。私が城へ行く代わりに、あなたの命だけは救ったわ。",
+   "style": "主人公の幼なじみ・ミナとして、澄んだ声で優しく芯を込めて自然に語ってください。",
+   "hash": "0bfd68013d"
   },
   {
-   "id": "ww/en/mem_6_0",
+   "id": "ww/en/mem_v4_6_0",
    "who": "aria",
    "voice": "Aoede",
-   "text": "...This is our final memory. That day, you stepped in front of the runaway blade of light and fell right here to save me.",
-   "style": "Speak as Aria, a gentle yet resolute wind maiden in a fantasy adventure. Natural, heartfelt, clear.",
-   "hash": "0bf5fb9a9a"
+   "text": "That day, you took the Shadow King's strike for me right here on this pier. I surrendered myself so they would spare your life.",
+   "style": "Speak as Mina, the hero's warm, brave childhood friend and healer in a classic RPG. Natural, heartfelt, clear.",
+   "hash": "fd3d8c8c1d"
   },
   {
-   "id": "ww/ja/mem_6_1",
+   "id": "ww/ja/mem_v4_6_1",
    "who": "aria",
    "voice": "Aoede",
-   "text": "じゅうねんもの間、私はみずうみの中央で凪の心臓を抱きしめ続けてきたわ。あなたが目を覚まし、風を運んでくれると信じて。",
-   "style": "ファンタジー冒険の風の巫女アリアとして、澄んだ声で優しく芯を込めて自然に語ってください。",
-   "hash": "75f7db3096"
+   "text": "あれから1年、私は城の中からずっと祈っていたよ。あなたが元気になって、もう一度この桟橋に立ってくれる日を。",
+   "style": "主人公の幼なじみ・ミナとして、澄んだ声で優しく芯を込めて自然に語ってください。",
+   "hash": "d1127973eb"
   },
   {
-   "id": "ww/en/mem_6_1",
+   "id": "ww/en/mem_v4_6_1",
    "who": "aria",
    "voice": "Aoede",
-   "text": "For ten long years, I have held the Stillheart at the center of the lake—believing you would wake and carry the wind back.",
-   "style": "Speak as Aria, a gentle yet resolute wind maiden in a fantasy adventure. Natural, heartfelt, clear.",
-   "hash": "bec4fc7056"
+   "text": "For an entire year inside the castle, I prayed you would recover and stand on this pier once more.",
+   "style": "Speak as Mina, the hero's warm, brave childhood friend and healer in a classic RPG. Natural, heartfelt, clear.",
+   "hash": "4e6054cecc"
   },
   {
-   "id": "ww/ja/mem_6_2",
+   "id": "ww/ja/mem_v4_6_2",
    "who": "aria",
    "voice": "Aoede",
-   "text": "さあ、光の橋を渡って来て。あなたの歩みと四つの鐘の音で、今こそユラ島に本当の朝を取り戻しましょう！",
-   "style": "ファンタジー冒険の風の巫女アリアとして、澄んだ声で優しく芯を込めて自然に語ってください。",
-   "hash": "117204c45d"
+   "text": "さあ、よっつの塔を解放して光の橋を渡って来て！ 一緒に魔王を倒して、みんなでミドリノ町へ帰ろう！",
+   "style": "主人公の幼なじみ・ミナとして、澄んだ声で優しく芯を込めて自然に語ってください。",
+   "hash": "d258926a82"
   },
   {
-   "id": "ww/en/mem_6_2",
+   "id": "ww/en/mem_v4_6_2",
    "who": "aria",
    "voice": "Aoede",
-   "text": "Now cross the bridge of light. With your footsteps and the four bells, let us bring a true dawn back to Yura Island!",
-   "style": "Speak as Aria, a gentle yet resolute wind maiden in a fantasy adventure. Natural, heartfelt, clear.",
-   "hash": "3c2229096c"
+   "text": "Unlock all 4 towers and cross the bridge of light! Let us defeat the Shadow King and go home to Greenfield together!",
+   "style": "Speak as Mina, the hero's warm, brave childhood friend and healer in a classic RPG. Natural, heartfelt, clear.",
+   "hash": "aa02a4117b"
   },
   {
-   "id": "ww/ja/gando_mem_0",
+   "id": "ww/ja/v4_leon_first_0",
+   "who": "leon",
+   "voice": "Zubenelgenubi",
+   "text": "おお、ようやく目を覚ましたか！ 俺はミドリノ町の冒険者ギルド長、レオンだ。",
+   "style": "冒険者ギルド長レオンとして、頼もしく温かみのある力強い男性の声で話してください。",
+   "hash": "7fa7d2816d"
+  },
+  {
+   "id": "ww/ja/v4_leon_first_1",
+   "who": "leon",
+   "voice": "Zubenelgenubi",
+   "text": "君が眠っていたいちねんのあいだ、俺たちは魔物に対抗するためにこのギルドを立ち上げたんだ。",
+   "style": "冒険者ギルド長レオンとして、頼もしく温かみのある力強い男性の声で話してください。",
+   "hash": "23c2af10b1"
+  },
+  {
+   "id": "ww/ja/v4_leon_first_2",
+   "who": "leon",
+   "voice": "Zubenelgenubi",
+   "text": "魔物を倒してレベルを上げ、ギルド依頼の報酬でゴールドと経験値を稼ごう。依頼ボードを開くぞ！",
+   "style": "冒険者ギルド長レオンとして、頼もしく温かみのある力強い男性の声で話してください。",
+   "hash": "ef855e793d"
+  },
+  {
+   "id": "ww/en/v4_leon_first_0",
+   "who": "leon",
+   "voice": "Zubenelgenubi",
+   "text": "You are finally awake! I am Leon, Master of the Greenfield Adventurers' Guild.",
+   "style": "Speak as Leon, the dependable and encouraging Master of the Adventurers' Guild. Strong, warm male voice.",
+   "hash": "14eb521a80"
+  },
+  {
+   "id": "ww/en/v4_leon_first_1",
+   "who": "leon",
+   "voice": "Zubenelgenubi",
+   "text": "While you recovered over the past year, we built this Guild to stand against the Shadow King's monsters.",
+   "style": "Speak as Leon, the dependable and encouraging Master of the Adventurers' Guild. Strong, warm male voice.",
+   "hash": "cc48d77935"
+  },
+  {
+   "id": "ww/en/v4_leon_first_2",
+   "who": "leon",
+   "voice": "Zubenelgenubi",
+   "text": "Level up by fighting monsters and claim Guild quest bounties for Gold and EXP. Let us open the Quest Board!",
+   "style": "Speak as Leon, the dependable and encouraging Master of the Adventurers' Guild. Strong, warm male voice.",
+   "hash": "3cfe098cde"
+  },
+  {
+   "id": "ww/ja/v4_leon_idle_0",
+   "who": "leon",
+   "voice": "Zubenelgenubi",
+   "text": "よく来たな！ ギルドの依頼は達成したらここで報酬（ゴールド＆経験値）を受け取れるぞ。",
+   "style": "冒険者ギルド長レオンとして、頼もしく温かみのある力強い男性の声で話してください。",
+   "hash": "7203f1bd0b"
+  },
+  {
+   "id": "ww/ja/v4_leon_idle_1",
+   "who": "leon",
+   "voice": "Zubenelgenubi",
+   "text": "さあ、冒険者ギルドの依頼ボードを確認しよう！",
+   "style": "冒険者ギルド長レオンとして、頼もしく温かみのある力強い男性の声で話してください。",
+   "hash": "aef1277a9d"
+  },
+  {
+   "id": "ww/en/v4_leon_idle_0",
+   "who": "leon",
+   "voice": "Zubenelgenubi",
+   "text": "Welcome back to the Guild! Turn in completed quests here for Gold and EXP.",
+   "style": "Speak as Leon, the dependable and encouraging Master of the Adventurers' Guild. Strong, warm male voice.",
+   "hash": "904b4b232c"
+  },
+  {
+   "id": "ww/en/v4_leon_idle_1",
+   "who": "leon",
+   "voice": "Zubenelgenubi",
+   "text": "Let us check the Adventurers' Guild Quest Board!",
+   "style": "Speak as Leon, the dependable and encouraging Master of the Adventurers' Guild. Strong, warm male voice.",
+   "hash": "fe0174fbf0"
+  },
+  {
+   "id": "ww/ja/v4_marco_first_0",
+   "who": "marco",
+   "voice": "Achird",
+   "text": "いらっしゃい！ ミドリノ町の道具・武器屋マルコだよ。元気になって本当によかった！",
+   "style": "町の道具・武器屋マルコとして、明るく気さくな商人男性の声で親しみやすく話してください。",
+   "hash": "e3739bfe31"
+  },
+  {
+   "id": "ww/ja/v4_marco_first_1",
+   "who": "marco",
+   "voice": "Achird",
+   "text": "ここではゴールドを使って回復ポーションや矢・爆弾、それに剣・盾・魔力の指輪の永久強化が買えるんだ。",
+   "style": "町の道具・武器屋マルコとして、明るく気さくな商人男性の声で親しみやすく話してください。",
+   "hash": "f7752f4c1a"
+  },
+  {
+   "id": "ww/ja/v4_marco_first_2",
+   "who": "marco",
+   "voice": "Achird",
+   "text": "町の中は安全だから、冒険の前にしっかり準備していってね！ お店を開くよ！",
+   "style": "町の道具・武器屋マルコとして、明るく気さくな商人男性の声で親しみやすく話してください。",
+   "hash": "9fcd607003"
+  },
+  {
+   "id": "ww/en/v4_marco_first_0",
+   "who": "marco",
+   "voice": "Achird",
+   "text": "Welcome! I am Marco of the Greenfield Item & Gear Shop. So glad you are back on your feet!",
+   "style": "Speak as Marco, a cheerful and welcoming town item & gear shopkeeper. Friendly, lively male voice.",
+   "hash": "4a1ab37f4f"
+  },
+  {
+   "id": "ww/en/v4_marco_first_1",
+   "who": "marco",
+   "voice": "Achird",
+   "text": "Spend Gold here on healing potions, mana potions, arrows, bombs, and permanent sword, shield, and magic ring upgrades.",
+   "style": "Speak as Marco, a cheerful and welcoming town item & gear shopkeeper. Friendly, lively male voice.",
+   "hash": "68c07cfda2"
+  },
+  {
+   "id": "ww/en/v4_marco_first_2",
+   "who": "marco",
+   "voice": "Achird",
+   "text": "Towns are completely safe from monsters, so stock up anytime! Opening the shop now!",
+   "style": "Speak as Marco, a cheerful and welcoming town item & gear shopkeeper. Friendly, lively male voice.",
+   "hash": "90d302b6f0"
+  },
+  {
+   "id": "ww/ja/v4_marco_idle_0",
+   "who": "marco",
+   "voice": "Achird",
+   "text": "いらっしゃいませ！ 旅の道具や装備の強化が必要かな？",
+   "style": "町の道具・武器屋マルコとして、明るく気さくな商人男性の声で親しみやすく話してください。",
+   "hash": "a3eb57b03e"
+  },
+  {
+   "id": "ww/ja/v4_marco_idle_1",
+   "who": "marco",
+   "voice": "Achird",
+   "text": "さっそく品ぞろえを見ていってくれ！",
+   "style": "町の道具・武器屋マルコとして、明るく気さくな商人男性の声で親しみやすく話してください。",
+   "hash": "7af5749f47"
+  },
+  {
+   "id": "ww/en/v4_marco_idle_0",
+   "who": "marco",
+   "voice": "Achird",
+   "text": "Welcome! Need potions, arrows, or stronger gear for the road?",
+   "style": "Speak as Marco, a cheerful and welcoming town item & gear shopkeeper. Friendly, lively male voice.",
+   "hash": "3ac2ccb5f3"
+  },
+  {
+   "id": "ww/en/v4_marco_idle_1",
+   "who": "marco",
+   "voice": "Achird",
+   "text": "Take a look at what is in stock!",
+   "style": "Speak as Marco, a cheerful and welcoming town item & gear shopkeeper. Friendly, lively male voice.",
+   "hash": "2f51f24647"
+  },
+  {
+   "id": "ww/ja/v4_towa_n4_0",
+   "who": "towa",
+   "voice": "Laomedeia",
+   "text": "やったね！ よっつの結界塔がすべて解放されて、みずうみの城へ光の橋が架かったよ！",
+   "style": "ミナの妹トワとして、明るく真っ直ぐな若い女性の声で自然に話してください。",
+   "hash": "0643c681e3"
+  },
+  {
+   "id": "ww/ja/v4_towa_n4_1",
+   "who": "towa",
+   "voice": "Laomedeia",
+   "text": "中央のミナト町の桟橋からみずうみの城へ渡れるわ。姉のミナを必ず助け出して！",
+   "style": "ミナの妹トワとして、明るく真っ直ぐな若い女性の声で自然に話してください。",
+   "hash": "4f51909bb3"
+  },
+  {
+   "id": "ww/en/v4_towa_n4_0",
+   "who": "towa",
+   "voice": "Laomedeia",
+   "text": "You did it! All 4 Barrier Towers are unlocked, and the bridge of light to Lake Castle has appeared!",
+   "style": "Speak as Towa, Mina's warm and earnest younger sister. Bright, clear, encouraging young woman.",
+   "hash": "a14ce66529"
+  },
+  {
+   "id": "ww/en/v4_towa_n4_1",
+   "who": "towa",
+   "voice": "Laomedeia",
+   "text": "Cross from Harbor Town pier and bring my sister Mina home safely!",
+   "style": "Speak as Towa, Mina's warm and earnest younger sister. Bright, clear, encouraging young woman.",
+   "hash": "607f67f5a9"
+  },
+  {
+   "id": "ww/ja/v4_towa_first_0",
+   "who": "towa",
+   "voice": "Laomedeia",
+   "text": "あっ……やっと目を覚ましたんだね！ ミナの妹のトワだよ。いちねんかんずっと心配してたんだから！",
+   "style": "ミナの妹トワとして、明るく真っ直ぐな若い女性の声で自然に話してください。",
+   "hash": "bea148b25d"
+  },
+  {
+   "id": "ww/ja/v4_towa_first_1",
+   "who": "towa",
+   "voice": "Laomedeia",
+   "text": "いちねんまえ、魔王軍が町を襲ったとき、あなたは橋でみんなを守って倒れてしまったの。姉のミナは今もみずうみの城に囚われているわ。",
+   "style": "ミナの妹トワとして、明るく真っ直ぐな若い女性の声で自然に話してください。",
+   "hash": "c5d6eddae2"
+  },
+  {
+   "id": "ww/ja/v4_towa_first_2",
+   "who": "towa",
+   "voice": "Laomedeia",
+   "text": "まずはミドリノ町の「冒険者ギルド」と「道具・武器屋」に寄って、それからよっつの結界塔を目指そう！ いちからよんキー（または音声）で魔法も使えるよ！",
+   "style": "ミナの妹トワとして、明るく真っ直ぐな若い女性の声で自然に話してください。",
+   "hash": "c6518fa289"
+  },
+  {
+   "id": "ww/en/v4_towa_first_0",
+   "who": "towa",
+   "voice": "Laomedeia",
+   "text": "Oh... you are finally awake! I am Towa, Mina's younger sister. We have been looking after you for a whole year!",
+   "style": "Speak as Towa, Mina's warm and earnest younger sister. Bright, clear, encouraging young woman.",
+   "hash": "8356082c51"
+  },
+  {
+   "id": "ww/en/v4_towa_first_1",
+   "who": "towa",
+   "voice": "Laomedeia",
+   "text": "One year ago, you fell on the lake bridge saving everyone from the Shadow King's monsters, and Mina was taken to Lake Castle.",
+   "style": "Speak as Towa, Mina's warm and earnest younger sister. Bright, clear, encouraging young woman.",
+   "hash": "034e5eae37"
+  },
+  {
+   "id": "ww/en/v4_towa_first_2",
+   "who": "towa",
+   "voice": "Laomedeia",
+   "text": "Visit the Adventurers' Guild and Shop right here in Greenfield Town, then head for the 4 Barrier Towers! Try your magic with keys 1–4 or voice casting too!",
+   "style": "Speak as Towa, Mina's warm and earnest younger sister. Bright, clear, encouraging young woman.",
+   "hash": "66d2f4a4f1"
+  },
+  {
+   "id": "ww/ja/v4_gando_first_0",
    "who": "gando",
    "voice": "Charon",
-   "text": "じゅうねん前の鍛冶場の記憶が戻ったのか。あの夜、お前とアリアを送り出したのを昨日のことのように覚えてるぞ。",
+   "text": "おおっ、やっと起きたか！ 鍛冶屋のガンドだ。いちねんも寝込んでたとは思えん良い目をしてるな！",
    "style": "老鍛冶屋ガンド爺として、渋く温かみのある年配男性の声で頼もしく話してください。",
-   "hash": "4c621fc41c"
+   "hash": "906bc61bc9"
   },
   {
-   "id": "ww/ja/gando_mem_1",
+   "id": "ww/ja/v4_gando_first_1",
    "who": "gando",
    "voice": "Charon",
-   "text": "お前の剣はうまに乗ればランスに変わり、体力が満タンなら光のざんげきを飛ばせる。",
+   "text": "右後ろに剣、左後ろに盾を背負えるように整えてある。うまに乗れば剣はランスに変形し、エイチピー満タンで長押しすれば光の斬撃も放てるぞ！",
    "style": "老鍛冶屋ガンド爺として、渋く温かみのある年配男性の声で頼もしく話してください。",
-   "hash": "7e5abf5317"
+   "hash": "e5a597c39c"
   },
   {
-   "id": "ww/ja/gando_mem_2",
+   "id": "ww/ja/v4_gando_first_2",
    "who": "gando",
    "voice": "Charon",
-   "text": "光のかけらを持ってきたら、何度でもきたえ直してやるからな！",
+   "text": "強敵の剣士は盾で防御してくるから、強攻撃やファイア・サンダーで防御を崩して戦うんだぞ！",
    "style": "老鍛冶屋ガンド爺として、渋く温かみのある年配男性の声で頼もしく話してください。",
-   "hash": "20cf9b0ada"
+   "hash": "0b58110203"
   },
   {
-   "id": "ww/en/gando_mem_0",
+   "id": "ww/en/v4_gando_first_0",
    "who": "gando",
    "voice": "Charon",
-   "text": "...So you remembered that night at the forge ten years ago. I remember sending you and Aria off like it was yesterday.",
-   "style": "Speak as Old Gando, a gruff yet warm-hearted elderly village blacksmith.",
-   "hash": "732150ccef"
+   "text": "Well look who finally woke up! I am Gando the blacksmith. Glad to see you back in action!",
+   "style": "Speak as Old Gando, a gruff yet warm-hearted elderly town blacksmith.",
+   "hash": "34d4d70fec"
   },
   {
-   "id": "ww/en/gando_mem_1",
+   "id": "ww/en/v4_gando_first_1",
    "who": "gando",
    "voice": "Charon",
-   "text": "Your blade transforms into a lance on horseback, and fires a charged beam when your hearts are full.",
-   "style": "Speak as Old Gando, a gruff yet warm-hearted elderly village blacksmith.",
-   "hash": "07af81952b"
+   "text": "Your sword rests over your right shoulder and shield over your left. Ride a horse to turn it into a lance, or hold trigger at full HP for a Sword Beam!",
+   "style": "Speak as Old Gando, a gruff yet warm-hearted elderly town blacksmith.",
+   "hash": "fdf39ac29c"
   },
   {
-   "id": "ww/en/gando_mem_2",
+   "id": "ww/en/v4_gando_first_2",
    "who": "gando",
    "voice": "Charon",
-   "text": "Bring me Light Shards anytime, and I will temper your blade even sharper!",
-   "style": "Speak as Old Gando, a gruff yet warm-hearted elderly village blacksmith.",
-   "hash": "bb2df9d1a0"
+   "text": "Tough swordsmen guard frontal slashes—break their stance with heavy swings, Fire, or Thunder!",
+   "style": "Speak as Old Gando, a gruff yet warm-hearted elderly town blacksmith.",
+   "hash": "0d4a094dc2"
   },
   {
-   "id": "ww/ja/gando_first_0",
+   "id": "ww/ja/v4_gando_shield_0",
    "who": "gando",
    "voice": "Charon",
-   "text": "おおっ、十年眠っていた騎士様が本当に目を覚ましたのか！ わしは鍛冶屋のガンドだ。",
+   "text": "いい盾を持ってるな。そこの木人で、盾の弾き返し（パリィ）を練習していくか？",
    "style": "老鍛冶屋ガンド爺として、渋く温かみのある年配男性の声で頼もしく話してください。",
-   "hash": "67875ca00d"
+   "hash": "da5eafa0de"
   },
   {
-   "id": "ww/ja/gando_first_1",
+   "id": "ww/en/v4_gando_shield_0",
    "who": "gando",
    "voice": "Charon",
-   "text": "右肩の後ろに剣、左肩の後ろに盾を背負えるように整えておいたぞ。馬に乗れば剣はランスに変形する！",
+   "text": "That is a fine shield. Want to practice shield parrying on the training dummy?",
+   "style": "Speak as Old Gando, a gruff yet warm-hearted elderly town blacksmith.",
+   "hash": "1283291e6c"
+  },
+  {
+   "id": "ww/ja/v4_gando_idle_0",
+   "who": "gando",
+   "voice": "Charon",
+   "text": "光のかけらがあればここで剣をきたえられるぞ。ゴールドならマルコの道具・武器屋でも強化できるからな！",
    "style": "老鍛冶屋ガンド爺として、渋く温かみのある年配男性の声で頼もしく話してください。",
-   "hash": "ddc571c06c"
+   "hash": "960a74e168"
   },
   {
-   "id": "ww/ja/gando_first_2",
+   "id": "ww/en/v4_gando_idle_0",
    "who": "gando",
    "voice": "Charon",
-   "text": "体力が満タンのときにトリガーを長押しすれば、蒼い光の斬撃波も放てる。いつでもきたえに来いよ！",
-   "style": "老鍛冶屋ガンド爺として、渋く温かみのある年配男性の声で頼もしく話してください。",
-   "hash": "27914f6825"
+   "text": "Bring Light Shards to temper your sword here, or visit Marco's shop to upgrade gear with Gold!",
+   "style": "Speak as Old Gando, a gruff yet warm-hearted elderly town blacksmith.",
+   "hash": "878f7e37ec"
   },
   {
-   "id": "ww/en/gando_first_0",
-   "who": "gando",
-   "voice": "Charon",
-   "text": "By the wind—the knight who slept for ten years is finally awake! I am Old Gando, the village smith.",
-   "style": "Speak as Old Gando, a gruff yet warm-hearted elderly village blacksmith.",
-   "hash": "be98c06556"
-  },
-  {
-   "id": "ww/en/gando_first_1",
-   "who": "gando",
-   "voice": "Charon",
-   "text": "Your sword rests over your right shoulder and your shield over your left. Ride a horse, and that sword becomes a lance!",
-   "style": "Speak as Old Gando, a gruff yet warm-hearted elderly village blacksmith.",
-   "hash": "7eb19d818d"
-  },
-  {
-   "id": "ww/en/gando_first_2",
-   "who": "gando",
-   "voice": "Charon",
-   "text": "Hold the trigger at full health to unleash an Azure Wind Beam. Come by anytime to temper your gear!",
-   "style": "Speak as Old Gando, a gruff yet warm-hearted elderly village blacksmith.",
-   "hash": "5da835189e"
-  },
-  {
-   "id": "ww/ja/gando_drill_0",
-   "who": "gando",
-   "voice": "Charon",
-   "text": "いい筋だ！ 盾はただ構えるだけじゃなく、当たる瞬間に前へ押し出すんだ。",
-   "style": "老鍛冶屋ガンド爺として、渋く温かみのある年配男性の声で頼もしく話してください。",
-   "hash": "ef5d3924e0"
-  },
-  {
-   "id": "ww/ja/gando_drill_1",
-   "who": "gando",
-   "voice": "Charon",
-   "text": "そうすりゃ魔物も大きくひるんで、反撃の隙ができるぞ。",
-   "style": "老鍛冶屋ガンド爺として、渋く温かみのある年配男性の声で頼もしく話してください。",
-   "hash": "ab10fe26cf"
-  },
-  {
-   "id": "ww/en/gando_drill_0",
-   "who": "gando",
-   "voice": "Charon",
-   "text": "Fine form! Do not just hold the shield—shove it forward the instant a blow lands.",
-   "style": "Speak as Old Gando, a gruff yet warm-hearted elderly village blacksmith.",
-   "hash": "83b5df78ba"
-  },
-  {
-   "id": "ww/en/gando_drill_1",
-   "who": "gando",
-   "voice": "Charon",
-   "text": "That sends monsters reeling wide open for a counterattack.",
-   "style": "Speak as Old Gando, a gruff yet warm-hearted elderly village blacksmith.",
-   "hash": "6c10b70ef4"
-  },
-  {
-   "id": "ww/ja/towa_n4_0",
-   "who": "towa",
-   "voice": "Laomedeia",
-   "text": "やったよ！ 四つの鐘が全部鳴って、鏡の湖に光の橋が架かった！",
-   "style": "アリアの妹トワとして、明るく真っ直ぐな若い女性の声で自然に話してください。",
-   "hash": "12596e3c46"
-  },
-  {
-   "id": "ww/ja/towa_n4_1",
-   "who": "towa",
-   "voice": "Laomedeia",
-   "text": "湖の中央の小島で、姉のアリアが十年間ずっとあなたを待ち続けているよ。",
-   "style": "アリアの妹トワとして、明るく真っ直ぐな若い女性の声で自然に話してください。",
-   "hash": "130b9ccdfc"
-  },
-  {
-   "id": "ww/ja/towa_n4_2",
-   "who": "towa",
-   "voice": "Laomedeia",
-   "text": "村のみんなで祈ってる。どうか姉さんを助け出して！",
-   "style": "アリアの妹トワとして、明るく真っ直ぐな若い女性の声で自然に話してください。",
-   "hash": "54ab0c8d45"
-  },
-  {
-   "id": "ww/en/towa_n4_0",
-   "who": "towa",
-   "voice": "Laomedeia",
-   "text": "You did it! All four bells rang, and the bridge of light has appeared across Mirror Lake!",
-   "style": "Speak as Towa, Aria's warm and earnest younger sister. Bright, clear, encouraging young woman.",
-   "hash": "6a4349c461"
-  },
-  {
-   "id": "ww/en/towa_n4_1",
-   "who": "towa",
-   "voice": "Laomedeia",
-   "text": "On the central islet, my sister Aria has been waiting ten whole years for you.",
-   "style": "Speak as Towa, Aria's warm and earnest younger sister. Bright, clear, encouraging young woman.",
-   "hash": "b5bb1577cb"
-  },
-  {
-   "id": "ww/en/towa_n4_2",
-   "who": "towa",
-   "voice": "Laomedeia",
-   "text": "The whole village is praying for you. Please bring her back safely!",
-   "style": "Speak as Towa, Aria's warm and earnest younger sister. Bright, clear, encouraging young woman.",
-   "hash": "2fc7051dcb"
-  },
-  {
-   "id": "ww/ja/towa_mem1_0",
-   "who": "towa",
-   "voice": "Laomedeia",
-   "text": "丘の光の柱で、じゅうねん前の約束を思い出したんだね。",
-   "style": "アリアの妹トワとして、明るく真っ直ぐな若い女性の声で自然に話してください。",
-   "hash": "11af4cee23"
-  },
-  {
-   "id": "ww/ja/towa_mem1_1",
-   "who": "towa",
-   "voice": "Laomedeia",
-   "text": "空の環が砕けた日、あなたは姉さんを庇って倒れ、姉さんはあなたを救うため十年の眠りにつかせたの。",
-   "style": "アリアの妹トワとして、明るく真っ直ぐな若い女性の声で自然に話してください。",
-   "hash": "7c0ed9a8b5"
-  },
-  {
-   "id": "ww/ja/towa_mem1_2",
-   "who": "towa",
-   "voice": "Laomedeia",
-   "text": "四つの鐘の塔を鳴らせば湖の封印が解けるよ。姉さんを一緒に助けに行こう！",
-   "style": "アリアの妹トワとして、明るく真っ直ぐな若い女性の声で自然に話してください。",
-   "hash": "cdd120b8c0"
-  },
-  {
-   "id": "ww/en/towa_mem1_0",
-   "who": "towa",
-   "voice": "Laomedeia",
-   "text": "...So you saw our ten-year-old promise in the pillar of light.",
-   "style": "Speak as Towa, Aria's warm and earnest younger sister. Bright, clear, encouraging young woman.",
-   "hash": "cf30ea2753"
-  },
-  {
-   "id": "ww/en/towa_mem1_1",
-   "who": "towa",
-   "voice": "Laomedeia",
-   "text": "When the Sky-Ring broke, you fell saving my sister, and she put you in a ten-year slumber to heal you.",
-   "style": "Speak as Towa, Aria's warm and earnest younger sister. Bright, clear, encouraging young woman.",
-   "hash": "76754aaa7b"
-  },
-  {
-   "id": "ww/en/towa_mem1_2",
-   "who": "towa",
-   "voice": "Laomedeia",
-   "text": "Ring all four Bell Towers to open the seal on Mirror Lake. Let us go save Aria together!",
-   "style": "Speak as Towa, Aria's warm and earnest younger sister. Bright, clear, encouraging young woman.",
-   "hash": "27d457017e"
-  },
-  {
-   "id": "ww/ja/towa_first_0",
-   "who": "towa",
-   "voice": "Laomedeia",
-   "text": "あっ、やっと目を覚ましたんだね！ 私はアリアの妹、トワだよ。ずっとこの日を待っていたの！",
-   "style": "アリアの妹トワとして、明るく真っ直ぐな若い女性の声で自然に話してください。",
-   "hash": "b3ac718008"
-  },
-  {
-   "id": "ww/ja/towa_first_1",
-   "who": "towa",
-   "voice": "Laomedeia",
-   "text": "じゅうねん前、空の巨輪が砕けて風が止まった日、あなたは姉さんをかばって倒れたの。姉さんは今もみずうみの奥で黒い霧を抑え続けているわ。",
-   "style": "アリアの妹トワとして、明るく真っ直ぐな若い女性の声で自然に話してください。",
-   "hash": "9bc7ff4144"
-  },
-  {
-   "id": "ww/ja/towa_first_2",
-   "who": "towa",
-   "voice": "Laomedeia",
-   "text": "まずは道ばたの青い光の柱に触れて記憶を取り戻して。それからすぐ先の鐘の塔を鳴らしてみよう！",
-   "style": "アリアの妹トワとして、明るく真っ直ぐな若い女性の声で自然に話してください。",
-   "hash": "7ea06d3ac7"
-  },
-  {
-   "id": "ww/en/towa_first_0",
-   "who": "towa",
-   "voice": "Laomedeia",
-   "text": "Oh... you finally woke up! I am Towa, Aria's younger sister. I have waited ten years for this day!",
-   "style": "Speak as Towa, Aria's warm and earnest younger sister. Bright, clear, encouraging young woman.",
-   "hash": "d7111383d8"
-  },
-  {
-   "id": "ww/en/towa_first_1",
-   "who": "towa",
-   "voice": "Laomedeia",
-   "text": "Ten years ago, when the Sky-Ring shattered, you fell protecting Aria. She is still holding back the dark mist at the center of the lake.",
-   "style": "Speak as Towa, Aria's warm and earnest younger sister. Bright, clear, encouraging young woman.",
-   "hash": "1e806ac07f"
-  },
-  {
-   "id": "ww/en/towa_first_2",
-   "who": "towa",
-   "voice": "Laomedeia",
-   "text": "Touch the glowing blue memory pillar on the hill first, then climb the nearby Bell Tower to awaken the wind!",
-   "style": "Speak as Towa, Aria's warm and earnest younger sister. Bright, clear, encouraging young woman.",
-   "hash": "ee549bec68"
-  },
-  {
-   "id": "ww/ja/mio_first_0",
-   "who": "mio",
-   "voice": "Autonoe",
-   "text": "ねえねえ！ アリアお姉ちゃんのパラセール持ってるんでしょ！？",
-   "style": "元気いっぱいの村の女の子ミオとして、無邪気で可愛らしく話してください。",
-   "hash": "1e86449544"
-  },
-  {
-   "id": "ww/ja/mio_first_1",
-   "who": "mio",
-   "voice": "Autonoe",
-   "text": "高い木や崖の上まで登ってジャンプしたら、空をふわっと飛べるんだって！ 見せてー！",
-   "style": "元気いっぱいの村の女の子ミオとして、無邪気で可愛らしく話してください。",
-   "hash": "4be78cef88"
-  },
-  {
-   "id": "ww/en/mio_first_0",
-   "who": "mio",
-   "voice": "Autonoe",
-   "text": "Hey, hey! You have Lady Aria's paraglider, right?!",
-   "style": "Speak as Mio, an energetic and playful young village girl.",
-   "hash": "7d7a0b9359"
-  },
-  {
-   "id": "ww/en/mio_first_1",
-   "who": "mio",
-   "voice": "Autonoe",
-   "text": "Climb a tall tree or cliff and leap off—they say you can soar through the sky! Show me!",
-   "style": "Speak as Mio, an energetic and playful young village girl.",
-   "hash": "d8f4ebeb23"
-  },
-  {
-   "id": "ww/ja/sora_first_0",
-   "who": "sora",
-   "voice": "Puck",
-   "text": "村の入口に鞍のついた馬がいるよ！ 近づくだけで簡単に乗れるんだって！",
-   "style": "好奇心旺盛な村の男の子ソラとして、明るく元気に話してください。",
-   "hash": "e61e5850de"
-  },
-  {
-   "id": "ww/ja/sora_first_1",
-   "who": "sora",
-   "voice": "Puck",
-   "text": "馬に乗ってる時は、降りるボタンを長押ししないと降りないから安心だよ。剣が長いランスになるのもカッコいいんだ！",
-   "style": "好奇心旺盛な村の男の子ソラとして、明るく元気に話してください。",
-   "hash": "5abc80dffb"
-  },
-  {
-   "id": "ww/en/sora_first_0",
-   "who": "sora",
-   "voice": "Puck",
-   "text": "There is a saddled horse right by the village gate! Just walk up and press to hop right on!",
-   "style": "Speak as Sora, a lively and curious young village boy.",
-   "hash": "ddd4ae2ff1"
-  },
-  {
-   "id": "ww/en/sora_first_1",
-   "who": "sora",
-   "voice": "Puck",
-   "text": "You have to hold the dismount button to get off so you never fall by mistake—and your sword turns into a huge lance!",
-   "style": "Speak as Sora, a lively and curious young village boy.",
-   "hash": "41ce16372a"
-  },
-  {
-   "id": "ww/ja/hana_first_0",
+   "id": "ww/ja/v4_hana_first_0",
    "who": "hana",
    "voice": "Kore",
-   "text": "おかえりなさい、騎士様！ 宿屋「風見亭」のハナよ。十年もよく耐えて戻ってきてくれたわね。",
+   "text": "おかえりなさい！ 宿屋のハナよ。いちねんかんよく頑張ったわね、目が覚めて本当に安心したわ。",
    "style": "宿屋の女将ハナとして、優しく包容力のある落ち着いた女性の声で話してください。",
-   "hash": "2edbfa7a37"
+   "hash": "09e90d56b7"
   },
   {
-   "id": "ww/ja/hana_first_1",
+   "id": "ww/ja/v4_hana_first_1",
    "who": "hana",
    "voice": "Kore",
-   "text": "焚き火のある村の中なら黒い魔物は入ってこないから安心して。",
+   "text": "町の中は結界と衛兵のおかげで魔物は絶対に入ってこないから、いつでも休みに来てね。",
    "style": "宿屋の女将ハナとして、優しく包容力のある落ち着いた女性の声で話してください。",
-   "hash": "4dc692ca56"
+   "hash": "979ecd5c9c"
   },
   {
-   "id": "ww/ja/hana_first_2",
+   "id": "ww/ja/v4_hana_first_2",
    "who": "hana",
    "voice": "Kore",
-   "text": "さあ温かいスープをどうぞ。体力が満タンなら、剣から光の斬撃も放てるようになるわよ！",
+   "text": "さあ温かいシチューをどうぞ。エイチピーもエムピーも全回復してあげるわ！",
    "style": "宿屋の女将ハナとして、優しく包容力のある落ち着いた女性の声で話してください。",
-   "hash": "8c7b8722fe"
+   "hash": "fa462fbf22"
   },
   {
-   "id": "ww/en/hana_first_0",
+   "id": "ww/en/v4_hana_first_0",
    "who": "hana",
    "voice": "Kore",
-   "text": "Welcome back, Sir Knight! I am Hana of the Windhaven Inn. Ten long years—thank goodness you returned.",
-   "style": "Speak as Hana, a warm and motherly village innkeeper.",
-   "hash": "b2c5ba3e65"
+   "text": "Welcome back! I am Hana of the Greenfield Inn. I am so relieved to see you awake after a whole year.",
+   "style": "Speak as Hana, a warm and motherly town innkeeper.",
+   "hash": "468256e448"
   },
   {
-   "id": "ww/en/hana_first_1",
+   "id": "ww/en/v4_hana_first_1",
    "who": "hana",
    "voice": "Kore",
-   "text": "Shadow monsters cannot enter villages lit by bonfires, so you are always safe here.",
-   "style": "Speak as Hana, a warm and motherly village innkeeper.",
-   "hash": "8484991317"
+   "text": "Monsters can never enter our towns, so come rest whenever you are tired.",
+   "style": "Speak as Hana, a warm and motherly town innkeeper.",
+   "hash": "f566539893"
   },
   {
-   "id": "ww/en/hana_first_2",
+   "id": "ww/en/v4_hana_first_2",
    "who": "hana",
    "voice": "Kore",
-   "text": "Have some warm soup to fill your hearts—at full health, your sword unleashes a beam of light!",
-   "style": "Speak as Hana, a warm and motherly village innkeeper.",
-   "hash": "d72fac22cb"
+   "text": "Have some warm stew—it will restore all your HP and MP!",
+   "style": "Speak as Hana, a warm and motherly town innkeeper.",
+   "hash": "fb559c1124"
   },
   {
-   "id": "ww/ja/kuro_first_0",
+   "id": "ww/ja/v4_hana_idle_0",
+   "who": "hana",
+   "voice": "Kore",
+   "text": "おかえりなさい！ 冒険で疲れたら、いつでも話しかけてね。エイチピーとエムピーを全回復してあげるわ。",
+   "style": "宿屋の女将ハナとして、優しく包容力のある落ち着いた女性の声で話してください。",
+   "hash": "b50ce9f437"
+  },
+  {
+   "id": "ww/en/v4_hana_idle_0",
+   "who": "hana",
+   "voice": "Kore",
+   "text": "Welcome back! Talk to me anytime to restore all of your HP and MP for free.",
+   "style": "Speak as Hana, a warm and motherly town innkeeper.",
+   "hash": "b8f2e9b223"
+  },
+  {
+   "id": "ww/ja/v4_kuro_first_0",
    "who": "kuro",
    "voice": "Orus",
-   "text": "久しぶりだな、相棒！ 村の衛兵隊長のクロだ。外は黒い魔物だらけだから気をつけろよ。",
-   "style": "村の衛兵隊長クロとして、頼もしく落ち着いた低い男性の声で話してください。",
-   "hash": "5eff4426e5"
+   "text": "久しぶりだな！ ミドリノ町の衛兵隊長クロだ。町の中は俺たちが守っているから、魔物は一切入ってこないぞ。",
+   "style": "町の衛兵隊長クロとして、頼もしく落ち着いた低い男性の声で話してください。",
+   "hash": "6318cb18a1"
   },
   {
-   "id": "ww/ja/kuro_first_1",
+   "id": "ww/ja/v4_kuro_first_1",
    "who": "kuro",
    "voice": "Orus",
-   "text": "ワイボタン、ピーシーはタブで時間を止めて装備ボックスを開き、レーザービームで右手・左手の装備を選べるぞ。",
-   "style": "村の衛兵隊長クロとして、頼もしく落ち着いた低い男性の声で話してください。",
-   "hash": "551b714ed6"
+   "text": "町の外に出ると、東や北へ行くほど高レベルの強い魔物が出る。最初は南の草原でレベルを上げるのがおすすめだ。",
+   "style": "町の衛兵隊長クロとして、頼もしく落ち着いた低い男性の声で話してください。",
+   "hash": "7cf7a49690"
   },
   {
-   "id": "ww/ja/kuro_first_2",
+   "id": "ww/ja/v4_kuro_first_2",
    "who": "kuro",
    "voice": "Orus",
-   "text": "フックショットは木にも建物にも崖にも引っ掛けられる。木登りもうまく使って戦え！",
-   "style": "村の衛兵隊長クロとして、頼もしく落ち着いた低い男性の声で話してください。",
-   "hash": "9b52d114ea"
+   "text": "いちからよんキー（またはマイクをONにして「ヒール」「ファイア」「アイス」「サンダー」と唱える）で魔法も使えるから試してみろよ！",
+   "style": "町の衛兵隊長クロとして、頼もしく落ち着いた低い男性の声で話してください。",
+   "hash": "db57eb3584"
   },
   {
-   "id": "ww/en/kuro_first_0",
+   "id": "ww/en/v4_kuro_first_0",
    "who": "kuro",
    "voice": "Orus",
-   "text": "Good to see you awake, partner! I am Kuro, captain of the guard. Watch out for shadow beasts beyond the gate.",
-   "style": "Speak as Kuro, a dependable, calm captain of the village guard with a low voice.",
-   "hash": "5d48f1acd1"
+   "text": "Good to see you awake! I am Kuro, captain of the town guard. Monsters cannot step foot inside any town.",
+   "style": "Speak as Kuro, a dependable, calm captain of the town guard with a low voice.",
+   "hash": "0222447013"
   },
   {
-   "id": "ww/en/kuro_first_1",
+   "id": "ww/en/v4_kuro_first_1",
    "who": "kuro",
    "voice": "Orus",
-   "text": "Press Y (or Tab on PC) to freeze time, open your Item Box, and aim your laser beam to equip left and right hands.",
-   "style": "Speak as Kuro, a dependable, calm captain of the village guard with a low voice.",
-   "hash": "6885a967f2"
+   "text": "Monsters grow higher level as you travel west, east, and north—level up in Greenfield Plains first.",
+   "style": "Speak as Kuro, a dependable, calm captain of the town guard with a low voice.",
+   "hash": "b75f438f80"
   },
   {
-   "id": "ww/en/kuro_first_2",
+   "id": "ww/en/v4_kuro_first_2",
    "who": "kuro",
    "voice": "Orus",
-   "text": "Your Hookshot latches onto trees, roofs, rocks, and cliffs—and you can climb trees directly too!",
-   "style": "Speak as Kuro, a dependable, calm captain of the village guard with a low voice.",
-   "hash": "ea42cf036f"
+   "text": "Try your 4 spells with keys 1–4, or turn on the mic and speak \"Heal\", \"Fire\", \"Ice\", or \"Thunder\" out loud!",
+   "style": "Speak as Kuro, a dependable, calm captain of the town guard with a low voice.",
+   "hash": "cf452b4185"
   },
   {
-   "id": "ww/ja/lina_first_0",
+   "id": "ww/ja/v4_kuro_idle_0",
+   "who": "kuro",
+   "voice": "Orus",
+   "text": "強敵は攻撃のあいだに防御やバックステップをしてくる。アイスで凍らせるか、サンダーで防御を砕くのがコツだぞ！",
+   "style": "町の衛兵隊長クロとして、頼もしく落ち着いた低い男性の声で話してください。",
+   "hash": "fd8406c638"
+  },
+  {
+   "id": "ww/en/v4_kuro_idle_0",
+   "who": "kuro",
+   "voice": "Orus",
+   "text": "Tough monsters guard and backstep in duels. Freeze them with Ice or shatter their guard with Thunder!",
+   "style": "Speak as Kuro, a dependable, calm captain of the town guard with a low voice.",
+   "hash": "594adc56cf"
+  },
+  {
+   "id": "ww/ja/v4_lina_first_0",
    "who": "lina",
    "voice": "Leda",
-   "text": "まあ、本当に目覚められたのですね！ 薬草摘みのリナです。ちょうど甘いりんごが採れたところなの。",
-   "style": "薬草摘みのリナとして、明るく優しい女性の声で親しみやすく話してください。",
-   "hash": "361576f1e7"
+   "text": "おはようございます！ 薬草摘みのリナです。目覚めたばかりでお腹が空いているでしょう？",
+   "style": "薬草屋のリナとして、明るく優しい女性の声で親しみやすく話してください。",
+   "hash": "409ad1fc76"
   },
   {
-   "id": "ww/ja/lina_first_1",
+   "id": "ww/ja/v4_lina_first_1",
    "who": "lina",
    "voice": "Leda",
-   "text": "体力が減ったら装備ボックスからすぐ食べられますよ。満タンを保てば剣のチャージ攻撃も撃てますからね！",
-   "style": "薬草摘みのリナとして、明るく優しい女性の声で親しみやすく話してください。",
-   "hash": "4ce0559493"
+   "text": "甘い陽りんごをどうぞ！ 体力が減ったらアイテムボックス（タブやワイ）かヒール魔法ですぐ回復できますからね。",
+   "style": "薬草屋のリナとして、明るく優しい女性の声で親しみやすく話してください。",
+   "hash": "9c3c212b2c"
   },
   {
-   "id": "ww/ja/lina_first_2",
+   "id": "ww/en/v4_lina_first_0",
    "who": "lina",
    "voice": "Leda",
-   "text": "はい、旅のお供にどうぞ！",
-   "style": "薬草摘みのリナとして、明るく優しい女性の声で親しみやすく話してください。",
-   "hash": "dd0749ca02"
+   "text": "Good morning! I am Lina the herbalist. You must be hungry after resting for so long!",
+   "style": "Speak as Lina, a cheerful and kind town herbalist.",
+   "hash": "39ec85aff2"
   },
   {
-   "id": "ww/en/lina_first_0",
+   "id": "ww/en/v4_lina_first_1",
    "who": "lina",
    "voice": "Leda",
-   "text": "Oh, you really have awakened! I am Lina the herbalist, and I just picked fresh Sun Apples.",
-   "style": "Speak as Lina, a cheerful and kind village herbalist.",
-   "hash": "634653e790"
+   "text": "Please take these fresh Sun Apples! You can eat from your Item Box (Tab / Y) or cast Heal anytime.",
+   "style": "Speak as Lina, a cheerful and kind town herbalist.",
+   "hash": "949034ba3c"
   },
   {
-   "id": "ww/en/lina_first_1",
+   "id": "ww/ja/v4_lina_idle_0",
    "who": "lina",
    "voice": "Leda",
-   "text": "Eat them straight from your Item Box anytime—keeping your hearts full unlocks your sword's charged beam!",
-   "style": "Speak as Lina, a cheerful and kind village herbalist.",
-   "hash": "1ddbdcc84f"
+   "text": "魔物のドロップやギルド依頼でゴールドが貯まったら、お隣のマルコさんのお店でポーションや指輪を買ってみてくださいね！",
+   "style": "薬草屋のリナとして、明るく優しい女性の声で親しみやすく話してください。",
+   "hash": "0ac4ccc1b3"
   },
   {
-   "id": "ww/en/lina_first_2",
+   "id": "ww/en/v4_lina_idle_0",
    "who": "lina",
    "voice": "Leda",
-   "text": "Here, take one for the road!",
-   "style": "Speak as Lina, a cheerful and kind village herbalist.",
-   "hash": "9fcfae9a17"
+   "text": "Once you earn Gold from monsters and Guild quests, visit Marco's shop next door for potions and rings!",
+   "style": "Speak as Lina, a cheerful and kind town herbalist.",
+   "hash": "bc16fb7083"
   },
   {
-   "id": "ww/ja/sera_first_0",
+   "id": "ww/ja/v4_mio_camp_0",
+   "who": "mio",
+   "voice": "Autonoe",
+   "text": "ねえねえ！ 高い木や崖を登ってジャンプしたら、パラセールで空を飛べるんでしょ？",
+   "style": "元気いっぱいの町の女の子ミオとして、無邪気で可愛らしく話してください。",
+   "hash": "1457d14a7d"
+  },
+  {
+   "id": "ww/ja/v4_mio_camp_1",
+   "who": "mio",
+   "voice": "Autonoe",
+   "text": "フックショットで木の上までビューンって飛ぶのもかっこいいよね！",
+   "style": "元気いっぱいの町の女の子ミオとして、無邪気で可愛らしく話してください。",
+   "hash": "735bee54cd"
+  },
+  {
+   "id": "ww/en/v4_mio_camp_0",
+   "who": "mio",
+   "voice": "Autonoe",
+   "text": "Hey, hey! If you climb a tall tree or cliff and jump, you can glide through the sky with your Paraglider, right?",
+   "style": "Speak as Mio, an energetic and playful young town girl.",
+   "hash": "21dbe6bbed"
+  },
+  {
+   "id": "ww/en/v4_mio_camp_1",
+   "who": "mio",
+   "voice": "Autonoe",
+   "text": "Zipping straight up into trees with the Hookshot looks so cool too!",
+   "style": "Speak as Mio, an energetic and playful young town girl.",
+   "hash": "0707a18a8c"
+  },
+  {
+   "id": "ww/ja/v4_sora_camp_0",
+   "who": "sora",
+   "voice": "Puck",
+   "text": "町の入口に大きなうまがいるよ！ 乗るとすっごく見晴らしが高くて気持ちいいんだって！",
+   "style": "好奇心旺盛な町の男の子ソラとして、明るく元気に話してください。",
+   "hash": "4750d9d85e"
+  },
+  {
+   "id": "ww/ja/v4_sora_camp_1",
+   "who": "sora",
+   "voice": "Puck",
+   "text": "うまに乗ってる時は降りるボタンを長押ししないと降りないから、戦うときも安心だよ！",
+   "style": "好奇心旺盛な町の男の子ソラとして、明るく元気に話してください。",
+   "hash": "d3bdf3b15f"
+  },
+  {
+   "id": "ww/en/v4_sora_camp_0",
+   "who": "sora",
+   "voice": "Puck",
+   "text": "There is a tall horse right by the town gate! Riding gives you an awesome high view over the plains!",
+   "style": "Speak as Sora, a lively and curious young town boy.",
+   "hash": "79edd64ce9"
+  },
+  {
+   "id": "ww/en/v4_sora_camp_1",
+   "who": "sora",
+   "voice": "Puck",
+   "text": "You have to hold the dismount button to get off, so you will never fall off by accident in battle!",
+   "style": "Speak as Sora, a lively and curious young town boy.",
+   "hash": "84e449f5c2"
+  },
+  {
+   "id": "ww/ja/v4_sera_first_0",
    "who": "sera",
    "voice": "Sulafat",
-   "text": "こもれびの集落へようこそ、蒼風の騎士様。私は森を守っているセラです。",
-   "style": "森の守り手セラとして、静かで凛とした穏やかな女性の声で話してください。",
-   "hash": "899840a793"
+   "text": "キノハの町へようこそ！ 森のギルド支部で魔法を研究しているセラです。",
+   "style": "キノハの町の魔法学者セラとして、知的で穏やかな女性の声で話してください。",
+   "hash": "5f03933ae2"
   },
   {
-   "id": "ww/ja/sera_first_1",
+   "id": "ww/ja/v4_sera_first_1",
    "who": "sera",
    "voice": "Sulafat",
-   "text": "この森の高い木々は、直接登ることもフックショットで飛び移ることもできますよ。",
-   "style": "森の守り手セラとして、静かで凛とした穏やかな女性の声で話してください。",
-   "hash": "0634821d1a"
+   "text": "この森の魔物はレベルよんからろくほどあります。アイス魔法で動きを凍らせると安全に戦えますよ。",
+   "style": "キノハの町の魔法学者セラとして、知的で穏やかな女性の声で話してください。",
+   "hash": "a52bcce0c3"
   },
   {
-   "id": "ww/ja/sera_first_2",
+   "id": "ww/ja/v4_sera_first_2",
    "who": "sera",
    "voice": "Sulafat",
-   "text": "祠の前の青い光の柱に、十年前アリア様が気づいた「核の正体」が残っています。",
-   "style": "森の守り手セラとして、静かで凛とした穏やかな女性の声で話してください。",
-   "hash": "5cb2a3f3ae"
+   "text": "ギルドの依頼報告もここで受け付けています。ボードを確認されますか？",
+   "style": "キノハの町の魔法学者セラとして、知的で穏やかな女性の声で話してください。",
+   "hash": "e6c6e6daca"
   },
   {
-   "id": "ww/en/sera_first_0",
+   "id": "ww/en/v4_sera_first_0",
    "who": "sera",
    "voice": "Sulafat",
-   "text": "Welcome to Canopy Hamlet, Azure Knight. I am Sera, keeper of the Whispering Forest.",
-   "style": "Speak as Sera, a serene and dignified forest keeper.",
-   "hash": "14e0638a9f"
+   "text": "Welcome to Leafwood Town! I am Sera, researcher at the Forest Guild branch.",
+   "style": "Speak as Sera, a calm and knowledgeable scholar at the forest Guild branch.",
+   "hash": "4b7a107c56"
   },
   {
-   "id": "ww/en/sera_first_1",
+   "id": "ww/en/v4_sera_first_1",
    "who": "sera",
    "voice": "Sulafat",
-   "text": "You can climb the tall trees here directly or zip from trunk to trunk with your Hookshot.",
-   "style": "Speak as Sera, a serene and dignified forest keeper.",
-   "hash": "5372a3a71b"
+   "text": "Monsters in these woods are around Lv.4–6. Try freezing them with Ice magic to control the fight!",
+   "style": "Speak as Sera, a calm and knowledgeable scholar at the forest Guild branch.",
+   "hash": "a70f95b922"
   },
   {
-   "id": "ww/en/sera_first_2",
+   "id": "ww/en/v4_sera_first_2",
    "who": "sera",
    "voice": "Sulafat",
-   "text": "Touch the blue pillar before the shrine to witness the truth Lady Aria discovered ten years ago.",
-   "style": "Speak as Sera, a serene and dignified forest keeper.",
-   "hash": "dcda7cc56c"
+   "text": "You can also turn in Adventurers' Guild quests right here!",
+   "style": "Speak as Sera, a calm and knowledgeable scholar at the forest Guild branch.",
+   "hash": "f5e89041ca"
   },
   {
-   "id": "ww/ja/ren_first_0",
+   "id": "ww/ja/v4_sera_idle_0",
+   "who": "sera",
+   "voice": "Sulafat",
+   "text": "キノハの町は安全地帯です。ギルド依頼の確認や、森の塔への準備にご活用ください。",
+   "style": "キノハの町の魔法学者セラとして、知的で穏やかな女性の声で話してください。",
+   "hash": "2a022b35a0"
+  },
+  {
+   "id": "ww/en/v4_sera_idle_0",
+   "who": "sera",
+   "voice": "Sulafat",
+   "text": "Leafwood Town is a safe zone. Check the Guild board anytime before heading to the Forest Tower.",
+   "style": "Speak as Sera, a calm and knowledgeable scholar at the forest Guild branch.",
+   "hash": "54b9aa7be1"
+  },
+  {
+   "id": "ww/ja/v4_ren_first_0",
    "who": "ren",
    "voice": "Iapetus",
-   "text": "あんたが噂の騎士か。俺は森の弓使い、レンだ。奥には光弾を撃ってくる浮遊魔物がいるぞ。",
+   "text": "キノハの町までよく来たな！ 森のレンジャーで道具屋もやってるレンだ。",
    "style": "森の弓使いレンとして、クールで頼れる青年男性の声で話してください。",
-   "hash": "0eb4adc9c9"
+   "hash": "9a716797d1"
   },
   {
-   "id": "ww/ja/ren_first_1",
+   "id": "ww/ja/v4_ren_first_1",
    "who": "ren",
    "voice": "Iapetus",
-   "text": "木に登って上から弓で狙うか、ブーメランやチャージ斬撃で動きを止めると戦いやすいぜ。",
+   "text": "森の奥には浮遊する魔道士がいる。盾で光弾を弾き返すか、サンダーで一気に落とすのがおすすめだぜ。買い物していくか？",
    "style": "森の弓使いレンとして、クールで頼れる青年男性の声で話してください。",
-   "hash": "fec01fa9fb"
+   "hash": "d2d905df5d"
   },
   {
-   "id": "ww/en/ren_first_0",
+   "id": "ww/en/v4_ren_first_0",
    "who": "ren",
    "voice": "Iapetus",
-   "text": "So you are the awakened knight. I am Ren, ranger of these woods. Watch out for floating shadow wisps ahead.",
-   "style": "Speak as Ren, a cool-headed young forest ranger.",
-   "hash": "ec40de89f6"
+   "text": "Glad you made it to Leafwood Town! I am Ren—forest ranger and local outfitter.",
+   "style": "Speak as Ren, a cool-headed young forest ranger and outfitter.",
+   "hash": "e23d1a5e5b"
   },
   {
-   "id": "ww/en/ren_first_1",
+   "id": "ww/en/v4_ren_first_1",
    "who": "ren",
    "voice": "Iapetus",
-   "text": "Climb a tree for a vantage point with your bow, or stun them with your Boomerang and charged sword beam.",
-   "style": "Speak as Ren, a cool-headed young forest ranger.",
-   "hash": "7ad783e42d"
+   "text": "Watch out for floating Shadow Mages deeper in the woods. Reflect their bolts with your shield or zap them with Thunder! Want to browse the shop?",
+   "style": "Speak as Ren, a cool-headed young forest ranger and outfitter.",
+   "hash": "c474a081c9"
   },
   {
-   "id": "ww/ja/ruka_first_0",
+   "id": "ww/ja/v4_ren_idle_0",
+   "who": "ren",
+   "voice": "Iapetus",
+   "text": "矢やポーションが足りなくなったら声をかけてくれ。森の道具屋を開くぜ！",
+   "style": "森の弓使いレンとして、クールで頼れる青年男性の声で話してください。",
+   "hash": "8779be7c7a"
+  },
+  {
+   "id": "ww/en/v4_ren_idle_0",
+   "who": "ren",
+   "voice": "Iapetus",
+   "text": "Running low on arrows or potions? Let us open the Forest Shop!",
+   "style": "Speak as Ren, a cool-headed young forest ranger and outfitter.",
+   "hash": "35cd9d55dd"
+  },
+  {
+   "id": "ww/ja/v4_ruka_first_0",
    "who": "ruka",
    "voice": "Alnilam",
-   "text": "茜の隊商宿へようこそ！ 隊商長のルカだ。あんたが生きて戻ってくれて本当に嬉しいぜ！",
-   "style": "隊商長ルカとして、快活で豪快な男性の声で話してください。",
-   "hash": "204e369d21"
+   "text": "アカネの宿場町へようこそ！ 大市場の商人頭ルカだ。ここまで来られたとは頼もしいな！",
+   "style": "大市場の商人頭ルカとして、快活で豪快な男性の声で話してください。",
+   "hash": "5ae5bbbfb1"
   },
   {
-   "id": "ww/ja/ruka_first_1",
+   "id": "ww/ja/v4_ruka_first_1",
    "who": "ruka",
    "voice": "Alnilam",
-   "text": "宿のそばに元気な馬がいるから自由に乗ってくれ。ばじょうなら剣がランスになって突撃できるぞ！",
-   "style": "隊商長ルカとして、快活で豪快な男性の声で話してください。",
-   "hash": "e97c6378cd"
+   "text": "東の峡谷の魔物はレベルななからじゅうの強敵ぞろいだ。ゴールドが貯まっていたら、ここで剣・盾・魔力の指輪を強化していくといいぞ！",
+   "style": "大市場の商人頭ルカとして、快活で豪快な男性の声で話してください。",
+   "hash": "15111420a9"
   },
   {
-   "id": "ww/en/ruka_first_0",
+   "id": "ww/en/v4_ruka_first_0",
    "who": "ruka",
    "voice": "Alnilam",
-   "text": "Welcome to Madder Outpost! I am Ruka, Caravan Master. Seeing you back on your feet makes my day!",
-   "style": "Speak as Ruka, a spirited and friendly caravan master.",
-   "hash": "8765f85b77"
+   "text": "Welcome to Redrock Market Town! I am Ruka, chief merchant of the bazaar.",
+   "style": "Speak as Ruka, a spirited and friendly market town chief merchant.",
+   "hash": "4fb0c442fc"
   },
   {
-   "id": "ww/en/ruka_first_1",
+   "id": "ww/en/v4_ruka_first_1",
    "who": "ruka",
    "voice": "Alnilam",
-   "text": "Take the saddled horse by the inn whenever you want—on horseback your sword becomes a jousting lance!",
-   "style": "Speak as Ruka, a spirited and friendly caravan master.",
-   "hash": "fa5c6c6cce"
+   "text": "Eastern canyon monsters are Lv.7–10. Spend your Gold here to upgrade your blade, shield, and Arcane Ring!",
+   "style": "Speak as Ruka, a spirited and friendly market town chief merchant.",
+   "hash": "4650e652a0"
   },
   {
-   "id": "ww/ja/doran_first_0",
+   "id": "ww/ja/v4_ruka_idle_0",
+   "who": "ruka",
+   "voice": "Alnilam",
+   "text": "大市場へようこそ！ ポーションも武具強化もなんでも揃ってるぞ！",
+   "style": "大市場の商人頭ルカとして、快活で豪快な男性の声で話してください。",
+   "hash": "6ab5ecc2d6"
+  },
+  {
+   "id": "ww/en/v4_ruka_idle_0",
+   "who": "ruka",
+   "voice": "Alnilam",
+   "text": "Welcome to the Redrock Bazaar! Potions and permanent gear upgrades ready whenever you are!",
+   "style": "Speak as Ruka, a spirited and friendly market town chief merchant.",
+   "hash": "468a74479f"
+  },
+  {
+   "id": "ww/ja/v4_doran_first_0",
    "who": "doran",
    "voice": "Schedar",
-   "text": "ほう、蒼風の騎士が帰ってきたか。わしは島の歴史を語り継ぐドランじゃ。",
-   "style": "歴史を語る老人ドランとして、重厚で落ち着いた語り口で話してください。",
-   "hash": "86a76282ad"
+   "text": "ほう、よく来てくれたな。アカネの宿場町の長老ドランじゃ。",
+   "style": "町の長老ドランとして、重厚で落ち着いた温かい年配男性の語り口で話してください。",
+   "hash": "395ec6d876"
   },
   {
-   "id": "ww/ja/doran_first_1",
+   "id": "ww/ja/v4_doran_first_1",
    "who": "doran",
    "voice": "Schedar",
-   "text": "かつて空に輝いた「蒼天の環」が砕けたじゅうねん前から、島は黒い霧にとざされておる。",
-   "style": "歴史を語る老人ドランとして、重厚で落ち着いた語り口で話してください。",
-   "hash": "3b9db9cd1e"
+   "text": "いちねんまえの襲撃以来、島のいつつの町は互いに連絡を取り合って魔王軍に耐えてきた。",
+   "style": "町の長老ドランとして、重厚で落ち着いた温かい年配男性の語り口で話してください。",
+   "hash": "caa3da5e95"
   },
   {
-   "id": "ww/ja/doran_first_2",
+   "id": "ww/ja/v4_doran_first_2",
    "who": "doran",
    "voice": "Schedar",
-   "text": "島じゅうの六つの青い光の柱を巡れば、失われたお前の記憶がすべて蘇るぞ。",
-   "style": "歴史を語る老人ドランとして、重厚で落ち着いた語り口で話してください。",
-   "hash": "d7c1ec0129"
+   "text": "各地に残るむっつの記憶の柱を巡れば、あの日何が起きたのかすべて思い出すじゃろう。休んでいくなら回復してやろう！",
+   "style": "町の長老ドランとして、重厚で落ち着いた温かい年配男性の語り口で話してください。",
+   "hash": "514626ec22"
   },
   {
-   "id": "ww/en/doran_first_0",
+   "id": "ww/en/v4_doran_first_0",
    "who": "doran",
    "voice": "Schedar",
-   "text": "Ah, the Azure Knight returns. I am Doran, chronicler of Yura Island.",
-   "style": "Speak as Elder Doran, a wise and calm island chronicler.",
-   "hash": "b4f985f374"
+   "text": "Ah, welcome traveler. I am Elder Doran of Redrock Market Town.",
+   "style": "Speak as Elder Doran, a wise and gentle town elder.",
+   "hash": "f494c8c257"
   },
   {
-   "id": "ww/en/doran_first_1",
+   "id": "ww/en/v4_doran_first_1",
    "who": "doran",
    "voice": "Schedar",
-   "text": "Ever since the Sky-Ring shattered ten years ago, dark mist has stilled our winds.",
-   "style": "Speak as Elder Doran, a wise and calm island chronicler.",
-   "hash": "340b3c6467"
+   "text": "Since the attack a year ago, all five towns on the island have stood together against the Shadow King.",
+   "style": "Speak as Elder Doran, a wise and gentle town elder.",
+   "hash": "8db2348991"
   },
   {
-   "id": "ww/en/doran_first_2",
+   "id": "ww/en/v4_doran_first_2",
    "who": "doran",
    "voice": "Schedar",
-   "text": "Seek all six glowing memory pillars across the island to piece together everything you lost.",
-   "style": "Speak as Elder Doran, a wise and calm island chronicler.",
-   "hash": "c06f680a9e"
+   "text": "Visit the 6 glowing memory pillars across the towns to recall everything from that night. Rest up here!",
+   "style": "Speak as Elder Doran, a wise and gentle town elder.",
+   "hash": "d97d5d98a8"
   },
   {
-   "id": "ww/ja/zaji_first_0",
+   "id": "ww/ja/v4_zaji_first_0",
    "who": "zaji",
    "voice": "Sadachbia",
-   "text": "よっ、相棒！ 崖登りのザジだ！ 急な崖も太い木も、手を伸ばして掴めばどこでも自由に登れるぜ！",
-   "style": "崖登りの名人ザジとして、エネルギッシュで気さくな男性の声で話してください。",
-   "hash": "4fd2f5be51"
+   "text": "よっ！ 峡谷ガイドのザジだ！ 急な赤い崖も太い木も、手を伸ばして掴めば自由に登れるぜ！",
+   "style": "峡谷ガイドのザジとして、エネルギッシュで気さくな男性の声で話してください。",
+   "hash": "f2310849a2"
   },
   {
-   "id": "ww/ja/zaji_first_1",
+   "id": "ww/ja/v4_zaji_first_1",
    "who": "zaji",
    "voice": "Sadachbia",
-   "text": "てっぺんまで登ったらそのまま飛び出してパラセールを開きな。最高に気持ちいいぞ！",
-   "style": "崖登りの名人ザジとして、エネルギッシュで気さくな男性の声で話してください。",
-   "hash": "9c446a8e3c"
+   "text": "フックショットで一気に上の崖へ飛びついて、頂上からパラセールで滑空するのが最高だぞ！",
+   "style": "峡谷ガイドのザジとして、エネルギッシュで気さくな男性の声で話してください。",
+   "hash": "a5485a288c"
   },
   {
-   "id": "ww/en/zaji_first_0",
+   "id": "ww/en/v4_zaji_first_0",
    "who": "zaji",
    "voice": "Sadachbia",
-   "text": "Hey partner! Zaji the mountaineer here! Reach out and grab any steep cliff or tree trunk to climb freely!",
-   "style": "Speak as Zaji, an upbeat and adventurous mountaineer.",
-   "hash": "c7eb1d4d1f"
+   "text": "Hey there! I am Zaji the canyon guide! Grab any steep red cliff or tree trunk to climb freely!",
+   "style": "Speak as Zaji, an upbeat and adventurous canyon mountaineer.",
+   "hash": "7e4eec5d73"
   },
   {
-   "id": "ww/en/zaji_first_1",
+   "id": "ww/en/v4_zaji_first_1",
    "who": "zaji",
    "voice": "Sadachbia",
-   "text": "Once you crest the top, leap straight into your Paraglider—there is nothing like it!",
-   "style": "Speak as Zaji, an upbeat and adventurous mountaineer.",
-   "hash": "d4af0f21e1"
+   "text": "Hookshot up to high ledges and launch into your Paraglider—best shortcut in the canyon!",
+   "style": "Speak as Zaji, an upbeat and adventurous canyon mountaineer.",
+   "hash": "7846456b90"
   },
   {
-   "id": "ww/ja/yukime_first_0",
+   "id": "ww/ja/v4_zaji_again_0",
+   "who": "zaji",
+   "voice": "Sadachbia",
+   "text": "高い崖の上にある峡谷の塔も、登攀とフックショットがあればすぐだぜ！",
+   "style": "峡谷ガイドのザジとして、エネルギッシュで気さくな男性の声で話してください。",
+   "hash": "a51f224b09"
+  },
+  {
+   "id": "ww/en/v4_zaji_again_0",
+   "who": "zaji",
+   "voice": "Sadachbia",
+   "text": "The Canyon Tower up on the ridge is easy to reach with climbing and your Hookshot!",
+   "style": "Speak as Zaji, an upbeat and adventurous canyon mountaineer.",
+   "hash": "ca763d783c"
+  },
+  {
+   "id": "ww/ja/v4_yukime_first_0",
    "who": "yukime",
    "voice": "Erinome",
-   "text": "よくぞ雪山の観測所まで登ってこられましたね、騎士様。観測者のユキメです。",
-   "style": "雪山の観測者ユキメとして、知的で落ち着いた澄んだ女性の声で話してください。",
-   "hash": "91e317732a"
+   "text": "シロユキの砦町までよく登ってこられましたね。北の砦の司令官ユキメです。",
+   "style": "北の砦の司令官ユキメとして、知的で凛とした澄んだ女性の声で話してください。",
+   "hash": "8f4be9962b"
   },
   {
-   "id": "ww/ja/yukime_first_1",
+   "id": "ww/ja/v4_yukime_first_1",
    "who": "yukime",
    "voice": "Erinome",
-   "text": "氷をまとった魔物には炎が効果的ですよ。観測所の横の青い光に、アリア様の大切な伝言が残っています。",
-   "style": "雪山の観測者ユキメとして、知的で落ち着いた澄んだ女性の声で話してください。",
-   "hash": "baf89ae6de"
+   "text": "雪山の重装騎士はレベルじゅういじょうの難敵ですが、ファイア魔法で氷の鎧を溶かし、サンダーで防御を崩せば確実に勝てます。",
+   "style": "北の砦の司令官ユキメとして、知的で凛とした澄んだ女性の声で話してください。",
+   "hash": "90b47d7066"
   },
   {
-   "id": "ww/en/yukime_first_0",
+   "id": "ww/ja/v4_yukime_first_2",
    "who": "yukime",
    "voice": "Erinome",
-   "text": "You climbed all the way to Frost Watch, Sir Knight. I am Yukime, observatory keeper.",
-   "style": "Speak as Yukime, a calm, observant scholar at a snowy mountain outpost.",
-   "hash": "c239fe0b21"
+   "text": "北のギルド支部で報酬を受け取り、体力を整えてから雪山の塔へ挑んでください！",
+   "style": "北の砦の司令官ユキメとして、知的で凛とした澄んだ女性の声で話してください。",
+   "hash": "a1004e38a5"
   },
   {
-   "id": "ww/en/yukime_first_1",
+   "id": "ww/en/v4_yukime_first_0",
    "who": "yukime",
    "voice": "Erinome",
-   "text": "Fire works best against frost-armored foes. Beside this lodge lies the message Lady Aria left for you.",
-   "style": "Speak as Yukime, a calm, observant scholar at a snowy mountain outpost.",
-   "hash": "04c381d8f9"
+   "text": "Impressive climb reaching Snowcrest Bastion. I am Commander Yukime of the Northern Guild.",
+   "style": "Speak as Yukime, a calm, resolute commander of the northern snow bastion.",
+   "hash": "82ce8bad91"
   },
   {
-   "id": "ww/ja/toto_n4_0",
-   "who": "toto",
-   "voice": "Umbriel",
-   "text": "おおっ！ 四つの鐘がそろって、湖の真ん中へ光の橋が現れたぞ！",
-   "style": "港の老釣り人トトとして、のんびり温かみのある年配男性の声で話してください。",
-   "hash": "6a08c64b02"
+   "id": "ww/en/v4_yukime_first_1",
+   "who": "yukime",
+   "voice": "Erinome",
+   "text": "The Frost Knights here are Lv.10+, but Fire melts their ice armor and Thunder shatters their guard.",
+   "style": "Speak as Yukime, a calm, resolute commander of the northern snow bastion.",
+   "hash": "5011ff0ab6"
   },
   {
-   "id": "ww/ja/toto_n4_1",
-   "who": "toto",
-   "voice": "Umbriel",
-   "text": "桟橋の最後の記憶を見てから渡るといい。アリア様が待ってるぞ、行ってこい！",
-   "style": "港の老釣り人トトとして、のんびり温かみのある年配男性の声で話してください。",
-   "hash": "1a0f3b38a2"
+   "id": "ww/en/v4_yukime_first_2",
+   "who": "yukime",
+   "voice": "Erinome",
+   "text": "Claim your Guild rewards here and prepare before tackling the northern tower!",
+   "style": "Speak as Yukime, a calm, resolute commander of the northern snow bastion.",
+   "hash": "19e691ee99"
   },
   {
-   "id": "ww/en/toto_n4_0",
-   "who": "toto",
-   "voice": "Umbriel",
-   "text": "Look at that! All four bells chimed, and the bridge of light spans Mirror Lake!",
-   "style": "Speak as Toto, a relaxed, warm old pier fisherman.",
-   "hash": "7225d66922"
+   "id": "ww/ja/v4_yukime_idle_0",
+   "who": "yukime",
+   "voice": "Erinome",
+   "text": "北のギルド支部へようこそ。依頼の報告はこちらで承ります。",
+   "style": "北の砦の司令官ユキメとして、知的で凛とした澄んだ女性の声で話してください。",
+   "hash": "c750056b35"
   },
   {
-   "id": "ww/en/toto_n4_1",
-   "who": "toto",
-   "voice": "Umbriel",
-   "text": "Witness the final memory right here on the pier, then go bring Lady Aria home!",
-   "style": "Speak as Toto, a relaxed, warm old pier fisherman.",
-   "hash": "d6effe898e"
+   "id": "ww/en/v4_yukime_idle_0",
+   "who": "yukime",
+   "voice": "Erinome",
+   "text": "Welcome to the Northern Guild branch. Let us review your completed quests.",
+   "style": "Speak as Yukime, a calm, resolute commander of the northern snow bastion.",
+   "hash": "50479632a7"
   },
   {
-   "id": "ww/ja/toto_first_0",
+   "id": "ww/ja/v4_toto_n4_0",
    "who": "toto",
    "voice": "Umbriel",
-   "text": "やあ騎士様、港の釣り人トトだよ。じゅうねんもの間、この桟橋からみずうみの小島を見守り続けてきたのさ。",
-   "style": "港の老釣り人トトとして、のんびり温かみのある年配男性の声で話してください。",
-   "hash": "241ee4519e"
+   "text": "おおっ！ よっつの結界塔をすべて解放したな！ みずうみの城へ光の橋が現れたぞ！",
+   "style": "ミナト町の港番トトとして、のんびり温かみのある年配男性の声で話してください。",
+   "hash": "ac75303eb0"
   },
   {
-   "id": "ww/ja/toto_first_1",
+   "id": "ww/ja/v4_toto_n4_1",
    "who": "toto",
    "voice": "Umbriel",
-   "text": "四つの鐘がすべて鳴れば光の橋が架かる。桟橋のたもとの青い光に、あの日最後の記憶が残ってるよ。",
-   "style": "港の老釣り人トトとして、のんびり温かみのある年配男性の声で話してください。",
-   "hash": "0b622cd1ed"
+   "text": "ミナが待っている。しっかり回復して、いざ決戦だ！",
+   "style": "ミナト町の港番トトとして、のんびり温かみのある年配男性の声で話してください。",
+   "hash": "ccf73f6ef9"
   },
   {
-   "id": "ww/en/toto_first_0",
+   "id": "ww/en/v4_toto_n4_0",
    "who": "toto",
    "voice": "Umbriel",
-   "text": "Ah, Sir Knight—I am Toto the fisherman. For ten years I have kept watch over that islet from this pier.",
-   "style": "Speak as Toto, a relaxed, warm old pier fisherman.",
-   "hash": "833876c0b1"
+   "text": "Look! All 4 Barrier Towers are unlocked and the bridge of light to Lake Castle has risen!",
+   "style": "Speak as Toto, a relaxed, warm old harbormaster by the lake pier.",
+   "hash": "7cf41434d6"
   },
   {
-   "id": "ww/en/toto_first_1",
+   "id": "ww/en/v4_toto_n4_1",
    "who": "toto",
    "voice": "Umbriel",
-   "text": "Ring all four bells to summon the light bridge. The final memory from that fateful night glows right beside this dock.",
-   "style": "Speak as Toto, a relaxed, warm old pier fisherman.",
-   "hash": "3ca4e60497"
+   "text": "Mina is waiting. Rest up, stock up, and bring her home!",
+   "style": "Speak as Toto, a relaxed, warm old harbormaster by the lake pier.",
+   "hash": "62e8f3e71a"
+  },
+  {
+   "id": "ww/ja/v4_toto_first_0",
+   "who": "toto",
+   "voice": "Umbriel",
+   "text": "やあ、ミナト町の港番トトだよ。正面のみずうみの真ん中に見えるのが、ミナが囚われているみずうみの城さ。",
+   "style": "ミナト町の港番トトとして、のんびり温かみのある年配男性の声で話してください。",
+   "hash": "00604710a4"
+  },
+  {
+   "id": "ww/ja/v4_toto_first_1",
+   "who": "toto",
+   "voice": "Umbriel",
+   "text": "よっつの結界塔をすべて解放すれば光の橋が架かる。港の市場で買い物もできるから、準備を整えて挑むんだよ！",
+   "style": "ミナト町の港番トトとして、のんびり温かみのある年配男性の声で話してください。",
+   "hash": "efcca63ac3"
+  },
+  {
+   "id": "ww/en/v4_toto_first_0",
+   "who": "toto",
+   "voice": "Umbriel",
+   "text": "Hello there! I am Toto, harbormaster of Harbor Town. Across the water lies Lake Castle where Mina is held.",
+   "style": "Speak as Toto, a relaxed, warm old harbormaster by the lake pier.",
+   "hash": "d165a8365f"
+  },
+  {
+   "id": "ww/en/v4_toto_first_1",
+   "who": "toto",
+   "voice": "Umbriel",
+   "text": "Unlock all 4 Barrier Towers to raise the bridge of light. Rest here and use the harbor market anytime!",
+   "style": "Speak as Toto, a relaxed, warm old harbormaster by the lake pier.",
+   "hash": "801e3273f0"
   }
  ]
 }

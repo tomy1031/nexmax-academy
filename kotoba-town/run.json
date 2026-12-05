@@ -1,5 +1,5 @@
 {
-  "note": "WINDWALKER JA+EN (132 lines) voice generation with strict per-line transcript verification",
+  "note": "WINDWALKER v4 JA+EN (154 lines: 6 memories + 16 NPCs incl. Leon & Marco) Gemini Live generation",
   "selfcheck": false,
   "generate": true,
   "only": "ww/",
