@@ -11331,5 +11331,285 @@
   "model": "gemini-3.8-live",
   "transcript": "Unlock all four barrier towers to raise the Bridge of Light. Rest here and use the harbor market anytime.",
   "ratio": 0.953
+ },
+ "ww/ja/pro_1_0": {
+  "hash": "d7ce30840c",
+  "seconds": 9.909708,
+  "model": "gemini-3.8-live",
+  "transcript": "目 を 閉じて い て も 、 風 の 匂い は 覚え て いる 。 海 と 緑 に 包ま れ た 、 優しい 島 、 宇良島 の 朝 を 。",
+  "ratio": 0.75
+ },
+ "ww/en/pro_1_0": {
+  "hash": "5396aea8db",
+  "seconds": 14.377958,
+  "model": "gemini-3.8-live",
+  "transcript": " Even in sleep, you remember the scent of the wind—a gentle morning on Yura Island, cradled by sea and green.",
+  "ratio": 1
+ },
+ "ww/ja/pro_1_1": {
+  "hash": "37796383e6",
+  "seconds": 9.670125,
+  "model": "gemini-3.8-live",
+  "transcript": "あれは、まだ空が澄んでいた、いちねんまえのこと。あたたかい笑い声が、町の石畳に響いていた。",
+  "ratio": 1
+ },
+ "ww/en/pro_1_1": {
+  "hash": "19acba49c6",
+  "seconds": 8.196792,
+  "model": "gemini-3.8-live",
+  "transcript": "That was one year ago, when the sky still shone clear, and warm laughter echoed across the cobblestones.",
+  "ratio": 1
+ },
+ "ww/ja/pro_2_0": {
+  "hash": "f3cfdecf92",
+  "seconds": 8.349875,
+  "model": "gemini-3.8-live",
+  "transcript": "ほらまた寝ぼけてる 。 焼きたて の ハーブ パン 温かい うち に 食べ て 。 今日 の 見回り 長く なる ん でしょ 。",
+  "ratio": 0.93
+ },
+ "ww/en/pro_2_0": {
+  "hash": "ce1c35ba39",
+  "seconds": 7.568625,
+  "model": "gemini-3.8-live",
+  "transcript": "Still half asleep, aren't you? Here, fresh herb bread. Eat it while it's warm. You've got a long patrol today.",
+  "ratio": 1
+ },
+ "ww/ja/pro_2_1": {
+  "hash": "380ad69e06",
+  "seconds": 6.882625,
+  "model": "gemini-3.8-live",
+  "transcript": "お姉ちゃん、朝からずっと焼いてたんだよ。夕方になったらみんなでおかの上で食べようって。",
+  "ratio": 0.95
+ },
+ "ww/en/pro_2_1": {
+  "hash": "0b4d94f6cf",
+  "seconds": 4.965708,
+  "model": "gemini-3.8-live",
+  "transcript": "Mina's been baking since dawn. She said we should all share it up on the hill this evening.",
+  "ratio": 1
+ },
+ "ww/ja/pro_2_2": {
+  "hash": "a49b602181",
+  "seconds": 9.498125,
+  "model": "gemini-3.8-live",
+  "transcript": "はは平和なもんだなほら研ぎ直した剣だ最もこいつを抜く日が来ねえのが一番だがな",
+  "ratio": 0.791
+ },
+ "ww/en/pro_2_2": {
+  "hash": "02db248136",
+  "seconds": 8.238208,
+  "model": "gemini-3.8-live",
+  "transcript": " Hah, peaceful as ever. Here—your freshly honed blade. Though I pray the day never comes you have to draw it.",
+  "ratio": 1
+ },
+ "ww/ja/pro_2_3": {
+  "hash": "f50fc9789a",
+  "seconds": 6.749958,
+  "model": "gemini-3.8-live",
+  "transcript": "約束 だ よ 。 夕日 が 沈む 前 に ちゃんと 帰っ て き て ね 。 あの 丘 で 待っ てる から 。",
+  "ratio": 1
+ },
+ "ww/en/pro_2_3": {
+  "hash": "363c545869",
+  "seconds": 5.482542,
+  "model": "gemini-3.8-live",
+  "transcript": " Promise me you'll be back before sunset, alright? ...I'll be waiting up on the hill.",
+  "ratio": 1
+ },
+ "ww/ja/pro_3_0": {
+  "hash": "6ac7d070ac",
+  "seconds": 10.215167,
+  "model": "gemini-3.8-live",
+  "transcript": "けれど 、 その 夕日 は 来 なかっ た 。 嵐 の 夜 黒い 雷 と とも に 影 の 王 が 揺らじま へ 降りたっ た 。",
+  "ratio": 0.821
+ },
+ "ww/en/pro_3_0": {
+  "hash": "8fefb0d6eb",
+  "seconds": 8.917667,
+  "model": "gemini-3.8-live",
+  "transcript": " Yet that sunset never came. On a storm-torn night, beneath black lightning, the Shadow King descended upon Yura Island.",
+  "ratio": 1
+ },
+ "ww/ja/pro_3_1": {
+  "hash": "e29148fb17",
+  "seconds": 10.240667,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "光も、風も、この島のすべては、わがものだ。ひざまずけ。さもなくば、灰となるがいい。",
+  "ratio": 1
+ },
+ "ww/en/pro_3_1": {
+  "hash": "c83307b605",
+  "seconds": 8.119208,
+  "model": "gemini-3.8-live",
+  "transcript": " The light, the wind—all of this island belongs to me. Kneel, or turn to ash.",
+  "ratio": 1
+ },
+ "ww/ja/pro_3_2": {
+  "hash": "1afe70687c",
+  "seconds": 7.916792,
+  "model": "gemini-3.8-live",
+  "transcript": "くそっ、ここは俺がくいとめる！みんなを連れて、きょうこの橋へ逃げろ！振り返るな！",
+  "ratio": 1
+ },
+ "ww/en/pro_3_2": {
+  "hash": "53d6c09b77",
+  "seconds": 5.462042,
+  "model": "gemini-3.8-live",
+  "transcript": "Damn it, I'll hold them here. Get everyone across Mirror Lake Bridge. Don't look back.",
+  "ratio": 1
+ },
+ "ww/ja/pro_3_3": {
+  "hash": "6d085ecd71",
+  "seconds": 5.5225,
+  "model": "gemini-3.8-live",
+  "transcript": "お姉ちゃん、早く逃げよう。あんな怪物、かなうわけないよ。",
+  "ratio": 1
+ },
+ "ww/en/pro_3_3": {
+  "hash": "2e6c948d8b",
+  "seconds": 4.945958,
+  "model": "gemini-3.8-live",
+  "transcript": "Mina, please, we have to run. Nobody can fight a monster like that.",
+  "ratio": 1
+ },
+ "ww/ja/pro_3_4": {
+  "hash": "43ecd9f0eb",
+  "seconds": 6.827083,
+  "model": "gemini-3.8-live",
+  "transcript": "とわみんなと先に行って。大丈夫。私もすぐ追いかける。あなたを1人にはしない。",
+  "ratio": 0.912
+ },
+ "ww/en/pro_3_4": {
+  "hash": "be1d83825d",
+  "seconds": 6.721958,
+  "model": "gemini-3.8-live",
+  "transcript": "Tower, go ahead with the others. Don't worry. I'll be right behind you. I'm not leaving you to face him alone.",
+  "ratio": 0.976
+ },
+ "ww/ja/pro_4_0": {
+  "hash": "7b9541efa5",
+  "seconds": 9.921083,
+  "model": "gemini-3.8-live",
+  "transcript": "きょう この 石橋 で 君 は みんな を 逃がす ため ただ 1人 で 影 の 王 に 立ち向かい 倒れ た 。",
+  "ratio": 0.821
+ },
+ "ww/en/pro_4_0": {
+  "hash": "d1f6e04b14",
+  "seconds": 9.025958,
+  "model": "gemini-3.8-live",
+  "transcript": " On the stone bridge over Mirror Lake, you stood alone against the Shadow King so the others could escape—and fell.",
+  "ratio": 1
+ },
+ "ww/ja/pro_4_1": {
+  "hash": "cdb8a3da72",
+  "seconds": 10.922542,
+  "model": "gemini-3.8-live",
+  "transcript": "もう立たないで。お願い。死なないで。私が白へ行くから。だから、この人の命だけは助けて。",
+  "ratio": 0.973
+ },
+ "ww/en/pro_4_1": {
+  "hash": "b6af303430",
+  "seconds": 8.274042,
+  "model": "gemini-3.8-live",
+  "transcript": "Please don't try to stand. Don't die. I'll go to the castle. Just spare their life. Please.",
+  "ratio": 1
+ },
+ "ww/ja/pro_4_2": {
+  "hash": "adf8ca30bd",
+  "seconds": 7.659708,
+  "model": "gemini-3.8-live",
+  "transcript": "生きて、必ず生きていてね。いつかまた、あの丘で焼きたてのパン一緒に食べようね。",
+  "ratio": 1
+ },
+ "ww/en/pro_4_2": {
+  "hash": "2bb8d3c42c",
+  "seconds": 9.142625,
+  "model": "gemini-3.8-live",
+  "transcript": "Live. Promise me you'll live. Someday, up on that hill, we'll share warm bread together again.",
+  "ratio": 1
+ },
+ "ww/ja/pro_5a_0": {
+  "hash": "d5654a8624",
+  "seconds": 6.560083,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "……あ。目が、さめた……！よかった……本当によかった。ずっと、ずっと待ってたんだよ！",
+  "ratio": 1
+ },
+ "ww/en/pro_5a_0": {
+  "hash": "0b8ab7f3a1",
+  "seconds": 10.937375,
+  "model": "gemini-3.8-live",
+  "transcript": "Oh! Your eyes are open! Thank goodness. Oh, thank goodness. I waited for you so, so long.",
+  "ratio": 0.985
+ },
+ "ww/ja/pro_5a_1": {
+  "hash": "ab979baf98",
+  "seconds": 7.726667,
+  "model": "gemini-3.8-live",
+  "transcript": "おかえりなさい。あれから、ちょうどいちねんも眠っていたのよ。ほら、あたたかいスープを飲んで。",
+  "ratio": 1
+ },
+ "ww/en/pro_5a_1": {
+  "hash": "d2792c55a9",
+  "seconds": 8.059792,
+  "model": "gemini-3.8-live",
+  "transcript": "Welcome back, dear. You've been asleep for a whole year since that night. Here, have some warm soup.",
+  "ratio": 1
+ },
+ "ww/ja/pro_5a_2": {
+  "hash": "da09333413",
+  "seconds": 9.705917,
+  "model": "gemini-3.8-live",
+  "transcript": "お姉ちゃんはまだ湖の城にいるの。 外 の 風 、 あび て お いで 。 ガンド ジ も お か で 待っ てる よ 。",
+  "ratio": 0.756
+ },
+ "ww/en/pro_5a_2": {
+  "hash": "7b2cab4409",
+  "seconds": 8.336833,
+  "model": "gemini-3.8-live",
+  "transcript": "Mina is still up in Lake Castle. Go feel the morning breeze outside. Old Gando is waiting for you up on the hill.",
+  "ratio": 1
+ },
+ "ww/ja/pro_5b_0": {
+  "hash": "02b7de06d4",
+  "seconds": 7.946833,
+  "model": "gemini-3.8-live",
+  "transcript": " よく戻ってきたな。お前のけんは、このいちねんずっとみがいておいた。……さあ、ミナを取り戻しに行くぞ。",
+  "ratio": 1
+ },
+ "ww/en/pro_5b_0": {
+  "hash": "d176145b59",
+  "seconds": 6.8095,
+  "model": "gemini-3.8-live",
+  "transcript": " Good to have you back. I kept your blade polished all year long. ...Now go bring Mina home.",
+  "ratio": 1
+ },
+ "ww/ja/pro_5b_1": {
+  "hash": "ce3d27b8d4",
+  "seconds": 8.488667,
+  "model": "gemini-3.8-live",
+  "transcript": "4つの塔がまだ橋を閉ざしたままだ けどお姉ちゃん きっと信じて待ってる 気をつけてね",
+  "ratio": 0.902
+ },
+ "ww/en/pro_5b_1": {
+  "hash": "a1d9c9c8ca",
+  "seconds": 8.004542,
+  "model": "gemini-3.8-live",
+  "transcript": " The four towers still seal the bridge... but I know Mina's holding on, waiting for you. Please be careful!",
+  "ratio": 1
+ },
+ "ww/ja/pro_5b_2": {
+  "hash": "05b9de3be8",
+  "seconds": 9.304958,
+  "model": "gemini-3.8-live",
+  "transcript": "朝の風が、いま島を吹き抜ける。約束の丘から、きみの旅が、静かに始まる。",
+  "ratio": 1
+ },
+ "ww/en/pro_5b_2": {
+  "hash": "0adf1270d3",
+  "seconds": 8.375792,
+  "model": "gemini-3.8-live",
+  "transcript": " The morning wind sweeps across the island once more. From this hill of promises, your journey quietly begins.",
+  "ratio": 1
  }
 }
