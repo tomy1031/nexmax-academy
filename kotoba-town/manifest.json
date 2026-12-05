@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05T12:54:09.360Z",
- "count": 1708,
+ "generated": "2026-12-05T15:29:14.674Z",
+ "count": 1748,
  "lines": [
   {
    "id": "l01a/n1_0",
@@ -13665,6 +13665,326 @@
    "text": "Unlock all 4 Barrier Towers to raise the bridge of light. Rest here and use the harbor market anytime!",
    "style": "Speak as Toto, a relaxed, warm old harbormaster by the lake pier.",
    "hash": "801e3273f0"
+  },
+  {
+   "id": "ww/ja/pro_1_0",
+   "who": "narrator",
+   "voice": "Schedar",
+   "text": "目を閉じていても、風のにおいは覚えている。海と緑につつまれた、やさしい島、ユラじまの朝を。",
+   "style": "静かで温かく、時を超えた語り部として、ゆったりと余韻を込めて語ってください。",
+   "hash": "d7ce30840c"
+  },
+  {
+   "id": "ww/en/pro_1_0",
+   "who": "narrator",
+   "voice": "Schedar",
+   "text": "Even in sleep, you remember the scent of the wind—a gentle morning on Yura Island, cradled by sea and green.",
+   "style": "Hushed, warm, timeless storyteller; unhurried cadence with gentle wonder.",
+   "hash": "5396aea8db"
+  },
+  {
+   "id": "ww/ja/pro_1_1",
+   "who": "narrator",
+   "voice": "Schedar",
+   "text": "あれは、まだ空が澄んでいた、いちねんまえのこと。あたたかい笑い声が、町の石畳に響いていた。",
+   "style": "懐かしく愛おしむように、朝の光が差し込むような温かさで語ってください。",
+   "hash": "37796383e6"
+  },
+  {
+   "id": "ww/en/pro_1_1",
+   "who": "narrator",
+   "voice": "Schedar",
+   "text": "That was one year ago, when the sky still shone clear, and warm laughter echoed across the cobblestones.",
+   "style": "Nostalgic and tender, voice gently warming as morning light swells.",
+   "hash": "19acba49c6"
+  },
+  {
+   "id": "ww/ja/pro_2_0",
+   "who": "mina",
+   "voice": "Aoede",
+   "text": "ほら、また寝ぼけてる！ 焼きたてのハーブパン、あたたかいうちに食べて。今日の見回り、長くなるんでしょ？",
+   "style": "明るく茶目っ気があり、大切な幼なじみに微笑みかける親密で優しい声で話してください。",
+   "hash": "f3cfdecf92"
+  },
+  {
+   "id": "ww/en/pro_2_0",
+   "who": "mina",
+   "voice": "Aoede",
+   "text": "Still half-asleep, aren't you? Here—fresh herb bread, eat it while it's warm. You've got a long patrol today.",
+   "style": "Bright, playful, deeply affectionate childhood friend; soft smile in the voice.",
+   "hash": "ce1c35ba39"
+  },
+  {
+   "id": "ww/ja/pro_2_1",
+   "who": "towa",
+   "voice": "Laomedeia",
+   "text": "お姉ちゃん、朝からずっと焼いてたんだよ。夕方になったら、みんなで丘の上で食べようって！",
+   "style": "姉をからかうように明るく無邪気に、弾むような妹の笑顔で話してください。",
+   "hash": "380ad69e06"
+  },
+  {
+   "id": "ww/en/pro_2_1",
+   "who": "towa",
+   "voice": "Laomedeia",
+   "text": "Mina's been baking since dawn! She said we should all share it up on the hill this evening!",
+   "style": "Cheerful, earnest, sparkling younger-sister warmth, fondly teasing Mina.",
+   "hash": "0b4d94f6cf"
+  },
+  {
+   "id": "ww/ja/pro_2_2",
+   "who": "gando",
+   "voice": "Charon",
+   "text": "ははっ、平和なもんだな。ほら、とぎなおしたけんだ。もっとも、こいつを抜く日が来ねえのが一番だがな。",
+   "style": "豪快に笑いながらも、最後は町と若者を思う静かな優しさを滲ませる老鍛冶屋の渋い声で。",
+   "hash": "a49b602181"
+  },
+  {
+   "id": "ww/en/pro_2_2",
+   "who": "gando",
+   "voice": "Charon",
+   "text": "Hah, peaceful as ever. Here—your freshly honed blade. Though I pray the day never comes you have to draw it.",
+   "style": "Gruff, big-hearted elderly blacksmith; hearty chuckle softening into quiet sincerity.",
+   "hash": "02db248136"
+  },
+  {
+   "id": "ww/ja/pro_2_3",
+   "who": "mina",
+   "voice": "Aoede",
+   "text": "約束だよ。夕日が沈む前に、ちゃんと帰ってきてね。……あの丘で、待ってるから。",
+   "style": "柔らかな朝の風の中で、そっと目を合わせて微笑むような、温かく真っ直ぐな声で。",
+   "hash": "f50fc9789a"
+  },
+  {
+   "id": "ww/en/pro_2_3",
+   "who": "mina",
+   "voice": "Aoede",
+   "text": "Promise me you'll be back before sunset, alright? ...I'll be waiting up on the hill.",
+   "style": "Soft, sincere, radiant smile; a tender beat of pause before the final promise.",
+   "hash": "363c545869"
+  },
+  {
+   "id": "ww/ja/pro_3_0",
+   "who": "narrator",
+   "voice": "Schedar",
+   "text": "けれど、その夕日は来なかった。嵐の夜、黒い雷とともに、かげのおうが、ユラじまへおりたった。",
+   "style": "低く厳粛に、突然の暗転と不穏な運命の幕開けを重厚に語ってください。",
+   "hash": "6ac7d070ac"
+  },
+  {
+   "id": "ww/en/pro_3_0",
+   "who": "narrator",
+   "voice": "Schedar",
+   "text": "Yet that sunset never came. On a storm-torn night, beneath black lightning, the Shadow King descended upon Yura Island.",
+   "style": "Grave, low, solemn dread; brief stark pause before naming the Shadow King.",
+   "hash": "8fefb0d6eb"
+  },
+  {
+   "id": "ww/ja/pro_3_1",
+   "who": "shadow",
+   "voice": "Orus",
+   "text": "光も、風も、この島のすべては、わがものだ。ひざまずけ。さもなくば、灰となるがいい。",
+   "style": "叫ばず、氷のように冷たく低く響く絶対的な威圧感で、ゆっくりと冷酷に語りかけてください。",
+   "hash": "e29148fb17"
+  },
+  {
+   "id": "ww/en/pro_3_1",
+   "who": "shadow",
+   "voice": "Orus",
+   "text": "The light, the wind—all of this island belongs to me. Kneel, or turn to ash.",
+   "style": "Deep, resonant, chillingly calm and unhurried absolute dominance—never shouting.",
+   "hash": "c83307b605"
+  },
+  {
+   "id": "ww/ja/pro_3_2",
+   "who": "gando",
+   "voice": "Charon",
+   "text": "くそっ、ここは俺がくいとめる！ みんなを連れて、きょうこの橋へ逃げろ！ 振り返るな！",
+   "style": "雷鳴と炎の中で、みんなを守り抜く老鍛冶屋の必死で力強い叫びとして演じてください。",
+   "hash": "1afe70687c"
+  },
+  {
+   "id": "ww/en/pro_3_2",
+   "who": "gando",
+   "voice": "Charon",
+   "text": "Damn it—I'll hold them here! Get everyone across Mirror Lake Bridge! Don't look back!",
+   "style": "Fierce, urgent gravelly shout cutting through thunder and fire; protective grit.",
+   "hash": "53d6c09b77"
+  },
+  {
+   "id": "ww/ja/pro_3_3",
+   "who": "towa",
+   "voice": "Laomedeia",
+   "text": "お姉ちゃん、早く逃げよう！ あんな怪物、かなうわけないよ……！",
+   "style": "恐怖で声が震え、息を切らしながら必死に姉にすがりつくように演じてください。",
+   "hash": "6d085ecd71"
+  },
+  {
+   "id": "ww/en/pro_3_3",
+   "who": "towa",
+   "voice": "Laomedeia",
+   "text": "Mina, please, we have to run! Nobody can fight a monster like that!",
+   "style": "Trembling, breathless with fear, voice cracking through the storm.",
+   "hash": "2e6c948d8b"
+  },
+  {
+   "id": "ww/ja/pro_3_4",
+   "who": "mina",
+   "voice": "Aoede",
+   "text": "トワ、みんなと先に行って！ ……大丈夫、私もすぐ追いかける。あなたを一人にはしない！",
+   "style": "妹を必死に安心させつつ、最後は主人公の隣に立つ凛とした強い決意を込めて演じてください。",
+   "hash": "43ecd9f0eb"
+  },
+  {
+   "id": "ww/en/pro_3_4",
+   "who": "mina",
+   "voice": "Aoede",
+   "text": "Towa, go ahead with the others! ...Don't worry, I'll be right behind you. I'm not leaving you to face him alone!",
+   "style": "Urgent yet steady comfort to her sister, then fierce luminous resolve beside the hero.",
+   "hash": "be1d83825d"
+  },
+  {
+   "id": "ww/ja/pro_4_0",
+   "who": "narrator",
+   "voice": "Schedar",
+   "text": "きょうこの石橋で、きみはみんなを逃がすため、ただ一人でかげのおうに立ち向かい、倒れた。",
+   "style": "胸が締め付けられるように静かで厳粛に、「倒れた」の前に深い間を置いて語ってください。",
+   "hash": "7b9541efa5"
+  },
+  {
+   "id": "ww/en/pro_4_0",
+   "who": "narrator",
+   "voice": "Schedar",
+   "text": "On the stone bridge over Mirror Lake, you stood alone against the Shadow King so the others could escape—and fell.",
+   "style": "Quiet, aching, deeply solemn; gentle pause before \"and fell\".",
+   "hash": "d1f6e04b14"
+  },
+  {
+   "id": "ww/ja/pro_4_1",
+   "who": "mina",
+   "voice": "Aoede",
+   "text": "もう立たないで……お願い、死なないで。……私が城へ行くから。だから、この人の命だけは助けて！",
+   "style": "前半は倒れた相手のすぐそばで涙を堪えて囁き、後半は覚悟を決めて影の王へ必死に叫んでください。",
+   "hash": "cdb8a3da72"
+  },
+  {
+   "id": "ww/en/pro_4_1",
+   "who": "mina",
+   "voice": "Aoede",
+   "text": "Please, don't try to stand... don't die. ...I'll go to the castle! Just spare their life—please!",
+   "style": "First half whispered tearfully beside the wounded hero; second half an agonizing, courageous plea upward.",
+   "hash": "b6af303430"
+  },
+  {
+   "id": "ww/ja/pro_4_2",
+   "who": "mina",
+   "voice": "Aoede",
+   "text": "生きて……必ず、生きていてね。いつかまた、あの丘で、焼きたてのパン、一緒に食べようね。",
+   "style": "涙を拭い、最後にもう一度だけ優しく微笑もうとするように、儚く胸に響く声で囁いてください。",
+   "hash": "adf8ca30bd"
+  },
+  {
+   "id": "ww/en/pro_4_2",
+   "who": "mina",
+   "voice": "Aoede",
+   "text": "Live... promise me you'll live. Someday, up on that hill—we'll share warm bread together again.",
+   "style": "Fragile, tearful whisper trying to smile one final time as she is pulled away.",
+   "hash": "2bb8d3c42c"
+  },
+  {
+   "id": "ww/ja/pro_5a_0",
+   "who": "towa",
+   "voice": "Laomedeia",
+   "text": "……あ。目が、さめた……！ よかった……本当によかった。ずっと、ずっと待ってたんだよ！",
+   "style": "ハッと息を呑んだあと、堰を切ったように嬉し涙が溢れる、心からの安堵の声で演じてください。",
+   "hash": "d5654a8624"
+  },
+  {
+   "id": "ww/en/pro_5a_0",
+   "who": "towa",
+   "voice": "Laomedeia",
+   "text": "...Ah! Your eyes are open...! Thank goodness... oh, thank goodness. I waited for you so, so long!",
+   "style": "Soft startled gasp melting immediately into tearful, overflowing relief.",
+   "hash": "0b8ab7f3a1"
+  },
+  {
+   "id": "ww/ja/pro_5a_1",
+   "who": "hana",
+   "voice": "Kore",
+   "text": "おかえりなさい。あれから、ちょうどいちねんも眠っていたのよ。ほら、あたたかいスープを飲んで。",
+   "style": "母親のように深く包み込む穏やかな声で、ほっと微笑みながら優しく語りかけてください。",
+   "hash": "ab979baf98"
+  },
+  {
+   "id": "ww/en/pro_5a_1",
+   "who": "hana",
+   "voice": "Kore",
+   "text": "Welcome back, dear. You've been asleep for a whole year since that night. Here—have some warm soup.",
+   "style": "Warm, motherly, deeply soothing innkeeper with a gentle smile.",
+   "hash": "d2792c55a9"
+  },
+  {
+   "id": "ww/ja/pro_5a_2",
+   "who": "towa",
+   "voice": "Laomedeia",
+   "text": "お姉ちゃんは、まだみずうみのしろにいるの。……外の風、浴びておいで。ガンドじいも、丘で待ってるよ。",
+   "style": "涙を拭って前を向く、健気で温かな希望を込めた声で優しく促してください。",
+   "hash": "da09333413"
+  },
+  {
+   "id": "ww/en/pro_5a_2",
+   "who": "towa",
+   "voice": "Laomedeia",
+   "text": "Mina is still up in Lake Castle. ...Go feel the morning breeze outside. Old Gando is waiting for you up on the hill.",
+   "style": "Quiet courage drying her tears; soft, hopeful warmth guiding you outside.",
+   "hash": "7b2cab4409"
+  },
+  {
+   "id": "ww/ja/pro_5b_0",
+   "who": "gando",
+   "voice": "Charon",
+   "text": "よく戻ってきたな。お前のけんは、このいちねんずっとみがいておいた。……さあ、ミナを取り戻しに行くぞ。",
+   "style": "不器用な愛情と揺るぎない誇りを込めて、力強く背中を押す老鍛冶屋の声で。",
+   "hash": "02b7de06d4"
+  },
+  {
+   "id": "ww/en/pro_5b_0",
+   "who": "gando",
+   "voice": "Charon",
+   "text": "Good to have you back. I kept your blade polished all year long. ...Now go bring Mina home.",
+   "style": "Gruff affection brimming with pride and steady resolve.",
+   "hash": "d176145b59"
+  },
+  {
+   "id": "ww/ja/pro_5b_1",
+   "who": "towa",
+   "voice": "Laomedeia",
+   "text": "よっつのとうが、まだ橋を閉ざしたままだけど……お姉ちゃん、きっと信じて待ってる。気をつけてね！",
+   "style": "朝の風の中で明るく真っ直ぐに、信頼と祈りを込めて見送る声で演じてください。",
+   "hash": "ce3d27b8d4"
+  },
+  {
+   "id": "ww/en/pro_5b_1",
+   "who": "towa",
+   "voice": "Laomedeia",
+   "text": "The four towers still seal the bridge... but I know Mina's holding on, waiting for you. Please be careful!",
+   "style": "Bright, heartfelt, brave smile shining with trust on the morning breeze.",
+   "hash": "a1d9c9c8ca"
+  },
+  {
+   "id": "ww/ja/pro_5b_2",
+   "who": "narrator",
+   "voice": "Schedar",
+   "text": "朝の風が、いま島を吹き抜ける。約束の丘から、きみの旅が、静かに始まる。",
+   "style": "壮大でありながら温かく澄んだ語り口で、冒険の幕開けを余韻たっぷりに締めくくってください。",
+   "hash": "05b9de3be8"
+  },
+  {
+   "id": "ww/en/pro_5b_2",
+   "who": "narrator",
+   "voice": "Schedar",
+   "text": "The morning wind sweeps across the island once more. From this hill of promises, your journey quietly begins.",
+   "style": "Warm, soaring, unhurried wonder closing the prologue into open-world adventure.",
+   "hash": "0adf1270d3"
   }
  ]
 }
