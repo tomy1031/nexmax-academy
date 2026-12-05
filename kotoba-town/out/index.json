@@ -10834,5 +10834,502 @@
   "model": "gemini-3.8-live",
   "transcript": " おかえりなさい！ 冒険で疲れたら、いつでも話しかけてね。エイチピーとエムピーを全回復",
   "ratio": 0.857
+ },
+ "ww/en/v4_hana_idle_0": {
+  "hash": "b8f2e9b223",
+  "seconds": 5.907458,
+  "model": "gemini-3.8-live",
+  "transcript": "Welcome back. Talk to me anytime to restore all of your HP and MP for free.",
+  "ratio": 1
+ },
+ "ww/ja/v4_kuro_first_0": {
+  "hash": "6318cb18a1",
+  "seconds": 8.883792,
+  "model": "gemini-3.8-live",
+  "transcript": "久しぶりだな。緑の街の兵隊長クロだ。街の中は俺たちが守っているから、魔物は一切入ってこないぞ。",
+  "ratio": 0.848
+ },
+ "ww/ja/v4_kuro_first_1": {
+  "hash": "7cf7a49690",
+  "seconds": 10.160125,
+  "model": "gemini-3.8-live",
+  "transcript": "街 の 外 に 出る と 、 東 や 北 へ 行く ほど 高 レベル の 強い 魔物 が 出る 。 最初 は 南 の 草原 で レベル を 上げる の が お すすめ だ 。",
+  "ratio": 0.98
+ },
+ "ww/ja/v4_kuro_first_2": {
+  "hash": "db57eb3584",
+  "seconds": 10.084458,
+  "model": "gemini-3.8-live",
+  "transcript": "1 から 4 機 。 また は マイク を オン に し て 、 ヒール 、 ファイヤー 、 アイス 、 サンダー と 唱える で 魔法 も 使える から 試し て みろ よ 。",
+  "ratio": 0.84
+ },
+ "ww/en/v4_kuro_first_0": {
+  "hash": "0222447013",
+  "seconds": 8.1665,
+  "model": "gemini-3.8-live",
+  "transcript": " Good to see you awake! I am Kuro, captain of the town guard. Monsters cannot step foot inside any town.",
+  "ratio": 1
+ },
+ "ww/en/v4_kuro_first_1": {
+  "hash": "b75f438f80",
+  "seconds": 7.138083,
+  "model": "gemini-3.8-live",
+  "transcript": "Monsters grow higher level as you travel west, east, and north. Level up in Greenfield Plains first.",
+  "ratio": 1
+ },
+ "ww/en/v4_kuro_first_2": {
+  "hash": "cf452b4185",
+  "seconds": 9.042833,
+  "model": "gemini-3.8-live",
+  "transcript": "Try your four spells with keys 1 through 4, or turn on the mic and speak \"heal\", \"fire\", \"ice\", or \"thunder\" out loud.",
+  "ratio": 0.867
+ },
+ "ww/ja/v4_kuro_idle_0": {
+  "hash": "fd8406c638",
+  "seconds": 8.541958,
+  "model": "gemini-3.8-live",
+  "transcript": "氷 的 は 攻撃 の 間 に 防御 や バック ステップ を し て くる 。 アイス で 凍ら せる か 、 サンダー で 防御 を 砕く の が コツ だ ぞ 。",
+  "ratio": 0.898
+ },
+ "ww/en/v4_kuro_idle_0": {
+  "hash": "594adc56cf",
+  "seconds": 7.234708,
+  "model": "gemini-3.8-live",
+  "transcript": " Tough monsters guard and backstep in duels. Freeze them with Ice or shatter their guard with Thunder!",
+  "ratio": 1
+ },
+ "ww/ja/v4_lina_first_0": {
+  "hash": "409ad1fc76",
+  "seconds": 6.028833,
+  "model": "gemini-3.8-live",
+  "transcript": "おはようございます。薬草つみのリナです。目覚めたばかりでお腹が空いているでしょう。",
+  "ratio": 0.974
+ },
+ "ww/ja/v4_lina_first_1": {
+  "hash": "9c3c212b2c",
+  "seconds": 8.440833,
+  "model": "gemini-3.8-live",
+  "transcript": "甘い陽りんごをどうぞ！体力が減ったらアイテムボックス（タブやワイ）かヒール魔法ですぐ回復できますからね。",
+  "ratio": 1
+ },
+ "ww/en/v4_lina_first_0": {
+  "hash": "39ec85aff2",
+  "seconds": 6.444083,
+  "model": "gemini-3.8-live",
+  "transcript": "Good morning. I am Lena the herbalist. You must be hungry after resting for so long.",
+  "ratio": 0.985
+ },
+ "ww/en/v4_lina_first_1": {
+  "hash": "949034ba3c",
+  "seconds": 7.843833,
+  "model": "gemini-3.8-live",
+  "transcript": "Please take these fresh sun apples. You can eat from your item box tab or Y, or cast heal anytime.",
+  "ratio": 0.974
+ },
+ "ww/ja/v4_lina_idle_0": {
+  "hash": "0ac4ccc1b3",
+  "seconds": 8.265542,
+  "model": "gemini-3.8-live",
+  "transcript": "魔物 の ドロップ や ギルド 依頼 で ゴールド が 貯まっ たら お 隣 の マルコ さん の お 店 で ポーション や 指輪 を 買っ て み て ください ね 。",
+  "ratio": 1
+ },
+ "ww/en/v4_lina_idle_0": {
+  "hash": "bc16fb7083",
+  "seconds": 6.911708,
+  "model": "gemini-3.8-live",
+  "transcript": " Once you earn Gold from monsters and Guild quests, visit Marco's shop next door for potions and rings!",
+  "ratio": 1
+ },
+ "ww/ja/v4_mio_camp_0": {
+  "hash": "1457d14a7d",
+  "seconds": 5.971042,
+  "model": "gemini-3.8-live",
+  "transcript": "ねえねえ、高い木やがけを登ってジャンプしたら、パラセールで空を飛べるんでしょ？",
+  "ratio": 0.943
+ },
+ "ww/ja/v4_mio_camp_1": {
+  "hash": "735bee54cd",
+  "seconds": 3.911208,
+  "model": "gemini-3.8-live",
+  "transcript": "フックショット で 木 の 上 まで ビュー ンっ て 飛ぶ の も かっこ いい よ ね 。",
+  "ratio": 1
+ },
+ "ww/en/v4_mio_camp_0": {
+  "hash": "21dbe6bbed",
+  "seconds": 6.949083,
+  "model": "gemini-3.8-live",
+  "transcript": "Hey hey, if you climb a tall tree or cliff and jump, you can glide through the sky with your paraglider, right?",
+  "ratio": 1
+ },
+ "ww/en/v4_mio_camp_1": {
+  "hash": "0707a18a8c",
+  "seconds": 4.369958,
+  "model": "gemini-3.8-live",
+  "transcript": "zipping straight up into trees with a hook shot looks so cool, too.",
+  "ratio": 0.945
+ },
+ "ww/ja/v4_sora_camp_0": {
+  "hash": "4750d9d85e",
+  "seconds": 6.761,
+  "model": "gemini-3.8-live",
+  "transcript": "町の入口に大きなうまがいるよ！乗るとすっごく見晴らしが高くて気持ちいいんだって！",
+  "ratio": 1
+ },
+ "ww/ja/v4_sora_camp_1": {
+  "hash": "d3bdf3b15f",
+  "seconds": 6.280417,
+  "model": "gemini-3.8-live",
+  "transcript": "うまに乗ってる時は降りるボタンを長押ししないと降りないから、戦うときも安心だよ！",
+  "ratio": 1
+ },
+ "ww/en/v4_sora_camp_0": {
+  "hash": "79edd64ce9",
+  "seconds": 6.356667,
+  "model": "gemini-3.8-live",
+  "transcript": "There is a tall horse right by the town gate. Riding gives you an awesome high view over the plains.",
+  "ratio": 1
+ },
+ "ww/en/v4_sora_camp_1": {
+  "hash": "84e449f5c2",
+  "seconds": 5.339583,
+  "model": "gemini-3.8-live",
+  "transcript": " You have to hold the dismount button to get off, so you will never fall off by accident in battle!",
+  "ratio": 1
+ },
+ "ww/ja/v4_sera_first_0": {
+  "hash": "5f03933ae2",
+  "seconds": 5.331958,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "キノハの町へようこそ！ 森のギルド支部で魔法を研究しているセラです。",
+  "ratio": 1
+ },
+ "ww/ja/v4_sera_first_1": {
+  "hash": "a52bcce0c3",
+  "seconds": 8.754292,
+  "model": "gemini-3.8-live",
+  "transcript": " この森の魔物はレベル四から六ほどあります。アイス魔法で動きを凍らせると安全に戦えますよ。",
+  "ratio": 0.909
+ },
+ "ww/ja/v4_sera_first_2": {
+  "hash": "e6c6e6daca",
+  "seconds": 5.201333,
+  "model": "gemini-3.8-live",
+  "transcript": "ギルド の 依頼 報告 も ここ で 受け付け て い ます 。 ボード を 確認 さ れ ます か ?",
+  "ratio": 1
+ },
+ "ww/en/v4_sera_first_0": {
+  "hash": "4b7a107c56",
+  "seconds": 5.902875,
+  "model": "gemini-3.8-live",
+  "transcript": " Welcome to Leafwood Town! I am Sera, researcher at the Forest Guild branch.",
+  "ratio": 1
+ },
+ "ww/en/v4_sera_first_1": {
+  "hash": "a70f95b922",
+  "seconds": 6.911125,
+  "model": "gemini-3.8-live",
+  "transcript": " Monsters in these woods are around Lv.4–6. Try freezing them with Ice magic to control the fight!",
+  "ratio": 1
+ },
+ "ww/en/v4_sera_first_2": {
+  "hash": "f5e89041ca",
+  "seconds": 4.037042,
+  "model": "gemini-3.8-live",
+  "transcript": " You can also turn in Adventurers' Guild quests right here!",
+  "ratio": 1
+ },
+ "ww/ja/v4_sera_idle_0": {
+  "hash": "2a022b35a0",
+  "seconds": 8.190042,
+  "model": "gemini-3.8-live",
+  "transcript": " キノハの 町は安全地帯です。ギルド依頼の確認や、森の塔への準備にご活用",
+  "ratio": 0.889
+ },
+ "ww/en/v4_sera_idle_0": {
+  "hash": "54b9aa7be1",
+  "seconds": 5.850125,
+  "model": "gemini-3.8-live",
+  "transcript": " Leafwood Town is a safe zone. Check the Guild board anytime before heading to the Forest Tower.",
+  "ratio": 1
+ },
+ "ww/ja/v4_ren_first_0": {
+  "hash": "9a716797d1",
+  "seconds": 5.920125,
+  "model": "gemini-3.8-live",
+  "transcript": "木 の 葉 の 街 まで よく 来 た な 。 森 の レンジャー で 道具 屋 も やっ てる 連 だ 。",
+  "ratio": 0.8
+ },
+ "ww/ja/v4_ren_first_1": {
+  "hash": "d2d905df5d",
+  "seconds": 9.715458,
+  "model": "gemini-3.8-live",
+  "transcript": "森 の 奥 に は 浮遊 する 魔導 士 が いる 。 盾 で 光 弾 を 弾き返す か 、 サンダー で 一気 に 落とす の が お すすめ だ ぜ 。 買い物 し て いく か ?",
+  "ratio": 0.98
+ },
+ "ww/en/v4_ren_first_0": {
+  "hash": "e23d1a5e5b",
+  "seconds": 4.975625,
+  "model": "gemini-3.8-live",
+  "transcript": "Glad you made it to Leafwood Town. I am Ren, forest ranger and local outfitter.",
+  "ratio": 1
+ },
+ "ww/en/v4_ren_first_1": {
+  "hash": "c474a081c9",
+  "seconds": 9.073958,
+  "model": "gemini-3.8-live",
+  "transcript": " Watch out for floating Shadow Mages deeper in the woods. Reflect their bolts with your shield or zap them with Thunder! Want to browse the shop?",
+  "ratio": 1
+ },
+ "ww/ja/v4_ren_idle_0": {
+  "hash": "8779be7c7a",
+  "seconds": 5.345792,
+  "model": "gemini-3.8-live",
+  "transcript": "ややポーションが足りなくなったら声をかけてくれ 。森の道具屋を開くぜ。",
+  "ratio": 0.968
+ },
+ "ww/en/v4_ren_idle_0": {
+  "hash": "35cd9d55dd",
+  "seconds": 4.893917,
+  "model": "gemini-3.8-live",
+  "transcript": "Running low on arrows or potions? Let us open the forest shop.",
+  "ratio": 1
+ },
+ "ww/ja/v4_ruka_first_0": {
+  "hash": "5ae5bbbfb1",
+  "seconds": 7.208042,
+  "model": "gemini-3.8-live",
+  "transcript": "赤根の宿場町へようこそ。大一場 の 証人 だ し ルカ だ 。 ここ まで 来 られ た と は 頼もしい な 。",
+  "ratio": 0.838
+ },
+ "ww/ja/v4_ruka_first_1": {
+  "hash": "15111420a9",
+  "seconds": 11.3755,
+  "model": "gemini-3.8-live",
+  "transcript": "東の京国の魔物はレベル7から10の強敵揃いだ。ゴールドが溜まっていたらここで剣、盾、魔力の指輪を強化していくといいぞ。",
+  "ratio": 0.825
+ },
+ "ww/en/v4_ruka_first_0": {
+  "hash": "4fb0c442fc",
+  "seconds": 4.935917,
+  "model": "gemini-3.8-live",
+  "transcript": "Welcome to RedrockMarket Town!I am Ruka,chief merchant of the bazaar.",
+  "ratio": 1
+ },
+ "ww/en/v4_ruka_first_1": {
+  "hash": "4650e652a0",
+  "seconds": 7.696917,
+  "model": "gemini-3.8-live",
+  "transcript": " Eastern canyon monsters are Lv.7–10. Spend your Gold here to upgrade your blade, shield, and Arcane Ring!",
+  "ratio": 1
+ },
+ "ww/ja/v4_ruka_idle_0": {
+  "hash": "6ab5ecc2d6",
+  "seconds": 5.00225,
+  "model": "gemini-3.8-live",
+  "transcript": "大市場へようこそ！ポーションも武具強化もなんでも揃ってるぞ！",
+  "ratio": 1
+ },
+ "ww/en/v4_ruka_idle_0": {
+  "hash": "468a74479f",
+  "seconds": 5.751542,
+  "model": "gemini-3.8-live",
+  "transcript": "Welcome to the Red Rock Bazaar. Potions and permanent gear upgrades, ready whenever you are.",
+  "ratio": 1
+ },
+ "ww/ja/v4_doran_first_0": {
+  "hash": "395ec6d876",
+  "seconds": 5.801292,
+  "model": "gemini-3.8-live",
+  "transcript": "おお 、 よく 来 て くれ た な 。  赤根の宿場 町 の 長老 ドラン じゃ 。",
+  "ratio": 0.8
+ },
+ "ww/ja/v4_doran_first_1": {
+  "hash": "caa3da5e95",
+  "seconds": 8.791542,
+  "model": "gemini-3.8-live",
+  "transcript": "10 年 前 の 襲撃 以来 始末 の 5 つ の 町 は 互い に 連絡 を 取り合っ て 魔王 軍 に 耐え て き た 。",
+  "ratio": 0.769
+ },
+ "ww/ja/v4_doran_first_2": {
+  "hash": "514626ec22",
+  "seconds": 11.929958,
+  "model": "gemini-3.8-live",
+  "transcript": "各 地 に 残 る 6 つ の 記憶 の 柱 を 巡 れ ば あの 日 何 が 起き た の か 全て 思い出す じゃろ 。 休ん で いく なら 回復 し て やろう 。",
+  "ratio": 0.904
+ },
+ "ww/en/v4_doran_first_0": {
+  "hash": "f494c8c257",
+  "seconds": 5.805792,
+  "model": "gemini-3.8-live",
+  "transcript": "Ah, welcome, traveler. I am Elder Dorren of Red Rock Market Town.",
+  "ratio": 0.96
+ },
+ "ww/en/v4_doran_first_1": {
+  "hash": "8db2348991",
+  "seconds": 7.42,
+  "model": "gemini-3.8-live",
+  "transcript": " Since the attack a year ago, all five towns on the island have stood together against the Shadow King.",
+  "ratio": 1
+ },
+ "ww/en/v4_doran_first_2": {
+  "hash": "d97d5d98a8",
+  "seconds": 8.562167,
+  "model": "gemini-3.8-live",
+  "transcript": "\nVisit the 6 glowing memory pillars across the towns to recall everything from that night. Rest",
+  "ratio": 0.929
+ },
+ "ww/ja/v4_zaji_first_0": {
+  "hash": "f2310849a2",
+  "seconds": 8.670125,
+  "model": "gemini-3.8-live",
+  "transcript": "きょく ガイド の ざじ だ 。 急 な 赤い 壁 も 太い 木 も 手 を 伸ばし て つかめ ば 自由 に 登れる ぜ 。",
+  "ratio": 0.784
+ },
+ "ww/ja/v4_zaji_first_1": {
+  "hash": "a5485a288c",
+  "seconds": 6.401667,
+  "model": "gemini-3.8-live",
+  "transcript": "フックショットで一気に上の崖へ飛びついて、頂上からパラセールで滑空するのが最高だぞ！",
+  "ratio": 1
+ },
+ "ww/en/v4_zaji_first_0": {
+  "hash": "7e4eec5d73",
+  "seconds": 7.147625,
+  "model": "gemini-3.8-live",
+  "transcript": "Hey there, I am Zaji the Canyon Guide. Grab any steep red cliff or tree trunk to climb freely.",
+  "ratio": 1
+ },
+ "ww/en/v4_zaji_first_1": {
+  "hash": "7846456b90",
+  "seconds": 5.028,
+  "model": "gemini-3.8-live",
+  "transcript": " Hookshot up to high ledges and launch into your Paraglider—best shortcut",
+  "ratio": 0.847
+ },
+ "ww/ja/v4_zaji_again_0": {
+  "hash": "a51f224b09",
+  "seconds": 5.204292,
+  "model": "gemini-3.8-live",
+  "transcript": "高い崖の上にある教国の塔も東半島福ショット があればすぐだぜ。",
+  "ratio": 0.742
+ },
+ "ww/en/v4_zaji_again_0": {
+  "hash": "ca763d783c",
+  "seconds": 5.666958,
+  "model": "gemini-3.8-live",
+  "transcript": " The Canyon Tower up on the ridge is easy to reach with climbing and your Hookshot!",
+  "ratio": 1
+ },
+ "ww/ja/v4_yukime_first_0": {
+  "hash": "8f4be9962b",
+  "seconds": 6.446583,
+  "model": "gemini-3.8-live",
+  "transcript": " シロユキの砦町までよく登ってこられましたね。 北の砦の司令官ユキメです。",
+  "ratio": 1
+ },
+ "ww/ja/v4_yukime_first_1": {
+  "hash": "90b47d7066",
+  "seconds": 10.125042,
+  "model": "gemini-3.8-live",
+  "transcript": "七山の重装騎士はレベル10以上の難敵ですが、ファイヤー魔法で氷の鎧をとかし、サンダーで防御をくずせば確実に勝てます。",
+  "ratio": 0.8
+ },
+ "ww/ja/v4_yukime_first_2": {
+  "hash": "a1004e38a5",
+  "seconds": 6.526667,
+  "model": "gemini-3.8-live",
+  "transcript": "北 の ギルド 支部 で 報酬 を 受け取り 、 体力 を 整え て から 雪山 の 塔 へ 挑ん で ください 。",
+  "ratio": 1
+ },
+ "ww/en/v4_yukime_first_0": {
+  "hash": "82ce8bad91",
+  "seconds": 7.66075,
+  "model": "gemini-3.8-live",
+  "transcript": "impressive climb reaching Snowcrest Bastion. I am Commander Yukime of the Northern Guild.",
+  "ratio": 1
+ },
+ "ww/en/v4_yukime_first_1": {
+  "hash": "5011ff0ab6",
+  "seconds": 7.954167,
+  "model": "gemini-3.8-live",
+  "transcript": " The Frost Knights here are Lv.10+, but Fire melts their ice armor and Thunder shatters",
+  "ratio": 0.875
+ },
+ "ww/en/v4_yukime_first_2": {
+  "hash": "19e691ee99",
+  "seconds": 5.269333,
+  "model": "gemini-3.8-live",
+  "transcript": "Claim your guild rewards here, and prepare before tackling the Northern Tower.",
+  "ratio": 1
+ },
+ "ww/ja/v4_yukime_idle_0": {
+  "hash": "c750056b35",
+  "seconds": 5.943542,
+  "model": "gemini-3.8-live",
+  "transcript": "北 の ギルド 支部 へ ようこそ 。 依頼 の 報告 は こちら で 受けた まわり ます 。",
+  "ratio": 0.833
+ },
+ "ww/en/v4_yukime_idle_0": {
+  "hash": "50479632a7",
+  "seconds": 5.095875,
+  "model": "gemini-3.8-live",
+  "transcript": " Welcome to the Northern Guild branch. Let us review your completed quests.",
+  "ratio": 1
+ },
+ "ww/ja/v4_toto_n4_0": {
+  "hash": "ac75303eb0",
+  "seconds": 7.463167,
+  "model": "gemini-3.8-live",
+  "transcript": "おお 4つの結界刀を全て解放したな。 湖の白へ光の橋が現れたぞ。",
+  "ratio": 0.676
+ },
+ "ww/ja/v4_toto_n4_1": {
+  "hash": "ccf73f6ef9",
+  "seconds": 4.629333,
+  "model": "gemini-3.8-live",
+  "transcript": "みんなが待っている 。しっかり回復していざ決戦だ 。",
+  "ratio": 0.864
+ },
+ "ww/en/v4_toto_n4_0": {
+  "hash": "7cf41434d6",
+  "seconds": 6.749042,
+  "model": "gemini-3.8-live",
+  "transcript": "Look, all four barrier towers are unlocked and the Bridge of Light to Lake Castle has risen.",
+  "ratio": 0.946
+ },
+ "ww/en/v4_toto_n4_1": {
+  "hash": "62e8f3e71a",
+  "seconds": 4.114,
+  "model": "gemini-3.8-live",
+  "transcript": "Mina is waiting. Rest up, stock up, and bring her home.",
+  "ratio": 1
+ },
+ "ww/ja/v4_toto_first_0": {
+  "hash": "00604710a4",
+  "seconds": 9.925792,
+  "model": "gemini-3.8-live",
+  "transcript": "やあ、ミナト町の港番トトだよ。正面のみずうみの真ん中に見えるのが、ミナが囚われているみずうみの城さ。",
+  "ratio": 1
+ },
+ "ww/ja/v4_toto_first_1": {
+  "hash": "efcca63ac3",
+  "seconds": 10.660083,
+  "model": "gemini-3.8-live",
+  "transcript": "4 つ の 結界 灯 を 全て 解放 すれ ば 光 の 橋 が 架かる 。 港 の 市場 で 買い物 も できる から 準備 を 整え て 挑む ん だ よ 。",
+  "ratio": 0.896
+ },
+ "ww/en/v4_toto_first_0": {
+  "hash": "d165a8365f",
+  "seconds": 7.974333,
+  "model": "gemini-3.8-live",
+  "transcript": " Hello there! I am Toto, harbormaster of Harbor Town. Across the water lies Lake Castle where Mina is held.",
+  "ratio": 1
+ },
+ "ww/en/v4_toto_first_1": {
+  "hash": "801e3273f0",
+  "seconds": 7.849958,
+  "model": "gemini-3.8-live",
+  "transcript": "Unlock all four barrier towers to raise the Bridge of Light. Rest here and use the harbor market anytime.",
+  "ratio": 0.953
  }
 }
