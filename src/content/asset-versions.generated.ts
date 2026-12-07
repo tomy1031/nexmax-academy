@@ -949,7 +949,7 @@ export const ASSET_VERSIONS: Readonly<Record<string, string>> = {
   "/img/hourensou/kimatsu/soudan_hikaku.webp": "227702eb",
   "/img/hourensou/kimatsu/soudan_hitori.webp": "108c22ff",
   "/img/hourensou/kimatsu/soudan_idea.webp": "f0a9993e",
-  "/img/hourensou/kimatsu/soudan_kotoba.webp": "b0bf59d5",
+  "/img/hourensou/kimatsu/soudan_kotoba.webp": "daa450eb",
   "/img/hourensou/kimatsu/soudan_yusen.webp": "a7552d60",
   "/img/hourensou/listening/houkoku_fujiki.webp": "7c41b9cf",
   "/img/hourensou/listening/houkoku_hierarchy.webp": "56f7192c",

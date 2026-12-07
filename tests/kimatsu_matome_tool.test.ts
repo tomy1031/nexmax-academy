@@ -285,17 +285,53 @@ describe("期末テスト対策の ステージ", () => {
     order: number;
   };
   const link = read(join("content", "links", "kimatsu_matome.json"));
-  const words = read(join("content", "wordstages", "kimatsu_kotoba.json")) as Rec & {
-    wordIds: string[];
-  };
+  type WordSet = Rec & { wordIds: string[]; label: string; questionCount: number };
+  const mae = read(join("content", "wordstages", "kimatsu_kotoba.json")) as WordSet;
+  const ato = read(join("content", "wordstages", "kimatsu_kotoba_kouhen.json")) as WordSet;
 
-  it("ステージの 教材は この ページ、単語テストは 40語", () => {
+  /*
+   * 単語テストは 前半（会社を 知る・空気を 読む）と 後半（報連相）の 20語ずつ
+   *（2026-12-07 tomy さん「前半（会社を知る/空気を読む）と後半（報連相）に分けたいです。
+   * それぞれ20単語に分けられますか？」。それまでは 1つの セットに 40語）。
+   */
+  it("ステージの 教材は この ページ、単語テストは 前半・後半の 20語ずつ", () => {
     // 関門に する：4つ ぜんぶ クリアした ときだけ ステージが おわる（関門で ないと、開いた 瞬間に「ステージ クリア」が 出た）
     expect(stage.contents).toEqual([{ ref: "kimatsu_matome", type: "link", gates: true }]);
     expect(link.url).toBe("/tools/hourensou/kimatsu_matome.html");
     expect(link.id).toBe(DATA.id);
-    expect(stage.wordStageIds).toEqual(["kimatsu_kotoba"]);
-    expect(words.wordIds).toHaveLength(40);
+    expect(stage.wordStageIds).toEqual(["kimatsu_kotoba", "kimatsu_kotoba_kouhen"]);
+    expect([mae.label, ato.label]).toEqual(["前半", "後半"]);
+    for (const set of [mae, ato]) {
+      expect(set.wordIds).toHaveLength(20);
+      expect(set.questionCount).toBe(20);
+    }
+    // 同じ 言葉が 前半と 後半の 両方に 出ない
+    expect(mae.wordIds.filter((id) => ato.wordIds.includes(id))).toEqual([]);
+  });
+
+  it("前半は 会社を 知る・空気を 読む、後半は 報連相の 単語帳に ある 言葉だけ", () => {
+    const book = (ids: string[]) =>
+      new Set(
+        ids.flatMap((id) => (read(join("content", "wordstages", `${id}.json`)) as WordSet).wordIds),
+      );
+    const kaishaKuuki = book([
+      "stage23_kaisha",
+      "stage23_kaisha_chukyu",
+      "stage23_kaisha_jokyu",
+      "kuuki_kotoba",
+      "kuuki_kotoba_kouhen",
+    ]);
+    const hourensou = book([
+      "hourensou_houkoku",
+      "hourensou_houkoku_jokyu",
+      "hourensou_renraku_kihon",
+      "hourensou_renraku_chukyu",
+      "hourensou_renraku_ouyou",
+      "hourensou_renraku_chojokyu",
+      "hourensou_soudan",
+    ]);
+    expect(mae.wordIds.filter((id) => !kaishaKuuki.has(id))).toEqual([]);
+    expect(ato.wordIds.filter((id) => !hourensou.has(id))).toEqual([]);
   });
 
   it("相談の すぐ あとに 並ぶ（並びは order → id の 順）", () => {
