@@ -334,6 +334,14 @@ describe("期末テスト対策の ステージ", () => {
     expect(ato.wordIds.filter((id) => !hourensou.has(id))).toEqual([]);
   });
 
+  /*
+   * 後半は IT の 用語。「報告」「連絡」「相談」の 3語は テストに 出さない
+   *（2026-12-07 tomy さん「報連相はもっとITの用語選んで欲しいです。報告・連絡・相談はテストに出しません。」）。
+   */
+  it("後半に 報告・連絡・相談の 3語は 入れない", () => {
+    expect(ato.wordIds.filter((id) => ["houkoku", "renraku", "soudan"].includes(id))).toEqual([]);
+  });
+
   it("相談の すぐ あとに 並ぶ（並びは order → id の 順）", () => {
     const soudan = read(join("content", "stages", "soudan.json")) as Rec & { order: number };
     expect(stage.order).toBe(soudan.order);
