@@ -285,25 +285,17 @@ describe("期末テスト対策の ステージ", () => {
     order: number;
   };
   const link = read(join("content", "links", "kimatsu_matome.json"));
-  const wordsZenhan = read(join("content", "wordstages", "kimatsu_kotoba_zenhan.json")) as Rec & {
+  const words = read(join("content", "wordstages", "kimatsu_kotoba.json")) as Rec & {
     wordIds: string[];
-    label?: string;
-  };
-  const wordsKouhan = read(join("content", "wordstages", "kimatsu_kotoba.json")) as Rec & {
-    wordIds: string[];
-    label?: string;
   };
 
-  it("ステージの 教材は この ページ、単語テストは 前半30語・後半40語", () => {
+  it("ステージの 教材は この ページ、単語テストは 40語", () => {
     // 関門に する：4つ ぜんぶ クリアした ときだけ ステージが おわる（関門で ないと、開いた 瞬間に「ステージ クリア」が 出た）
     expect(stage.contents).toEqual([{ ref: "kimatsu_matome", type: "link", gates: true }]);
     expect(link.url).toBe("/tools/hourensou/kimatsu_matome.html");
     expect(link.id).toBe(DATA.id);
-    expect(stage.wordStageIds).toEqual(["kimatsu_kotoba_zenhan", "kimatsu_kotoba"]);
-    expect(wordsZenhan.label).toBe("前半");
-    expect(wordsZenhan.wordIds).toHaveLength(30);
-    expect(wordsKouhan.label).toBe("後半");
-    expect(wordsKouhan.wordIds).toHaveLength(40);
+    expect(stage.wordStageIds).toEqual(["kimatsu_kotoba"]);
+    expect(words.wordIds).toHaveLength(40);
   });
 
   it("相談の すぐ あとに 並ぶ（並びは order → id の 順）", () => {
