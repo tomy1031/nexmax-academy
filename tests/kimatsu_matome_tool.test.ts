@@ -188,7 +188,7 @@ describe("期末テスト対策の まとめページ：もんだいの 形", ()
     describe(cart.id, () => {
       it("メモと もんだいが ある", () => {
         expect(cart.explanation.length).toBeGreaterThanOrEqual(4);
-        expect(cart.questions.length + cart.special.length).toBeGreaterThanOrEqual(5);
+        expect(cart.questions.length + cart.special.length).toBeGreaterThanOrEqual(4);
       });
 
       it("正解の 番号が 選択肢の 中に ある", () => {

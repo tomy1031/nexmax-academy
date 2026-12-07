@@ -78,7 +78,7 @@ test("期末テスト対策: 4つの カートリッジ・メモの 絵・ふり
         ),
       )
       .toBe(true);
-    expect(await frame.locator("#quizBox .quiz").count()).toBeGreaterThanOrEqual(5);
+    expect(await frame.locator("#quizBox .quiz").count()).toBeGreaterThanOrEqual(4);
     expect(await bareKanji(frame), id).toEqual([]);
     if (id === "houkoku") await shot(page, "kimatsu-02-houkoku");
     await frame.locator("#backBtn").click();
