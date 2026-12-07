@@ -1,7 +1,7 @@
 {
   "kind": "wordstage",
   "id": "kimatsu_kotoba_kouhen",
-  "title": "期末テスト 対策の ことば",
+  "title": "報告・連絡・相談",
   "description": "報告・連絡・相談で 出て きた ことばから、20こを えらびました。",
   "label": "後半",
   "fieldSequence": [
@@ -12,14 +12,6 @@
   "questionCount": 20,
   "passRate": 80,
   "furigana": [
-    [
-      "期末",
-      "きまつ"
-    ],
-    [
-      "対策",
-      "たいさく"
-    ],
     [
       "前半",
       "ぜんはん"
