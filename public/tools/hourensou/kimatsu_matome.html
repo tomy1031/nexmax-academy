@@ -389,6 +389,22 @@
     .stampbar .lab{font-size:16px;}
     .stamp{width:60px;height:60px;font-size:28px;}
   }
+  /*
+   * ポップアップ辞書（2026-12-08 tomy さん「まなびの森の全てのコンテンツにポップアップの辞書を入れてください」）。
+   * 見た目は アプリの 本文の 辞書（word-popover.tsx）・renraku_slack.html と 同じ
+   *（2026-10-26 の 指定「辞書の 表示を 今までの コンテンツと 合わせる」）。
+   * 吹き出しは body の 直下に 1つだけ 置き、position: fixed で 出す（枠の overflow に 切られない）。
+   */
+  .vocab-term{cursor:pointer;text-decoration:underline dotted #0288d1 2px;text-underline-offset:4px;}
+  #word-popover{position:fixed;width:240px;z-index:90;pointer-events:none;background:#fff;
+    border:2px solid #0288d1;border-radius:1rem;padding:.75rem 1rem;font-size:12px;line-height:1.625;
+    font-weight:700;color:#1f3a56;text-align:left;box-shadow:0 6px 18px rgba(0,79,141,.22);}
+  #word-popover .wp-term{display:block;color:#004f8d;}
+  #word-popover .wp-reading{margin-left:.25rem;color:#5a7089;}
+  #word-popover .wp-ja{display:block;margin-top:.25rem;}
+  #word-popover .wp-en{display:block;margin-top:.375rem;padding-top:.375rem;border-top:1px solid #dcebf5;
+    color:#5a7089;font-size:11px;font-weight:600;}
+  #word-popover ruby rt{color:#5a7089;}
 </style>
 </head>
 <body>
@@ -457,6 +473,7 @@
 
 <div id="toast"></div>
 
+<script src="dictionary-popover.js"></script>
 <script src="kimatsu_matome.data.js"></script>
 <script>
 const D = window.KIMATSU_MATOME;
@@ -472,6 +489,14 @@ function R(text){
     last=m.index+m[0].length; }
   return out+esc(source.slice(last));
 }
+/**
+ * 本文・問い・解説・図の 説明の 文（ポップアップ辞書の 下線つき。dictionary-popover.js）。
+ * 2026-12-08 tomy さん「まなびの森の全てのコンテンツにポップアップの辞書を入れてください」。
+ * **選択肢・カード・ごぐんには 使わない**——押す 所に 下線を 重ねると、ことばを 引く つもりで
+ * 答えを 押して しまう（アプリの quiz-runner も 選択肢には 付けない）。
+ * `skip` は 吹き出しが 答えを 見せて しまう 語（データの noDict）。
+ */
+function T(text, skip){ return window.NexDict ? window.NexDict.text(text, skip) : R(text); }
 /** ルビ記法を 外した ただの 文字（くらべる ため）。 */
 function plain(text){ return String(text==null?'':text).replace(RUBY_RE,'$1'); }
 /** {n} などを 入れる（入れる 値は 数だけ）。 */
@@ -511,10 +536,10 @@ function renderMemoPts(pts){
   return (pts||[]).map(pt=>{
     if(pt && typeof pt === 'object'){
       const cls = pt.sub ? ' class="sub-li"' : '';
-      const inner = pt.bold ? `<b>${R(pt.text)}</b>` : R(pt.text);
+      const inner = pt.bold ? `<b>${T(pt.text)}</b>` : T(pt.text);
       return `<li${cls}>${inner}</li>`;
     }
-    return `<li>${R(pt)}</li>`;
+    return `<li>${T(pt)}</li>`;
   }).join('');
 }
 function renderMemo(c){
@@ -522,10 +547,10 @@ function renderMemo(c){
     const img = e.image ? `<img class="memo-illust" src="${imgUrl(e.image)}" alt="${esc(plain(e.heading))}">` : '';
     const subs = (e.subsections||[]).map(sub=>{
       const simg = sub.image ? `<img class="memo-illust" src="${imgUrl(sub.image)}" alt="${esc(plain(sub.heading))}">` : '';
-      return `<div class="memo-sub"><h5>${R(sub.heading)}</h5>${simg}<ul>${renderMemoPts(sub.points)}</ul></div>`;
+      return `<div class="memo-sub"><h5>${T(sub.heading)}</h5>${simg}<ul>${renderMemoPts(sub.points)}</ul></div>`;
     }).join('');
     const ul = (e.points && e.points.length) ? `<ul>${renderMemoPts(e.points)}</ul>` : '';
-    return `<section class="memo-block"><h4>${R(e.heading)}</h4>${img}${ul}${subs}</section>`;
+    return `<section class="memo-block"><h4>${T(e.heading)}</h4>${img}${ul}${subs}</section>`;
   }).join('');
 }
 /* 問題に 添える 簡単な SVG 図解（漢字は SVG の 中に 書かず、figCap に ルビ記法で 渡す） */
@@ -636,7 +661,7 @@ const FIGS = {
 };
 function renderFig(fig, cap){
   if(!fig || !FIGS[fig]) return '';
-  return `<div class="qfig">${FIGS[fig]}${cap?`<div class="qfig-cap">${R(cap)}</div>`:''}</div>`;
+  return `<div class="qfig">${FIGS[fig]}${cap?`<div class="qfig-cap">${T(cap)}</div>`:''}</div>`;
 }
 function confetti(){ const ems=['🍃','🌰','🌸','⭐','🍀']; for(let i=0;i<26;i++){ const e=document.createElement('div');
   e.className='conf'; e.textContent=ems[i%ems.length]; e.style.left=(Math.random()*100)+'vw';
@@ -682,7 +707,7 @@ function paintStatic(){
 
 /* ---------- HOME ---------- */
 function renderHome(){
-  document.getElementById('koHome').innerHTML = R(D.hello);
+  document.getElementById('koHome').innerHTML = T(D.hello);
   document.getElementById('coinN').textContent = S.coins;
   const cleared = CARTS.filter(c=>cp(c.id).cleared).length;
   document.getElementById('islandN').textContent = Math.round(cleared/CARTS.length*100);
@@ -758,7 +783,7 @@ function openCart(id){
   document.getElementById('tIcon').textContent=m.icon||'🎮';
   document.getElementById('tNm').innerHTML=m.nm;
   document.getElementById('tEn').textContent=m.en||'';
-  document.getElementById('koPoint').innerHTML='<b>'+R(U.pointLabel)+'</b>'+R(c.point||'');
+  document.getElementById('koPoint').innerHTML='<b>'+R(U.pointLabel)+'</b>'+T(c.point||'');
 
   document.getElementById('memo').innerHTML = renderMemo(c);
 
@@ -841,10 +866,10 @@ function mcqEl(c,k,q,tagtxt,n){
   const el=document.createElement('div'); el.className='quiz';
   const order=shuffle(q.options.map((_,i)=>i));   // 選択肢の順番をシャッフル（正解の位置がAに偏らないように）
   el.innerHTML=`<div class="qtop"><span class="qbadge">Q${n}</span><span class="qtag ${solved?'done':'mcq'}">${solved?R(U.clear):tagtxt}</span></div>
-    <div class="qq">${R(q.q)}</div>${renderFig(q.fig,q.figCap)}
+    <div class="qq">${T(q.q,q.noDict)}</div>${renderFig(q.fig,q.figCap)}
     <div class="opts">${order.map((oi,pos)=>`<button class="opt ${solved&&oi===q.answer?'correct':''}" data-o="${oi}" ${solved?'disabled':''}>
       <span class="mk">${'ABCDEF'[pos]}</span><span>${R(q.options[oi])}</span></button>`).join('')}</div>
-    <div class="exp ${solved?'show':''}"><b>${R(U.explainLabel)}</b>${R(q.explain)}</div>`;
+    <div class="exp ${solved?'show':''}"><b>${R(U.explainLabel)}</b>${T(q.explain)}</div>`;
   if(solved) return el;
   const opts=[...el.querySelectorAll('.opt')]; const exp=el.querySelector('.exp');
   let picked=null;
@@ -881,10 +906,10 @@ function renderMulti(c,qi,q,n){
   const el=document.createElement('div'); el.className='quiz';
   const mk=(oi)=> (solved&&answers.includes(oi))?'☑':'▢';
   el.innerHTML=`<div class="qtop"><span class="qbadge">Q${n}</span><span class="qtag ${solved?'done':'multi'}">${solved?R(U.clear):R(U.tagMulti)}</span></div>
-    <div class="qq">${R(q.q)}</div>
+    <div class="qq">${T(q.q,q.noDict)}</div>
     <div class="opts multi">${order.map(oi=>`<button class="opt ${solved&&answers.includes(oi)?'correct':''}" data-o="${oi}" ${solved?'disabled':''}><span class="mk">${mk(oi)}</span><span>${R(q.options[oi])}</span></button>`).join('')}</div>
     <button class="checkbtn">${R(U.check)}</button>
-    <div class="exp ${solved?'show':''}"><b>${R(U.explainLabel)}</b>${R(q.explain)}</div>`;
+    <div class="exp ${solved?'show':''}"><b>${R(U.explainLabel)}</b>${T(q.explain)}</div>`;
   if(solved){ el.querySelector('.checkbtn').classList.add('hidden'); return el; }
   const opts=[...el.querySelectorAll('.opt')]; const tag=el.querySelector('.qtag');
   const sel=new Set();
@@ -921,9 +946,9 @@ function renderOrder(c,si,s,n){
   if(!solved && order.every((o,i)=>o.ci===i)) order.push(order.shift());
   const el=document.createElement('div'); el.className='quiz';
   el.innerHTML=`<div class="qtop"><span class="qbadge">Q${n}</span><span class="qtag ${solved?'done':'order'}">${solved?R(U.clear):R(U.tagOrder)}</span></div>
-    <div class="qq">${R(s.prompt)}</div>${renderFig(s.fig,s.figCap)}<div class="tiles"></div>
+    <div class="qq">${T(s.prompt,s.noDict)}</div>${renderFig(s.fig,s.figCap)}<div class="tiles"></div>
     <button class="checkbtn">${R(U.check)}</button>
-    <div class="exp ${solved?'show':''}"><b>${R(U.explainLabel)}</b>${R(s.explain)}</div>`;
+    <div class="exp ${solved?'show':''}"><b>${R(U.explainLabel)}</b>${T(s.explain)}</div>`;
   if(solved) el.querySelector('.checkbtn').classList.add('hidden');
   const tilesEl=el.querySelector('.tiles'); let gradedWrong=false;
   function syncFromDom(){ order=[...tilesEl.querySelectorAll('.tile')].map(tl=>base[+tl.dataset.ci]); }
@@ -975,11 +1000,11 @@ function renderSort(c,si,s,n){
   const items=shuffle(s.items.map((t,i)=>({t,i,bucket:null})));
   const want=i=>s.mapping[i];
   el.innerHTML=`<div class="qtop"><span class="qbadge">Q${n}</span><span class="qtag ${solved?'done':'sort'}">${solved?R(U.clear):R(U.tagSort)}</span></div>
-    <div class="qq">${R(s.prompt)}</div>
+    <div class="qq">${T(s.prompt,s.noDict)}</div>
     <div class="pile"></div>
     <div class="buckets">${s.buckets.map((b,bi)=>`<div class="bucket" data-b="${bi}"><h5>${R(b)}</h5><div class="drop"></div></div>`).join('')}</div>
     <button class="checkbtn">${R(U.check)}</button>
-    <div class="exp ${solved?'show':''}"><b>${R(U.explainLabel)}</b>${R(s.explain)}</div>`;
+    <div class="exp ${solved?'show':''}"><b>${R(U.explainLabel)}</b>${T(s.explain)}</div>`;
   if(solved){ items.forEach(it=>it.bucket=want(it.i)); el.querySelector('.checkbtn').classList.add('hidden'); }
   const pile=el.querySelector('.pile');
   let sel=null;
@@ -1048,11 +1073,11 @@ function renderMatch(c,si,s,n){
   let sel=null;                                    // selected rightIdx
   const el=document.createElement('div'); el.className='quiz';
   el.innerHTML=`<div class="qtop"><span class="qbadge">Q${n}</span><span class="qtag ${solved?'done':'match'}">${solved?R(U.clear):R(U.tagMatch)}</span></div>
-    <div class="qq">${R(s.prompt)}</div>
+    <div class="qq">${T(s.prompt,s.noDict)}</div>
     <div class="pile mpile"></div>
     <div class="mrows">${pairs.map((p,li)=>`<div class="mrow"><div class="mleft">${R(p.left)}</div><span class="marr">→</span><div class="mslot" data-li="${li}"></div></div>`).join('')}</div>
     <button class="checkbtn">${R(U.check)}</button>
-    <div class="exp ${solved?'show':''}"><b>${R(U.explainLabel)}</b>${R(s.explain)}</div>`;
+    <div class="exp ${solved?'show':''}"><b>${R(U.explainLabel)}</b>${T(s.explain)}</div>`;
   if(solved) el.querySelector('.checkbtn').classList.add('hidden');
   const pile=el.querySelector('.mpile');
   const slots=[...el.querySelectorAll('.mslot')];
@@ -1140,12 +1165,12 @@ function renderEmotion(c,qi,q,n){
   const orderA=shuffle(q.options.map((_,i)=>i));
   const orderB=shuffle((q.responses||[]).map((_,i)=>i));
   el.innerHTML=`<div class="qtop"><span class="qbadge">Q${n}</span><span class="qtag ${solved?'done':'sort'}">${solved?R(U.clear):R(U.tagChoose)}</span></div>
-    <div class="qq">${R(q.q)}</div>
+    <div class="qq">${T(q.q,q.noDict)}</div>
     <div style="font-weight:700;margin:8px 0 2px;color:var(--berry)">${R(U.emotionFeel)}</div>
     <div class="optsA">${orderA.map((oi,pos)=>`<button class="opt ${solved&&oi===q.answer?'correct':''}" data-o="${oi}" ${solved?'disabled':''}><span class="mk">${'ABCDEF'[pos]}</span><span>${R(q.options[oi])}</span></button>`).join('')}</div>
     <div style="font-weight:700;margin:12px 0 2px;color:var(--leaf-deep)">${R(U.emotionReply)}</div>
     <div class="optsB">${orderB.map((oi,pos)=>`<button class="opt ${solved&&oi===q.responseAnswer?'correct':''}" data-o="${oi}" ${solved?'disabled':''}><span class="mk">${'ABCDEF'[pos]}</span><span>${R((q.responses||[])[oi])}</span></button>`).join('')}</div>
-    <div class="exp ${solved?'show':''}"><b>${R(U.explainLabel)}</b>${R(q.explain)}</div>`;
+    <div class="exp ${solved?'show':''}"><b>${R(U.explainLabel)}</b>${T(q.explain)}</div>`;
   let gotA=solved, gotB=solved, pickA=null, pickB=null;
   const aBtns=[...el.querySelectorAll('.optsA .opt')], bBtns=[...el.querySelectorAll('.optsB .opt')];
   function check(){ if(gotA&&gotB&&!isSolved(c,k)){ el.querySelector('.exp').classList.add('show');
@@ -1184,10 +1209,10 @@ function renderKeyword(c,qi,q,n){
   const accept=((q.accept&&q.accept.length)?q.accept:[q.answer||'']).map(norm).filter(Boolean);
   const el=document.createElement('div'); el.className='quiz';
   el.innerHTML=`<div class="qtop"><span class="qbadge">Q${n}</span><span class="qtag ${solved?'done':'mcq'}">${solved?R(U.clear):R(U.tagKeyword)}</span></div>
-    <div class="qq">${R(q.q)}</div>
+    <div class="qq">${T(q.q,q.noDict)}</div>
     <input class="kwin${solved?' ok':''}" type="text" placeholder="${esc(plain(U.keywordPlaceholder))}" value="${solved?esc(plain(q.answer||'')):''}" ${solved?'disabled':''}>
     <div><button class="checkbtn${solved?' hidden':''}">${R(U.check)}</button></div>
-    <div class="exp ${solved?'show':''}"><b>${R(U.explainLabel)}</b>${R(q.explain)}　<b>${R(U.answerLabel)}</b>${R(q.answer||'')}</div>`;
+    <div class="exp ${solved?'show':''}"><b>${R(U.explainLabel)}</b>${T(q.explain)}　<b>${R(U.answerLabel)}</b>${R(q.answer||'')}</div>`;
   if(solved) return el;
   const inp=el.querySelector('.kwin');
   function reveal(){   // 解説を出す。まちがいは入れなおせる（こたえあわせボタン復活）
@@ -1218,13 +1243,13 @@ function renderWordbank(c,qi,q,n){
   const blanks=q.blanks||[]; const bank=shuffle((q.bank&&q.bank.length)?q.bank:blanks);
   const parts=(q.sentence||'').split(/[（(]\s*\d+\s*[）)]/);
   const el=document.createElement('div'); el.className='quiz';
-  let sent=''; parts.forEach((p,i)=>{ sent+=`<span>${R(p)}</span>`; if(i<parts.length-1) sent+=`<span class="wbslot${solved?' filled ok':''}" data-slot="${i}">${solved?R(blanks[i]||''):'　　'}</span>`; });
+  let sent=''; parts.forEach((p,i)=>{ sent+=`<span>${T(p,q.noDict)}</span>`; if(i<parts.length-1) sent+=`<span class="wbslot${solved?' filled ok':''}" data-slot="${i}">${solved?R(blanks[i]||''):'　　'}</span>`; });
   el.innerHTML=`<div class="qtop"><span class="qbadge">Q${n}</span><span class="qtag ${solved?'done':'sort'}">${solved?R(U.clear):R(U.tagWordbank)}</span></div>
-    <div class="qq">${R(q.q)}</div>
+    <div class="qq">${T(q.q,q.noDict)}</div>
     <div class="wbsent">${sent}</div>
     <div class="wbbank"></div>
     <button class="checkbtn${solved?' hidden':''}">${R(U.check)}</button>
-    <div class="exp ${solved?'show':''}"><b>${R(U.explainLabel)}</b>${R(q.explain)}</div>`;
+    <div class="exp ${solved?'show':''}"><b>${R(U.explainLabel)}</b>${T(q.explain)}</div>`;
   if(solved) return el;
   const slotEls=[...el.querySelectorAll('.wbslot')];
   const bankEl=el.querySelector('.wbbank');
@@ -1306,6 +1331,8 @@ document.addEventListener('click',()=>{ac();},{once:true});
 claimDone();
 paintStatic();
 renderHome();
+// 辞書は あとから 届く。届いたら 描いた 文に 下線を 足す（取れなくても 本文は 読める）
+if(window.NexDict) window.NexDict.mount({url:'/dictionary/learner.json'});
 </script>
 </body>
 </html>

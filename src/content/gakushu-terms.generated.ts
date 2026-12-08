@@ -445,5 +445,8 @@ export const GAKUSHU_TERMS: Readonly<Record<string, readonly string[]>> = {
     "memo",
     "naiyou",
     "issho_ni",
+    "nagare",
+    "nakami",
+    "jouchuu",
   ],
 };

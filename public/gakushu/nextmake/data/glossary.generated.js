@@ -1088,6 +1088,12 @@ export const GLOSSARY = [
     en: "Condition / State",
   },
   {
+    term: "常駐",
+    reading: "じょうちゅう",
+    meaning: "お客さまの 会社に 毎日 行って、そこで 働く ことです。",
+    en: "Working on-site at the client",
+  },
+  {
     term: "承認",
     reading: "しょうにん",
     meaning: "上の 人が「いいです」と 決める ことです。",
@@ -1672,6 +1678,18 @@ export const GLOSSARY = [
     reading: "なかま",
     meaning: "いっしょに べんきょうや しごとを する 友だち",
     en: "teammate",
+  },
+  {
+    term: "中身",
+    reading: "なかみ",
+    meaning: "中に 入って いる もの、書いて ある ことです。",
+    en: "Contents",
+  },
+  {
+    term: "流れ",
+    reading: "ながれ",
+    meaning: "ことが 進んで いく 順番です。",
+    en: "Flow / Sequence",
   },
   { term: "名前", reading: "なまえ", meaning: "その 人を よぶ ときの 言葉です。", en: "Name" },
   {
