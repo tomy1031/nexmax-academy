@@ -1,3 +1,5 @@
+// eslint-disable-next-line @typescript-eslint/ban-ts-comment -- 生成物の型の検査を外す（理由は下）
+// @ts-nocheck
 /**
  * 自動生成。手で編集しない（`npm run gen:content` で作り直す）。
  *
@@ -6,6 +8,11 @@
  * 無い）、同時に **実行時の検証を無くす**ためのファイルでもある
  * （scripts/lib/bake_content.ts に理由と実測値）。
  * ずれていたら `npm run lint:content` が error で落とす。
+ *
+ * 先頭の `@ts-nocheck` は、語が増えると配列の型の計算が上限を超えて
+ * `npm run typecheck` が TS2590 で落ちるのを防ぐためのもの。型は下の注釈
+ * （`readonly unknown[]`）だけを使うので、外して失うものは無い
+ * （理由と実測値は scripts/lib/bake_content.ts）。
  */
 
 /** 検証ずみ・既定値ずみの教材（読み手はそのまま使ってよい — src/lib/content.ts）。 */
