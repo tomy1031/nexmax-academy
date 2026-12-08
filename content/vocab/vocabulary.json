@@ -4470,7 +4470,13 @@
       "meaningJa": "見た ことや 聞いた ことを、頭に 入れる ことです。",
       "englishTerm": "to learn / remember",
       "example": "体を 動かしながら 覚えます。",
-      "englishMeaning": "to put what you saw or heard into your head"
+      "englishMeaning": "to put what you saw or heard into your head",
+      "furigana": [
+        [
+          "頭",
+          "あたま"
+        ]
+      ]
     },
     {
       "id": "sagashimasu",
@@ -4540,7 +4546,17 @@
       "meaningJa": "急がないで、気持ちを 静かに して いる ようすです。",
       "englishTerm": "calmly",
       "example": "急がないで、落ち着いて 対応 します。",
-      "englishMeaning": "without hurrying or panicking"
+      "englishMeaning": "without hurrying or panicking",
+      "furigana": [
+        [
+          "静かに",
+          "しずかに"
+        ],
+        [
+          "対応",
+          "たいおう"
+        ]
+      ]
     },
     {
       "id": "kigyou",
@@ -5195,6 +5211,12 @@
         "Measurement",
         "Total amount",
         "Agreement"
+      ],
+      "furigana": [
+        [
+          "順番",
+          "じゅんばん"
+        ]
       ]
     },
     {
@@ -7858,6 +7880,12 @@
         "Period of time",
         "Engine",
         "Return home"
+      ],
+      "furigana": [
+        [
+          "組織",
+          "そしき"
+        ]
       ]
     },
     {
@@ -8307,7 +8335,13 @@
       "term": "被災地",
       "reading": "ひさいち",
       "meaningJa": "災害で こまって いる 土地です。",
-      "englishTerm": "Disaster area"
+      "englishTerm": "Disaster area",
+      "furigana": [
+        [
+          "災害",
+          "さいがい"
+        ]
+      ]
     },
     {
       "id": "taiyoukou",
@@ -8335,7 +8369,13 @@
       "term": "生育",
       "reading": "せいいく",
       "meaningJa": "作物が そだって いく ことです。",
-      "englishTerm": "Growth"
+      "englishTerm": "Growth",
+      "furigana": [
+        [
+          "作物",
+          "さくもつ"
+        ]
+      ]
     },
     {
       "id": "butsuryuu",
@@ -8356,7 +8396,13 @@
       "term": "車検",
       "reading": "しゃけん",
       "meaningJa": "車が 安全かを しらべる、国の 検査です。",
-      "englishTerm": "Vehicle inspection"
+      "englishTerm": "Vehicle inspection",
+      "furigana": [
+        [
+          "安全",
+          "あんぜん"
+        ]
+      ]
     },
     {
       "id": "chuukosha",
@@ -8560,7 +8606,13 @@
       "term": "郵便電気通信省",
       "reading": "ゆうびんでんきつうしんしょう",
       "meaningJa": "カンボジアの 政府の 役所の 1つです。郵便と 通信の 仕事を します。",
-      "englishTerm": "Ministry of Post and Telecommunications"
+      "englishTerm": "Ministry of Post and Telecommunications",
+      "furigana": [
+        [
+          "政府",
+          "せいふ"
+        ]
+      ]
     },
     {
       "id": "shoukai",
@@ -8647,14 +8699,26 @@
       "term": "巡る",
       "reading": "めぐる",
       "meaningJa": "あちこちを 順番に 回る ことです。",
-      "englishTerm": "To go around"
+      "englishTerm": "To go around",
+      "furigana": [
+        [
+          "順番",
+          "じゅんばん"
+        ]
+      ]
     },
     {
       "id": "meguru_kana",
       "term": "めぐる",
       "reading": "めぐる",
       "meaningJa": "あちこちを 順番に 回る ことです。",
-      "englishTerm": "To go around"
+      "englishTerm": "To go around",
+      "furigana": [
+        [
+          "順番",
+          "じゅんばん"
+        ]
+      ]
     },
     {
       "id": "shikumi_kana",
@@ -8872,6 +8936,10 @@
         [
           "町",
           "まち"
+        ],
+        [
+          "世界",
+          "せかい"
         ]
       ],
       "wrongMeanings": [
@@ -9798,7 +9866,13 @@
       "romaji": "kangaeru",
       "meaningJa": "頭の 中で、どうするかを 思う ことです。",
       "englishTerm": "To think",
-      "example": "自分の いい ところを 考えて ください。"
+      "example": "自分の いい ところを 考えて ください。",
+      "furigana": [
+        [
+          "頭",
+          "あたま"
+        ]
+      ]
     },
     {
       "id": "owaru",
@@ -10365,6 +10439,16 @@
         "Schedule",
         "Reply",
         "Request"
+      ],
+      "furigana": [
+        [
+          "問題",
+          "もんだい"
+        ],
+        [
+          "起きない",
+          "おきない"
+        ]
       ]
     },
     {
@@ -17093,6 +17177,12 @@
         "Half an hour",
         "Two days",
         "One week"
+      ],
+      "furigana": [
+        [
+          "朝",
+          "あさ"
+        ]
       ]
     },
     {
@@ -17107,6 +17197,12 @@
         "Afternoon",
         "Night",
         "Weekend"
+      ],
+      "furigana": [
+        [
+          "朝",
+          "あさ"
+        ]
       ]
     },
     {
@@ -17219,6 +17315,12 @@
         "Lend",
         "Buy",
         "Sell"
+      ],
+      "furigana": [
+        [
+          "少し",
+          "すこし"
+        ]
       ]
     },
     {
@@ -17485,6 +17587,12 @@
         "Work",
         "Study",
         "Shopping"
+      ],
+      "furigana": [
+        [
+          "町",
+          "まち"
+        ]
       ]
     },
     {
@@ -18644,6 +18752,10 @@
         [
           "増え",
           "ふえ"
+        ],
+        [
+          "量",
+          "りょう"
         ]
       ]
     },
@@ -18672,7 +18784,13 @@
       "romaji": "gozenchuu",
       "meaningJa": "朝から お昼までの あいだです。",
       "englishTerm": "During the morning",
-      "example": "午前中に 確認します。"
+      "example": "午前中に 確認します。",
+      "furigana": [
+        [
+          "朝",
+          "あさ"
+        ]
+      ]
     },
     {
       "id": "kari",
@@ -21954,6 +22072,3228 @@
         [
           "考",
           "かんが"
+        ]
+      ]
+    },
+    {
+      "id": "shiboudouki",
+      "term": "志望動機",
+      "reading": "しぼうどうき",
+      "romaji": "shiboudouki",
+      "meaningJa": "その 会社に 入りたい 理由です。面接で よく 聞かれます。",
+      "englishTerm": "Reason for applying (motivation)",
+      "example": "面接で 志望動機を 話します。",
+      "furigana": [
+        [
+          "聞かれます",
+          "きかれます"
+        ],
+        [
+          "入りたい",
+          "はいりたい"
+        ],
+        [
+          "話します",
+          "はなします"
+        ],
+        [
+          "志望動機",
+          "しぼうどうき"
+        ],
+        [
+          "会社",
+          "かいしゃ"
+        ],
+        [
+          "理由",
+          "りゆう"
+        ],
+        [
+          "面接",
+          "めんせつ"
+        ],
+        [
+          "話",
+          "はなし"
+        ]
+      ]
+    },
+    {
+      "id": "jiko_pr",
+      "term": "自己PR",
+      "reading": "じこぴーあーる",
+      "romaji": "jiko piiaaru",
+      "meaningJa": "自分の よい ところや できる ことを、相手に 伝える ことです。",
+      "englishTerm": "Self-promotion (your strengths)",
+      "example": "面接で 自己PRを します。",
+      "furigana": [
+        [
+          "伝える",
+          "つたえる"
+        ],
+        [
+          "面接",
+          "めんせつ"
+        ],
+        [
+          "自分",
+          "じぶん"
+        ],
+        [
+          "相手",
+          "あいて"
+        ],
+        [
+          "自己",
+          "じこ"
+        ],
+        [
+          "手",
+          "て"
+        ]
+      ]
+    },
+    {
+      "id": "shimoza",
+      "term": "下座",
+      "reading": "しもざ",
+      "romaji": "shimoza",
+      "meaningJa": "入口に いちばん 近い 席です。新人や 案内する 人が 座ります。",
+      "englishTerm": "Lower seat (near the door)",
+      "example": "新人は 下座に 座ります。",
+      "furigana": [
+        [
+          "座ります",
+          "すわります"
+        ],
+        [
+          "入口",
+          "いりぐち"
+        ],
+        [
+          "近い",
+          "ちかい"
+        ],
+        [
+          "新人",
+          "しんじん"
+        ],
+        [
+          "案内",
+          "あんない"
+        ],
+        [
+          "下座",
+          "しもざ"
+        ],
+        [
+          "席",
+          "せき"
+        ],
+        [
+          "人",
+          "ひと"
+        ],
+        [
+          "案",
+          "あん"
+        ]
+      ]
+    },
+    {
+      "id": "hyoujou",
+      "term": "表情",
+      "reading": "ひょうじょう",
+      "romaji": "hyoujou",
+      "meaningJa": "顔に 出る 気持ちの ようすです。",
+      "englishTerm": "Facial expression",
+      "example": "相手の 表情を 見て 話します。",
+      "furigana": [
+        [
+          "話します",
+          "はなします"
+        ],
+        [
+          "気持ち",
+          "きもち"
+        ],
+        [
+          "相手",
+          "あいて"
+        ],
+        [
+          "出る",
+          "でる"
+        ],
+        [
+          "見て",
+          "みて"
+        ],
+        [
+          "表情",
+          "ひょうじょう"
+        ],
+        [
+          "持ち",
+          "もち"
+        ],
+        [
+          "顔",
+          "かお"
+        ],
+        [
+          "手",
+          "て"
+        ],
+        [
+          "話",
+          "はなし"
+        ],
+        [
+          "気",
+          "き"
+        ]
+      ]
+    },
+    {
+      "id": "ichi_position",
+      "term": "位置",
+      "reading": "いち",
+      "romaji": "ichi",
+      "meaningJa": "ものや 人が ある ところです。",
+      "englishTerm": "Position / Location",
+      "example": "ドアの 位置を 見ます。",
+      "furigana": [
+        [
+          "見ます",
+          "みます"
+        ],
+        [
+          "位置",
+          "いち"
+        ],
+        [
+          "人",
+          "ひと"
+        ]
+      ]
+    },
+    {
+      "id": "kesseki",
+      "term": "欠席",
+      "reading": "けっせき",
+      "romaji": "kesseki",
+      "meaningJa": "会議や 学校などに 出ない ことです。",
+      "englishTerm": "Absence",
+      "example": "あしたの 会議を 欠席します。",
+      "furigana": [
+        [
+          "出ない",
+          "でない"
+        ],
+        [
+          "会議",
+          "かいぎ"
+        ],
+        [
+          "学校",
+          "がっこう"
+        ],
+        [
+          "欠席",
+          "けっせき"
+        ],
+        [
+          "席",
+          "せき"
+        ]
+      ]
+    },
+    {
+      "id": "soutai",
+      "term": "早退",
+      "reading": "そうたい",
+      "romaji": "soutai",
+      "meaningJa": "仕事や 学校を、終わる 時間より 早く 帰る ことです。",
+      "englishTerm": "Leaving early",
+      "example": "熱が あるので 早退します。",
+      "furigana": [
+        [
+          "終わる",
+          "おわる"
+        ],
+        [
+          "学校",
+          "がっこう"
+        ],
+        [
+          "仕事",
+          "しごと"
+        ],
+        [
+          "時間",
+          "じかん"
+        ],
+        [
+          "早く",
+          "はやく"
+        ],
+        [
+          "帰る",
+          "かえる"
+        ],
+        [
+          "早退",
+          "そうたい"
+        ],
+        [
+          "熱",
+          "ねつ"
+        ]
+      ]
+    },
+    {
+      "id": "kinkyuu",
+      "term": "緊急",
+      "reading": "きんきゅう",
+      "romaji": "kinkyuu",
+      "meaningJa": "とても 急いで しなければ ならない ことです。",
+      "englishTerm": "Emergency / Urgent",
+      "example": "緊急の ときは、すぐ 電話します。",
+      "furigana": [
+        [
+          "話します",
+          "はなします"
+        ],
+        [
+          "急いで",
+          "いそいで"
+        ],
+        [
+          "電話",
+          "でんわ"
+        ],
+        [
+          "緊急",
+          "きんきゅう"
+        ],
+        [
+          "話",
+          "はなし"
+        ]
+      ]
+    },
+    {
+      "id": "bamen",
+      "term": "場面",
+      "reading": "ばめん",
+      "romaji": "bamen",
+      "meaningJa": "何かが 起きて いる ときと 場所の ようすです。",
+      "englishTerm": "Situation / Scene",
+      "example": "場面に 合った 言葉を 使います。",
+      "furigana": [
+        [
+          "使います",
+          "つかいます"
+        ],
+        [
+          "起きて",
+          "おきて"
+        ],
+        [
+          "合った",
+          "あった"
+        ],
+        [
+          "何か",
+          "なにか"
+        ],
+        [
+          "場所",
+          "ばしょ"
+        ],
+        [
+          "言葉",
+          "ことば"
+        ],
+        [
+          "場面",
+          "ばめん"
+        ]
+      ]
+    },
+    {
+      "id": "henshin",
+      "term": "返信",
+      "reading": "へんしん",
+      "romaji": "henshin",
+      "meaningJa": "来た メールや メッセージに、返事を 送る ことです。",
+      "englishTerm": "Reply",
+      "example": "メールに すぐ 返信します。",
+      "furigana": [
+        [
+          "来た",
+          "きた"
+        ],
+        [
+          "返事",
+          "へんじ"
+        ],
+        [
+          "送る",
+          "おくる"
+        ],
+        [
+          "返信",
+          "へんしん"
+        ]
+      ]
+    },
+    {
+      "id": "meishi_koukan",
+      "term": "名刺交換",
+      "reading": "めいしこうかん",
+      "romaji": "meishikoukan",
+      "meaningJa": "はじめて 会った 人と、名刺を わたしあう ことです。",
+      "englishTerm": "Exchanging business cards",
+      "example": "お客さまと 名刺交換を します。",
+      "furigana": [
+        [
+          "名刺交換",
+          "めいしこうかん"
+        ],
+        [
+          "会った",
+          "あった"
+        ],
+        [
+          "名刺",
+          "めいし"
+        ],
+        [
+          "交換",
+          "こうかん"
+        ],
+        [
+          "人",
+          "ひと"
+        ],
+        [
+          "客",
+          "きゃく"
+        ]
+      ]
+    },
+    {
+      "id": "koukan",
+      "term": "交換",
+      "reading": "こうかん",
+      "romaji": "koukan",
+      "meaningJa": "ものを わたして、かわりに ほかの ものを もらう ことです。",
+      "englishTerm": "Exchange",
+      "example": "名刺を 交換します。",
+      "furigana": [
+        [
+          "名刺",
+          "めいし"
+        ],
+        [
+          "交換",
+          "こうかん"
+        ]
+      ]
+    },
+    {
+      "id": "nagare",
+      "term": "流れ",
+      "reading": "ながれ",
+      "romaji": "nagare",
+      "meaningJa": "仕事などが 進んで いく 順番です。",
+      "englishTerm": "Flow / Sequence",
+      "example": "仕事の 流れを 覚えます。",
+      "furigana": [
+        [
+          "覚えます",
+          "おぼえます"
+        ],
+        [
+          "進んで",
+          "すすんで"
+        ],
+        [
+          "仕事",
+          "しごと"
+        ],
+        [
+          "順番",
+          "じゅんばん"
+        ],
+        [
+          "流れ",
+          "ながれ"
+        ]
+      ]
+    },
+    {
+      "id": "nanoru",
+      "term": "名乗る",
+      "reading": "なのる",
+      "romaji": "nanoru",
+      "meaningJa": "自分の 名前を 相手に 言う ことです。",
+      "englishTerm": "To say your name (introduce yourself)",
+      "example": "電話では、まず 会社の 名前を 名乗ります。",
+      "furigana": [
+        [
+          "名乗ります",
+          "なのります"
+        ],
+        [
+          "会社",
+          "かいしゃ"
+        ],
+        [
+          "自分",
+          "じぶん"
+        ],
+        [
+          "相手",
+          "あいて"
+        ],
+        [
+          "電話",
+          "でんわ"
+        ],
+        [
+          "名前",
+          "なまえ"
+        ],
+        [
+          "言う",
+          "いう"
+        ],
+        [
+          "乗り",
+          "のり"
+        ],
+        [
+          "名乗",
+          "なの"
+        ],
+        [
+          "手",
+          "て"
+        ],
+        [
+          "前",
+          "まえ"
+        ],
+        [
+          "話",
+          "はなし"
+        ]
+      ]
+    },
+    {
+      "id": "choudai_itashimasu",
+      "term": "頂戴いたします",
+      "reading": "ちょうだいいたします",
+      "romaji": "choudaiitashimasu",
+      "meaningJa": "「もらいます」の とても ていねいな 言い方です。",
+      "englishTerm": "I humbly receive (very polite)",
+      "example": "名刺を 頂戴いたします。",
+      "furigana": [
+        [
+          "言い方",
+          "いいかた"
+        ],
+        [
+          "名刺",
+          "めいし"
+        ],
+        [
+          "頂戴",
+          "ちょうだい"
+        ],
+        [
+          "方",
+          "かた"
+        ]
+      ]
+    },
+    {
+      "id": "ryoute",
+      "term": "両手",
+      "reading": "りょうて",
+      "romaji": "ryoute",
+      "meaningJa": "右と 左の 手、両方の 手です。",
+      "englishTerm": "Both hands",
+      "example": "名刺は 両手で わたします。",
+      "furigana": [
+        [
+          "名刺",
+          "めいし"
+        ],
+        [
+          "両方",
+          "りょうほう"
+        ],
+        [
+          "両手",
+          "りょうて"
+        ],
+        [
+          "右",
+          "みぎ"
+        ],
+        [
+          "左",
+          "ひだり"
+        ],
+        [
+          "手",
+          "て"
+        ],
+        [
+          "方",
+          "かた"
+        ]
+      ]
+    },
+    {
+      "id": "noriori",
+      "term": "乗り降り",
+      "reading": "のりおり",
+      "romaji": "noriori",
+      "meaningJa": "エレベーターや 車に 乗ったり 降りたり する ことです。",
+      "englishTerm": "Getting on and off",
+      "example": "お客さまの 乗り降りを 待ちます。",
+      "furigana": [
+        [
+          "乗ったり",
+          "のったり"
+        ],
+        [
+          "降りたり",
+          "おりたり"
+        ],
+        [
+          "待ちます",
+          "まちます"
+        ],
+        [
+          "乗り降り",
+          "のりおり"
+        ],
+        [
+          "乗り",
+          "のり"
+        ],
+        [
+          "降り",
+          "おり"
+        ],
+        [
+          "客",
+          "きゃく"
+        ],
+        [
+          "車",
+          "くるま"
+        ]
+      ]
+    },
+    {
+      "id": "uchiawase_okurigana",
+      "term": "打ち合わせ",
+      "reading": "うちあわせ",
+      "romaji": "uchiawase",
+      "meaningJa": "仕事の ことを 前もって 話しあう ことです。小さな 会議です。",
+      "englishTerm": "Business meeting (to plan details)",
+      "example": "午後に お客さまと 打ち合わせが あります。",
+      "furigana": [
+        [
+          "打ち合わせ",
+          "うちあわせ"
+        ],
+        [
+          "前もって",
+          "まえもって"
+        ],
+        [
+          "話しあう",
+          "はなしあう"
+        ],
+        [
+          "小さな",
+          "ちいさな"
+        ],
+        [
+          "会議",
+          "かいぎ"
+        ],
+        [
+          "仕事",
+          "しごと"
+        ],
+        [
+          "午後",
+          "ごご"
+        ],
+        [
+          "客",
+          "きゃく"
+        ],
+        [
+          "前",
+          "まえ"
+        ],
+        [
+          "話",
+          "はなし"
+        ]
+      ]
+    },
+    {
+      "id": "meishiire",
+      "term": "名刺入れ",
+      "reading": "めいしいれ",
+      "romaji": "meishiire",
+      "meaningJa": "名刺を 入れて おく ケースです。",
+      "englishTerm": "Business card holder",
+      "example": "もらった 名刺を 名刺入れに しまいます。",
+      "furigana": [
+        [
+          "名刺入れ",
+          "めいしいれ"
+        ],
+        [
+          "入れて",
+          "いれて"
+        ],
+        [
+          "名刺入",
+          "めいしい"
+        ],
+        [
+          "名刺",
+          "めいし"
+        ]
+      ]
+    },
+    {
+      "id": "kirasu",
+      "term": "切らす",
+      "reading": "きらす",
+      "romaji": "kirasu",
+      "meaningJa": "持って いた ものが、ぜんぶ なくなる ことです。",
+      "englishTerm": "To run out of",
+      "example": "いま 名刺を 切らして います。",
+      "furigana": [
+        [
+          "切らして",
+          "きらして"
+        ],
+        [
+          "持って",
+          "もって"
+        ],
+        [
+          "名刺",
+          "めいし"
+        ]
+      ]
+    },
+    {
+      "id": "yakushoku",
+      "term": "役職",
+      "reading": "やくしょく",
+      "romaji": "yakushoku",
+      "meaningJa": "会社の 中での 立場の 名前です。部長や 課長などです。",
+      "englishTerm": "Job title / Position",
+      "example": "名刺には 名前と 役職が 書いて あります。",
+      "furigana": [
+        [
+          "書いて",
+          "かいて"
+        ],
+        [
+          "会社",
+          "かいしゃ"
+        ],
+        [
+          "名刺",
+          "めいし"
+        ],
+        [
+          "名前",
+          "なまえ"
+        ],
+        [
+          "立場",
+          "たちば"
+        ],
+        [
+          "部長",
+          "ぶちょう"
+        ],
+        [
+          "課長",
+          "かちょう"
+        ],
+        [
+          "役職",
+          "やくしょく"
+        ],
+        [
+          "中",
+          "なか"
+        ],
+        [
+          "前",
+          "まえ"
+        ],
+        [
+          "部",
+          "ぶ"
+        ]
+      ]
+    },
+    {
+      "id": "jichou",
+      "term": "次長",
+      "reading": "じちょう",
+      "romaji": "jichou",
+      "meaningJa": "部長の 次の 立場の 人です。部長を 助けます。",
+      "englishTerm": "Deputy General Manager",
+      "example": "次長に 報告します。",
+      "furigana": [
+        [
+          "助けます",
+          "たすけます"
+        ],
+        [
+          "立場",
+          "たちば"
+        ],
+        [
+          "部長",
+          "ぶちょう"
+        ],
+        [
+          "報告",
+          "ほうこく"
+        ],
+        [
+          "次長",
+          "じちょう"
+        ],
+        [
+          "人",
+          "ひと"
+        ],
+        [
+          "次",
+          "つぎ"
+        ],
+        [
+          "部",
+          "ぶ"
+        ]
+      ]
+    },
+    {
+      "id": "oku_back",
+      "term": "奥",
+      "reading": "おく",
+      "romaji": "oku",
+      "meaningJa": "入口から いちばん 遠い ところです。",
+      "englishTerm": "The back / Far inside",
+      "example": "エレベーターでは、奥が 上座です。",
+      "furigana": [
+        [
+          "入口",
+          "いりぐち"
+        ],
+        [
+          "遠い",
+          "とおい"
+        ],
+        [
+          "上座",
+          "かみざ"
+        ],
+        [
+          "奥",
+          "おく"
+        ]
+      ]
+    },
+    {
+      "id": "tachisugata",
+      "term": "立ち姿",
+      "reading": "たちすがた",
+      "romaji": "tachisugata",
+      "meaningJa": "立って いる ときの 体の ようすです。",
+      "englishTerm": "Standing posture",
+      "example": "立ち姿を きれいに します。",
+      "furigana": [
+        [
+          "立って",
+          "たって"
+        ],
+        [
+          "立ち姿",
+          "たちすがた"
+        ],
+        [
+          "体",
+          "からだ"
+        ],
+        [
+          "姿",
+          "すがた"
+        ]
+      ]
+    },
+    {
+      "id": "sugata",
+      "term": "姿",
+      "reading": "すがた",
+      "romaji": "sugata",
+      "meaningJa": "人の 体や 形の ようすです。",
+      "englishTerm": "Figure / Appearance",
+      "example": "お客さまの 姿が 見えなく なるまで 見送ります。",
+      "furigana": [
+        [
+          "見送ります",
+          "みおくります"
+        ],
+        [
+          "見えなく",
+          "みえなく"
+        ],
+        [
+          "人",
+          "ひと"
+        ],
+        [
+          "客",
+          "きゃく"
+        ],
+        [
+          "体",
+          "からだ"
+        ],
+        [
+          "形",
+          "かたち"
+        ],
+        [
+          "姿",
+          "すがた"
+        ]
+      ]
+    },
+    {
+      "id": "mukaeru",
+      "term": "迎える",
+      "reading": "むかえる",
+      "romaji": "mukaeru",
+      "meaningJa": "来た 人を 待って いて、あいさつを して 中へ 入れる ことです。",
+      "englishTerm": "To welcome (a visitor)",
+      "example": "入口で お客さまを 迎えます。",
+      "furigana": [
+        [
+          "迎えます",
+          "むかえます"
+        ],
+        [
+          "入れる",
+          "いれる"
+        ],
+        [
+          "待って",
+          "まって"
+        ],
+        [
+          "入口",
+          "いりぐち"
+        ],
+        [
+          "来た",
+          "きた"
+        ],
+        [
+          "人",
+          "ひと"
+        ],
+        [
+          "客",
+          "きゃく"
+        ],
+        [
+          "中",
+          "なか"
+        ]
+      ]
+    },
+    {
+      "id": "kikubari",
+      "term": "気くばり",
+      "reading": "きくばり",
+      "romaji": "kikubari",
+      "meaningJa": "まわりの 人が こまらない ように、よく 見て 考える ことです。",
+      "englishTerm": "Consideration / Attentiveness",
+      "example": "飲み会では 気くばりが 大切です。",
+      "furigana": [
+        [
+          "気くばり",
+          "きくばり"
+        ],
+        [
+          "考える",
+          "かんがえる"
+        ],
+        [
+          "飲み会",
+          "のみかい"
+        ],
+        [
+          "見て",
+          "みて"
+        ],
+        [
+          "大切",
+          "たいせつ"
+        ],
+        [
+          "人",
+          "ひと"
+        ],
+        [
+          "気",
+          "き"
+        ]
+      ]
+    },
+    {
+      "id": "oshaku",
+      "term": "お酌",
+      "reading": "おしゃく",
+      "romaji": "oshaku",
+      "meaningJa": "飲み会などで、人の コップに 飲みものを 入れる ことです。",
+      "englishTerm": "Pouring drinks for others",
+      "example": "上司に お酌を します。",
+      "furigana": [
+        [
+          "飲みもの",
+          "のみもの"
+        ],
+        [
+          "上司",
+          "じょうし"
+        ],
+        [
+          "人",
+          "ひと"
+        ],
+        [
+          "酌",
+          "しゃく"
+        ],
+        [
+          "飲み会",
+          "のみかい"
+        ],
+        [
+          "入れる",
+          "いれる"
+        ]
+      ]
+    },
+    {
+      "id": "anmoku",
+      "term": "暗黙",
+      "reading": "あんもく",
+      "romaji": "anmoku",
+      "meaningJa": "言葉に しない ことです。「暗黙の ルール」は、だれも 言わないし 書いて いないけれど、みんなが 守って いる きまりです。",
+      "englishTerm": "Unspoken (an unwritten rule)",
+      "example": "会社には 暗黙の ルールが あります。",
+      "furigana": [
+        [
+          "言わない",
+          "いわない"
+        ],
+        [
+          "書いて",
+          "かいて"
+        ],
+        [
+          "守って",
+          "まもって"
+        ],
+        [
+          "会社",
+          "かいしゃ"
+        ],
+        [
+          "言葉",
+          "ことば"
+        ],
+        [
+          "暗黙",
+          "あんもく"
+        ]
+      ]
+    },
+    {
+      "id": "iiwake",
+      "term": "言いわけ",
+      "reading": "いいわけ",
+      "romaji": "iiwake",
+      "meaningJa": "自分が 悪くない ように 見せる ために 言う 理由です。",
+      "englishTerm": "Excuse",
+      "example": "言いわけを する 前に、まず あやまります。",
+      "furigana": [
+        [
+          "悪くない",
+          "わるくない"
+        ],
+        [
+          "言いわけ",
+          "いいわけ"
+        ],
+        [
+          "見せる",
+          "みせる"
+        ],
+        [
+          "理由",
+          "りゆう"
+        ],
+        [
+          "自分",
+          "じぶん"
+        ],
+        [
+          "言う",
+          "いう"
+        ],
+        [
+          "前",
+          "まえ"
+        ]
+      ]
+    },
+    {
+      "id": "zenin",
+      "term": "全員",
+      "reading": "ぜんいん",
+      "romaji": "zenin",
+      "meaningJa": "そこに いる 人 みんなです。",
+      "englishTerm": "Everyone / All members",
+      "example": "チームの 全員に 連絡します。",
+      "furigana": [
+        [
+          "全員",
+          "ぜんいん"
+        ],
+        [
+          "連絡",
+          "れんらく"
+        ],
+        [
+          "人",
+          "ひと"
+        ]
+      ]
+    },
+    {
+      "id": "kajougaki",
+      "term": "箇条書き",
+      "reading": "かじょうがき",
+      "romaji": "kajougaki",
+      "meaningJa": "大切な ことを「・」を 使って、1つずつ 短く 書く ことです。",
+      "englishTerm": "Bullet points",
+      "example": "メールは 箇条書きで 書きます。",
+      "furigana": [
+        [
+          "書きます",
+          "かきます"
+        ],
+        [
+          "箇条書き",
+          "かじょうがき"
+        ],
+        [
+          "使って",
+          "つかって"
+        ],
+        [
+          "大切",
+          "たいせつ"
+        ],
+        [
+          "短く",
+          "みじかく"
+        ],
+        [
+          "書く",
+          "かく"
+        ]
+      ]
+    },
+    {
+      "id": "nakami",
+      "term": "中身",
+      "reading": "なかみ",
+      "romaji": "nakami",
+      "meaningJa": "中に 入って いる もの、書いて ある ことです。",
+      "englishTerm": "Contents",
+      "example": "メールの 中身を 確認します。",
+      "furigana": [
+        [
+          "書いて",
+          "かいて"
+        ],
+        [
+          "入って",
+          "はいって"
+        ],
+        [
+          "確認",
+          "かくにん"
+        ],
+        [
+          "中身",
+          "なかみ"
+        ],
+        [
+          "中",
+          "なか"
+        ],
+        [
+          "身",
+          "み"
+        ]
+      ]
+    },
+    {
+      "id": "otsukaresama_kana",
+      "term": "お疲れさま",
+      "reading": "おつかれさま",
+      "romaji": "otsukaresama",
+      "meaningJa": "会社で 人に 会った ときや、仕事の あとに 言う あいさつです。",
+      "englishTerm": "Everyday greeting between coworkers",
+      "example": "お疲れさまです。",
+      "furigana": [
+        [
+          "会った",
+          "あった"
+        ],
+        [
+          "会社",
+          "かいしゃ"
+        ],
+        [
+          "仕事",
+          "しごと"
+        ],
+        [
+          "言う",
+          "いう"
+        ],
+        [
+          "疲れ",
+          "つかれ"
+        ],
+        [
+          "人",
+          "ひと"
+        ]
+      ]
+    },
+    {
+      "id": "hanashikakeru",
+      "term": "話しかける",
+      "reading": "はなしかける",
+      "romaji": "hanashikakeru",
+      "meaningJa": "自分から 相手に 話を はじめる ことです。",
+      "englishTerm": "To start talking to someone",
+      "example": "いそがしい 人に 話しかける ときは、まず「今、いいですか」と 聞きます。",
+      "furigana": [
+        [
+          "話しかける",
+          "はなしかける"
+        ],
+        [
+          "聞きます",
+          "ききます"
+        ],
+        [
+          "自分",
+          "じぶん"
+        ],
+        [
+          "相手",
+          "あいて"
+        ],
+        [
+          "人",
+          "ひと"
+        ],
+        [
+          "手",
+          "て"
+        ],
+        [
+          "話",
+          "はなし"
+        ],
+        [
+          "今",
+          "いま"
+        ]
+      ]
+    },
+    {
+      "id": "koegake",
+      "term": "声かけ",
+      "reading": "こえかけ",
+      "romaji": "koekake",
+      "meaningJa": "相手に「すみません」などと 話しかける ことです。",
+      "englishTerm": "Calling out to someone (to start talking)",
+      "example": "相談は 声かけから はじめます。",
+      "furigana": [
+        [
+          "話しかける",
+          "はなしかける"
+        ],
+        [
+          "声かけ",
+          "こえかけ"
+        ],
+        [
+          "相手",
+          "あいて"
+        ],
+        [
+          "相談",
+          "そうだん"
+        ],
+        [
+          "手",
+          "て"
+        ],
+        [
+          "話",
+          "はなし"
+        ]
+      ]
+    },
+    {
+      "id": "ukagau",
+      "term": "伺う",
+      "reading": "うかがう",
+      "romaji": "ukagau",
+      "meaningJa": "「聞く」「行く」の ていねいな 言い方です。",
+      "englishTerm": "To ask / to visit (humble)",
+      "example": "上司の 都合を 伺います。",
+      "furigana": [
+        [
+          "伺います",
+          "うかがいます"
+        ],
+        [
+          "言い方",
+          "いいかた"
+        ],
+        [
+          "上司",
+          "じょうし"
+        ],
+        [
+          "聞く",
+          "きく"
+        ],
+        [
+          "行く",
+          "いく"
+        ],
+        [
+          "都合",
+          "つごう"
+        ],
+        [
+          "方",
+          "かた"
+        ]
+      ]
+    },
+    {
+      "id": "tsugou",
+      "term": "都合",
+      "reading": "つごう",
+      "romaji": "tsugou",
+      "meaningJa": "その 時間に できるか できないか、と いう ようすです。",
+      "englishTerm": "Convenience / Availability",
+      "example": "上司の 都合を 聞きます。",
+      "furigana": [
+        [
+          "聞きます",
+          "ききます"
+        ],
+        [
+          "時間",
+          "じかん"
+        ],
+        [
+          "上司",
+          "じょうし"
+        ],
+        [
+          "都合",
+          "つごう"
+        ],
+        [
+          "間に",
+          "まに"
+        ]
+      ]
+    },
+    {
+      "id": "naitei",
+      "term": "内定",
+      "reading": "ないてい",
+      "romaji": "naitei",
+      "meaningJa": "会社が「あなたを 社員に します」と 決める ことです。",
+      "englishTerm": "Job offer",
+      "example": "内定を もらいました。",
+      "furigana": [
+        [
+          "決める",
+          "きめる"
+        ],
+        [
+          "会社",
+          "かいしゃ"
+        ],
+        [
+          "社員",
+          "しゃいん"
+        ],
+        [
+          "内定",
+          "ないてい"
+        ]
+      ]
+    },
+    {
+      "id": "kufuu",
+      "term": "工夫",
+      "reading": "くふう",
+      "romaji": "kufuu",
+      "meaningJa": "もっと よく なる ように、やり方を 考える ことです。",
+      "englishTerm": "Ingenuity / A clever idea",
+      "example": "わかりやすく なる ように 工夫します。",
+      "furigana": [
+        [
+          "考える",
+          "かんがえる"
+        ],
+        [
+          "工夫",
+          "くふう"
+        ],
+        [
+          "方",
+          "かた"
+        ]
+      ]
+    },
+    {
+      "id": "jouchuu",
+      "term": "常駐",
+      "reading": "じょうちゅう",
+      "romaji": "jouchuu",
+      "meaningJa": "お客さまの 会社に 毎日 行って、そこで 働く ことです。",
+      "englishTerm": "Working on-site at the client",
+      "example": "お客さまの 会社に 常駐します。",
+      "furigana": [
+        [
+          "行って",
+          "いって"
+        ],
+        [
+          "会社",
+          "かいしゃ"
+        ],
+        [
+          "毎日",
+          "まいにち"
+        ],
+        [
+          "働く",
+          "はたらく"
+        ],
+        [
+          "常駐",
+          "じょうちゅう"
+        ],
+        [
+          "客",
+          "きゃく"
+        ],
+        [
+          "日",
+          "ひ"
+        ]
+      ]
+    },
+    {
+      "id": "inshou",
+      "term": "印象",
+      "reading": "いんしょう",
+      "romaji": "inshou",
+      "meaningJa": "人や ものを 見て、心に のこる 感じです。",
+      "englishTerm": "Impression",
+      "example": "あいさつで よい 印象を 作ります。",
+      "furigana": [
+        [
+          "作ります",
+          "つくります"
+        ],
+        [
+          "見て",
+          "みて"
+        ],
+        [
+          "感じ",
+          "かんじ"
+        ],
+        [
+          "印象",
+          "いんしょう"
+        ],
+        [
+          "人",
+          "ひと"
+        ],
+        [
+          "心",
+          "こころ"
+        ]
+      ]
+    },
+    {
+      "id": "souzou_imagine",
+      "term": "想像",
+      "reading": "そうぞう",
+      "romaji": "souzou",
+      "meaningJa": "見て いない ことを、頭の 中で 思いうかべる ことです。",
+      "englishTerm": "Imagination",
+      "example": "お客さまの 気持ちを 想像します。",
+      "furigana": [
+        [
+          "思いうかべる",
+          "おもいうかべる"
+        ],
+        [
+          "気持ち",
+          "きもち"
+        ],
+        [
+          "見て",
+          "みて"
+        ],
+        [
+          "想像",
+          "そうぞう"
+        ],
+        [
+          "持ち",
+          "もち"
+        ],
+        [
+          "客",
+          "きゃく"
+        ],
+        [
+          "中",
+          "なか"
+        ],
+        [
+          "頭",
+          "あたま"
+        ],
+        [
+          "気",
+          "き"
+        ]
+      ]
+    },
+    {
+      "id": "kitai",
+      "term": "期待",
+      "reading": "きたい",
+      "romaji": "kitai",
+      "meaningJa": "「こう なる はず」「こう なって ほしい」と 思う ことです。「期待する 結果」は、本当は こう なる はずの 結果です。",
+      "englishTerm": "Expectation",
+      "example": "期待する 結果を 書きます。",
+      "furigana": [
+        [
+          "書きます",
+          "かきます"
+        ],
+        [
+          "結果",
+          "けっか"
+        ],
+        [
+          "期待",
+          "きたい"
+        ],
+        [
+          "思う",
+          "おもう"
+        ],
+        [
+          "本当",
+          "ほんとう"
+        ]
+      ]
+    },
+    {
+      "id": "konkyo",
+      "term": "根拠",
+      "reading": "こんきょ",
+      "romaji": "konkyo",
+      "meaningJa": "「そう 言える」と 言う ための 理由や 事実です。",
+      "englishTerm": "Basis / Grounds",
+      "example": "根拠を 見せて 話します。",
+      "furigana": [
+        [
+          "話します",
+          "はなします"
+        ],
+        [
+          "言える",
+          "いえる"
+        ],
+        [
+          "見せて",
+          "みせて"
+        ],
+        [
+          "理由",
+          "りゆう"
+        ],
+        [
+          "言う",
+          "いう"
+        ],
+        [
+          "事実",
+          "じじつ"
+        ],
+        [
+          "根拠",
+          "こんきょ"
+        ],
+        [
+          "話",
+          "はなし"
+        ]
+      ]
+    },
+    {
+      "id": "yosou_kanji",
+      "term": "予想",
+      "reading": "よそう",
+      "romaji": "yosou",
+      "meaningJa": "これから どう なるかを、前もって 考える ことです。",
+      "englishTerm": "Prediction",
+      "example": "予想より 時間が かかりました。",
+      "furigana": [
+        [
+          "前もって",
+          "まえもって"
+        ],
+        [
+          "考える",
+          "かんがえる"
+        ],
+        [
+          "時間",
+          "じかん"
+        ],
+        [
+          "予想",
+          "よそう"
+        ],
+        [
+          "前",
+          "まえ"
+        ]
+      ]
+    },
+    {
+      "id": "soeru",
+      "term": "添える",
+      "reading": "そえる",
+      "romaji": "soeru",
+      "meaningJa": "メインの ものに、小さな ものを 足す ことです。",
+      "englishTerm": "To add (as a supplement)",
+      "example": "メールに 一言 添えます。",
+      "furigana": [
+        [
+          "添えます",
+          "そえます"
+        ],
+        [
+          "足す",
+          "たす"
+        ],
+        [
+          "一言",
+          "ひとこと"
+        ],
+        [
+          "小さな",
+          "ちいさな"
+        ]
+      ]
+    },
+    {
+      "id": "kakaeru",
+      "term": "抱える",
+      "reading": "かかえる",
+      "romaji": "kakaeru",
+      "meaningJa": "こまった ことを 持って いる ことです。「一人で 抱える」は、だれにも 言わないで 自分だけで なんとか しようと する ことです。",
+      "englishTerm": "To have (a problem) / carry (a burden)",
+      "example": "一人で 問題を 抱えないで ください。",
+      "furigana": [
+        [
+          "抱えないで",
+          "かかえないで"
+        ],
+        [
+          "持って",
+          "もって"
+        ],
+        [
+          "自分",
+          "じぶん"
+        ],
+        [
+          "一人",
+          "ひとり"
+        ],
+        [
+          "問題",
+          "もんだい"
+        ],
+        [
+          "人",
+          "ひと"
+        ],
+        [
+          "言わないで",
+          "いわないで"
+        ],
+        [
+          "抱える",
+          "かかえる"
+        ]
+      ]
+    },
+    {
+      "id": "dekigoto",
+      "term": "出来事",
+      "reading": "できごと",
+      "romaji": "dekigoto",
+      "meaningJa": "起きた こと、あった ことです。",
+      "englishTerm": "Incident / Event",
+      "example": "きょうの 出来事を 報告します。",
+      "furigana": [
+        [
+          "起きた",
+          "おきた"
+        ],
+        [
+          "出来事",
+          "できごと"
+        ],
+        [
+          "報告",
+          "ほうこく"
+        ]
+      ]
+    },
+    {
+      "id": "seikaku_accurate",
+      "term": "正確",
+      "reading": "せいかく",
+      "romaji": "seikaku",
+      "meaningJa": "まちがいが なく、正しい ようすです。",
+      "englishTerm": "Accurate",
+      "example": "数字を 正確に 書きます。",
+      "furigana": [
+        [
+          "書きます",
+          "かきます"
+        ],
+        [
+          "正しい",
+          "ただしい"
+        ],
+        [
+          "数字",
+          "すうじ"
+        ],
+        [
+          "正確",
+          "せいかく"
+        ]
+      ]
+    },
+    {
+      "id": "mazeru",
+      "term": "混ぜる",
+      "reading": "まぜる",
+      "romaji": "mazeru",
+      "meaningJa": "ちがう ものを 1つに 合わせる ことです。",
+      "englishTerm": "To mix",
+      "example": "日本語と 英語を 混ぜて 話します。",
+      "furigana": [
+        [
+          "話します",
+          "はなします"
+        ],
+        [
+          "合わせる",
+          "あわせる"
+        ],
+        [
+          "日本語",
+          "にほんご"
+        ],
+        [
+          "混ぜて",
+          "まぜて"
+        ],
+        [
+          "英語",
+          "えいご"
+        ],
+        [
+          "日本",
+          "にほん"
+        ],
+        [
+          "話",
+          "はなし"
+        ],
+        [
+          "日",
+          "ひ"
+        ]
+      ]
+    },
+    {
+      "id": "nichiji",
+      "term": "日時",
+      "reading": "にちじ",
+      "romaji": "nichiji",
+      "meaningJa": "日にちと 時間です。",
+      "englishTerm": "Date and time",
+      "example": "会議の 日時を 確認します。",
+      "furigana": [
+        [
+          "日にち",
+          "ひにち"
+        ],
+        [
+          "会議",
+          "かいぎ"
+        ],
+        [
+          "時間",
+          "じかん"
+        ],
+        [
+          "確認",
+          "かくにん"
+        ],
+        [
+          "日時",
+          "にちじ"
+        ],
+        [
+          "日",
+          "ひ"
+        ]
+      ]
+    },
+    {
+      "id": "ippatsu_de",
+      "term": "一発で",
+      "reading": "いっぱつで",
+      "romaji": "ippatsude",
+      "meaningJa": "1回で すぐに、と いう ことです。",
+      "englishTerm": "In one go / Right away",
+      "example": "件名を 見て 一発で 分かります。",
+      "furigana": [
+        [
+          "分かります",
+          "わかります"
+        ],
+        [
+          "見て",
+          "みて"
+        ],
+        [
+          "件名",
+          "けんめい"
+        ],
+        [
+          "一発",
+          "いっぱつ"
+        ],
+        [
+          "回",
+          "かい"
+        ]
+      ]
+    },
+    {
+      "id": "fusegu",
+      "term": "防ぐ",
+      "reading": "ふせぐ",
+      "romaji": "fusegu",
+      "meaningJa": "悪い ことが 起きない ように する ことです。",
+      "englishTerm": "To prevent",
+      "example": "まちがいを 防ぐ ために 確認します。",
+      "furigana": [
+        [
+          "起きない",
+          "おきない"
+        ],
+        [
+          "確認",
+          "かくにん"
+        ],
+        [
+          "悪い",
+          "わるい"
+        ],
+        [
+          "防ぐ",
+          "ふせぐ"
+        ]
+      ]
+    },
+    {
+      "id": "kakujitsu",
+      "term": "確実",
+      "reading": "かくじつ",
+      "romaji": "kakujitsu",
+      "meaningJa": "まちがいなく そう なる ようすです。",
+      "englishTerm": "Certain / Reliable",
+      "example": "確実に 届く 方法で 連絡します。",
+      "furigana": [
+        [
+          "連絡",
+          "れんらく"
+        ],
+        [
+          "届く",
+          "とどく"
+        ],
+        [
+          "方法",
+          "ほうほう"
+        ],
+        [
+          "確実",
+          "かくじつ"
+        ],
+        [
+          "方",
+          "かた"
+        ]
+      ]
+    },
+    {
+      "id": "douji",
+      "term": "同時",
+      "reading": "どうじ",
+      "romaji": "douji",
+      "meaningJa": "同じ ときです。",
+      "englishTerm": "At the same time",
+      "example": "2つの 仕事を 同時に はじめます。",
+      "furigana": [
+        [
+          "仕事",
+          "しごと"
+        ],
+        [
+          "同じ",
+          "おなじ"
+        ],
+        [
+          "同時",
+          "どうじ"
+        ]
+      ]
+    },
+    {
+      "id": "buji",
+      "term": "無事",
+      "reading": "ぶじ",
+      "romaji": "buji",
+      "meaningJa": "問題が なく、よい ようすです。",
+      "englishTerm": "Safely / Without trouble",
+      "example": "テストが 無事に 終わりました。",
+      "furigana": [
+        [
+          "終わりました",
+          "おわりました"
+        ],
+        [
+          "問題",
+          "もんだい"
+        ],
+        [
+          "無事",
+          "ぶじ"
+        ]
+      ]
+    },
+    {
+      "id": "fukumeru",
+      "term": "含める",
+      "reading": "ふくめる",
+      "romaji": "fukumeru",
+      "meaningJa": "なかまに 入れて、いっしょに 数える ことです。",
+      "englishTerm": "To include",
+      "example": "休みの 人も 含めて 連絡します。",
+      "furigana": [
+        [
+          "入れて",
+          "いれて"
+        ],
+        [
+          "数える",
+          "かぞえる"
+        ],
+        [
+          "含めて",
+          "ふくめて"
+        ],
+        [
+          "連絡",
+          "れんらく"
+        ],
+        [
+          "休み",
+          "やすみ"
+        ],
+        [
+          "人",
+          "ひと"
+        ]
+      ]
+    },
+    {
+      "id": "kotowari",
+      "term": "断り",
+      "reading": "ことわり",
+      "romaji": "kotowari",
+      "meaningJa": "「できません」「いりません」と 言う ことです。",
+      "englishTerm": "Refusal / Declining",
+      "example": "やわらかい 断りの 言葉を 使います。",
+      "furigana": [
+        [
+          "使います",
+          "つかいます"
+        ],
+        [
+          "言葉",
+          "ことば"
+        ],
+        [
+          "言う",
+          "いう"
+        ],
+        [
+          "断り",
+          "ことわり"
+        ]
+      ]
+    },
+    {
+      "id": "nijuu",
+      "term": "二重",
+      "reading": "にじゅう",
+      "romaji": "nijuu",
+      "meaningJa": "同じ ことが 2回 かさなる ことです。",
+      "englishTerm": "Double / Duplicate",
+      "example": "同じ メールを 二重に 送って しまいました。",
+      "furigana": [
+        [
+          "送って",
+          "おくって"
+        ],
+        [
+          "同じ",
+          "おなじ"
+        ],
+        [
+          "二重",
+          "にじゅう"
+        ],
+        [
+          "回",
+          "かい"
+        ]
+      ]
+    },
+    {
+      "id": "kizami",
+      "term": "刻み",
+      "reading": "きざみ",
+      "romaji": "kizami",
+      "meaningJa": "同じ 大きさで 少しずつ 区切る ことです。「10％刻み」は 10、20、30… です。",
+      "englishTerm": "In steps of / Increments",
+      "example": "進捗を 10％刻みで 伝えます。",
+      "furigana": [
+        [
+          "伝えます",
+          "つたえます"
+        ],
+        [
+          "大きさ",
+          "おおきさ"
+        ],
+        [
+          "区切る",
+          "くぎる"
+        ],
+        [
+          "同じ",
+          "おなじ"
+        ],
+        [
+          "少し",
+          "すこし"
+        ],
+        [
+          "進捗",
+          "しんちょく"
+        ],
+        [
+          "刻み",
+          "きざみ"
+        ]
+      ]
+    },
+    {
+      "id": "uketoru",
+      "term": "受け取る",
+      "reading": "うけとる",
+      "romaji": "uketoru",
+      "meaningJa": "わたされた ものを もらう ことです。",
+      "englishTerm": "To receive",
+      "example": "名刺を 両手で 受け取ります。",
+      "furigana": [
+        [
+          "受け取ります",
+          "うけとります"
+        ],
+        [
+          "名刺",
+          "めいし"
+        ],
+        [
+          "両手",
+          "りょうて"
+        ],
+        [
+          "手",
+          "て"
+        ]
+      ]
+    },
+    {
+      "id": "tachiagaru",
+      "term": "立ち上がる",
+      "reading": "たちあがる",
+      "romaji": "tachiagaru",
+      "meaningJa": "座って いた 人が 立つ ことです。",
+      "englishTerm": "To stand up",
+      "example": "名刺を わたす ときは 立ち上がります。",
+      "furigana": [
+        [
+          "立ち上がります",
+          "たちあがります"
+        ],
+        [
+          "座って",
+          "すわって"
+        ],
+        [
+          "名刺",
+          "めいし"
+        ],
+        [
+          "立つ",
+          "たつ"
+        ],
+        [
+          "人",
+          "ひと"
+        ]
+      ]
+    },
+    {
+      "id": "aseri",
+      "term": "焦り",
+      "reading": "あせり",
+      "romaji": "aseri",
+      "meaningJa": "「早く しなければ」と、心が 落ち着かない 気持ちです。",
+      "englishTerm": "Impatience / Panic",
+      "example": "焦りを 感じたら、まず 相談します。",
+      "furigana": [
+        [
+          "落ち着かない",
+          "おちつかない"
+        ],
+        [
+          "感じたら",
+          "かんじたら"
+        ],
+        [
+          "気持ち",
+          "きもち"
+        ],
+        [
+          "早く",
+          "はやく"
+        ],
+        [
+          "感じ",
+          "かんじ"
+        ],
+        [
+          "相談",
+          "そうだん"
+        ],
+        [
+          "焦り",
+          "あせり"
+        ],
+        [
+          "持ち",
+          "もち"
+        ],
+        [
+          "心",
+          "こころ"
+        ],
+        [
+          "気",
+          "き"
+        ]
+      ]
+    },
+    {
+      "id": "mi_ni_tsukeru",
+      "term": "身に つける",
+      "reading": "みに つける",
+      "romaji": "mi ni tsukeru",
+      "meaningJa": "練習して、自分の ものに する ことです。",
+      "englishTerm": "To learn / master (a skill)",
+      "example": "ビジネスの マナーを 身に つけます。",
+      "furigana": [
+        [
+          "自分",
+          "じぶん"
+        ],
+        [
+          "練習",
+          "れんしゅう"
+        ],
+        [
+          "身",
+          "み"
+        ]
+      ]
+    },
+    {
+      "id": "miokuru",
+      "term": "見送る",
+      "reading": "みおくる",
+      "romaji": "miokuru",
+      "meaningJa": "帰る 人と いっしょに 出口まで 行って、送る ことです。",
+      "englishTerm": "To see someone off",
+      "example": "お客さまを エレベーターまで 見送ります。",
+      "furigana": [
+        [
+          "見送ります",
+          "みおくります"
+        ],
+        [
+          "行って",
+          "いって"
+        ],
+        [
+          "出口",
+          "でぐち"
+        ],
+        [
+          "帰る",
+          "かえる"
+        ],
+        [
+          "送る",
+          "おくる"
+        ],
+        [
+          "人",
+          "ひと"
+        ],
+        [
+          "客",
+          "きゃく"
+        ]
+      ]
+    },
+    {
+      "id": "atama_wo_sageru",
+      "term": "頭を 下げる",
+      "reading": "あたまを さげる",
+      "romaji": "atama o sageru",
+      "meaningJa": "おじぎを する ことです。",
+      "englishTerm": "To bow",
+      "example": "深く 頭を 下げます。",
+      "furigana": [
+        [
+          "下げます",
+          "さげます"
+        ],
+        [
+          "深く",
+          "ふかく"
+        ],
+        [
+          "頭",
+          "あたま"
+        ]
+      ]
+    },
+    {
+      "id": "shitsurei",
+      "term": "失礼",
+      "reading": "しつれい",
+      "romaji": "shitsurei",
+      "meaningJa": "相手に ていねいで なく、いやな 気持ちに させる ことです。",
+      "englishTerm": "Rude / Impolite",
+      "example": "時間に おくれるのは 失礼です。",
+      "furigana": [
+        [
+          "気持ち",
+          "きもち"
+        ],
+        [
+          "相手",
+          "あいて"
+        ],
+        [
+          "時間",
+          "じかん"
+        ],
+        [
+          "失礼",
+          "しつれい"
+        ],
+        [
+          "間に",
+          "まに"
+        ],
+        [
+          "持ち",
+          "もち"
+        ],
+        [
+          "手",
+          "て"
+        ],
+        [
+          "気",
+          "き"
+        ]
+      ]
+    },
+    {
+      "id": "aru_uchi_ni",
+      "term": "ある うちに",
+      "reading": "ある うちに",
+      "romaji": "aru uchi ni",
+      "meaningJa": "「〜うちに」は、その ようすが かわる 前に、と いう 意味です。「時間が ある うちに」は、時間が なくなる 前に です。",
+      "englishTerm": "While there is still (time)",
+      "example": "時間が ある うちに 相談します。",
+      "furigana": [
+        [
+          "時間",
+          "じかん"
+        ],
+        [
+          "相談",
+          "そうだん"
+        ],
+        [
+          "意味",
+          "いみ"
+        ],
+        [
+          "前",
+          "まえ"
+        ]
+      ]
+    },
+    {
+      "id": "dakarakoso",
+      "term": "だからこそ",
+      "reading": "だからこそ",
+      "romaji": "dakarakoso",
+      "meaningJa": "「その 理由が あるから、とくに」と 強く 言う 言い方です。",
+      "englishTerm": "Precisely because",
+      "example": "好きな 会社だからこそ、よく 調べます。",
+      "furigana": [
+        [
+          "調べます",
+          "しらべます"
+        ],
+        [
+          "言い方",
+          "いいかた"
+        ],
+        [
+          "好きな",
+          "すきな"
+        ],
+        [
+          "会社",
+          "かいしゃ"
+        ],
+        [
+          "理由",
+          "りゆう"
+        ],
+        [
+          "言う",
+          "いう"
+        ],
+        [
+          "強く",
+          "つよく"
+        ],
+        [
+          "方",
+          "かた"
+        ]
+      ]
+    },
+    {
+      "id": "itadakemasuka",
+      "term": "いただけますか",
+      "reading": "いただけますか",
+      "romaji": "itadakemasuka",
+      "meaningJa": "「〜して くれますか」の ていねいな 言い方です。",
+      "englishTerm": "Could you please …? (polite)",
+      "example": "資料を 送って いただけますか。",
+      "furigana": [
+        [
+          "言い方",
+          "いいかた"
+        ],
+        [
+          "送って",
+          "おくって"
+        ],
+        [
+          "資料",
+          "しりょう"
+        ],
+        [
+          "方",
+          "かた"
+        ]
+      ]
+    },
+    {
+      "id": "itadakemasenka",
+      "term": "いただけませんか",
+      "reading": "いただけませんか",
+      "romaji": "itadakemasenka",
+      "meaningJa": "「〜して くれませんか」の とても ていねいな 言い方です。たのむ ときに 使います。",
+      "englishTerm": "Would you kindly …? (very polite)",
+      "example": "少し 見て いただけませんか。",
+      "furigana": [
+        [
+          "使います",
+          "つかいます"
+        ],
+        [
+          "言い方",
+          "いいかた"
+        ],
+        [
+          "見て",
+          "みて"
+        ],
+        [
+          "少し",
+          "すこし"
+        ],
+        [
+          "方",
+          "かた"
+        ]
+      ]
+    },
+    {
+      "id": "ikagadeshouka",
+      "term": "いかがでしょうか",
+      "reading": "いかがでしょうか",
+      "romaji": "ikagadeshouka",
+      "meaningJa": "「どうですか」の ていねいな 言い方です。",
+      "englishTerm": "How about …? / What do you think? (polite)",
+      "example": "この 案で いかがでしょうか。",
+      "furigana": [
+        [
+          "言い方",
+          "いいかた"
+        ],
+        [
+          "案",
+          "あん"
+        ],
+        [
+          "方",
+          "かた"
+        ]
+      ]
+    },
+    {
+      "id": "news_hodo_hayaku",
+      "term": "ニュースほど 早く",
+      "reading": "にゅーすほど はやく",
+      "romaji": "nyuusuhodo hayaku",
+      "meaningJa": "「悪い ニュースほど 早く」は、悪い ニュースは とくに 早く 伝えよう、と いう 意味です。「Aほど B」は「Aなら もっと B」です。",
+      "englishTerm": "The worse the news, the sooner (report it)",
+      "example": "悪い ニュースほど 早く 上司に 報告します。",
+      "furigana": [
+        [
+          "伝えよう",
+          "つたえよう"
+        ],
+        [
+          "早く",
+          "はやく"
+        ],
+        [
+          "報告",
+          "ほうこく"
+        ],
+        [
+          "上司",
+          "じょうし"
+        ],
+        [
+          "悪い",
+          "わるい"
+        ],
+        [
+          "意味",
+          "いみ"
+        ]
+      ]
+    },
+    {
+      "id": "orimashite",
+      "term": "おりまして",
+      "reading": "おりまして",
+      "romaji": "orimashite",
+      "meaningJa": "「〜て いて」の とても ていねいな 言い方です。",
+      "englishTerm": "(humble) be … (and so)",
+      "example": "いま 名刺を 切らして おりまして、すみません。",
+      "furigana": [
+        [
+          "言い方",
+          "いいかた"
+        ],
+        [
+          "方",
+          "かた"
+        ],
+        [
+          "名刺",
+          "めいし"
+        ],
+        [
+          "切らして",
+          "きらして"
+        ]
+      ]
+    },
+    {
+      "id": "moushimasu",
+      "term": "申します",
+      "reading": "もうします",
+      "romaji": "moushimasu",
+      "meaningJa": "「〜と いいます」の ていねいな 言い方です。自分の 名前を 言う ときに 使います。",
+      "englishTerm": "My name is … (humble)",
+      "example": "山田と 申します。",
+      "furigana": [
+        [
+          "使います",
+          "つかいます"
+        ],
+        [
+          "申します",
+          "もうします"
+        ],
+        [
+          "言い方",
+          "いいかた"
+        ],
+        [
+          "自分",
+          "じぶん"
+        ],
+        [
+          "名前",
+          "なまえ"
+        ],
+        [
+          "言う",
+          "いう"
+        ],
+        [
+          "山田",
+          "やまだ"
+        ],
+        [
+          "前",
+          "まえ"
+        ],
+        [
+          "方",
+          "かた"
+        ]
+      ]
+    },
+    {
+      "id": "yoroshii",
+      "term": "よろしい",
+      "reading": "よろしい",
+      "romaji": "yoroshii",
+      "meaningJa": "「いい」の ていねいな 言い方です。",
+      "englishTerm": "All right / Good (polite)",
+      "example": "今、お時間 よろしいですか。",
+      "furigana": [
+        [
+          "言い方",
+          "いいかた"
+        ],
+        [
+          "時間",
+          "じかん"
+        ],
+        [
+          "今",
+          "いま"
+        ],
+        [
+          "方",
+          "かた"
+        ]
+      ]
+    },
+    {
+      "id": "shimekiri_kanji",
+      "term": "締切",
+      "reading": "しめきり",
+      "romaji": "shimekiri",
+      "meaningJa": "「この 日までに 終わらせる」と 決めた 日です。",
+      "englishTerm": "Deadline",
+      "example": "明日が 締切の 作業が あります。",
+      "furigana": [
+        [
+          "終わらせる",
+          "おわらせる"
+        ],
+        [
+          "決めた",
+          "きめた"
+        ],
+        [
+          "明日",
+          "あした"
+        ],
+        [
+          "締切",
+          "しめきり"
+        ],
+        [
+          "作業",
+          "さぎょう"
+        ],
+        [
+          "日",
+          "ひ"
+        ]
+      ]
+    },
+    {
+      "id": "ma_ni_au_spaced",
+      "term": "間に 合う",
+      "reading": "まに あう",
+      "romaji": "ma ni au",
+      "meaningJa": "決めた 時間までに できる ことです。「間に 合わない」は、時間までに できない ことです。",
+      "englishTerm": "To be in time (make the deadline)",
+      "example": "締切に 間に 合います。",
+      "furigana": [
+        [
+          "合わない",
+          "あわない"
+        ],
+        [
+          "合います",
+          "あいます"
+        ],
+        [
+          "決めた",
+          "きめた"
+        ],
+        [
+          "時間",
+          "じかん"
+        ],
+        [
+          "締切",
+          "しめきり"
+        ],
+        [
+          "間に",
+          "まに"
+        ]
+      ]
+    },
+    {
+      "id": "tsukurinaosu",
+      "term": "作り直す",
+      "reading": "つくりなおす",
+      "romaji": "tsukurinaosu",
+      "meaningJa": "できた ものを、もう 一度 はじめから 作る ことです。",
+      "englishTerm": "To remake / redo",
+      "example": "説明が 足りないと、作り直しに なります。",
+      "furigana": [
+        [
+          "足りない",
+          "たりない"
+        ],
+        [
+          "作り直し",
+          "つくりなおし"
+        ],
+        [
+          "一度",
+          "いちど"
+        ],
+        [
+          "作る",
+          "つくる"
+        ],
+        [
+          "説明",
+          "せつめい"
+        ]
+      ]
+    },
+    {
+      "id": "ochitsuku",
+      "term": "落ち着く",
+      "reading": "おちつく",
+      "romaji": "ochitsuku",
+      "meaningJa": "あわてないで、しずかな 気持ちに なる ことです。",
+      "englishTerm": "To calm down",
+      "example": "落ち着いて から 話します。",
+      "furigana": [
+        [
+          "落ち着いて",
+          "おちついて"
+        ],
+        [
+          "話します",
+          "はなします"
+        ],
+        [
+          "気持ち",
+          "きもち"
+        ],
+        [
+          "持ち",
+          "もち"
+        ],
+        [
+          "話",
+          "はなし"
+        ],
+        [
+          "気",
+          "き"
+        ]
+      ]
+    },
+    {
+      "id": "tsutawaru",
+      "term": "伝わる",
+      "reading": "つたわる",
+      "romaji": "tsutawaru",
+      "meaningJa": "話や 気持ちが、相手に とどく ことです。",
+      "englishTerm": "To be conveyed / get across",
+      "example": "短く 書くと、よく 伝わります。",
+      "furigana": [
+        [
+          "伝わります",
+          "つたわります"
+        ],
+        [
+          "気持ち",
+          "きもち"
+        ],
+        [
+          "相手",
+          "あいて"
+        ],
+        [
+          "短く",
+          "みじかく"
+        ],
+        [
+          "書く",
+          "かく"
+        ],
+        [
+          "持ち",
+          "もち"
+        ],
+        [
+          "手",
+          "て"
+        ],
+        [
+          "話",
+          "はなし"
+        ],
+        [
+          "気",
+          "き"
+        ]
+      ]
+    },
+    {
+      "id": "tsukaiwake",
+      "term": "使い分け",
+      "reading": "つかいわけ",
+      "romaji": "tsukaiwake",
+      "meaningJa": "場面に 合わせて、ちがう ものを えらんで 使う ことです。",
+      "englishTerm": "Choosing the right one for each situation",
+      "example": "電話と チャットの 使い分けを 考えます。",
+      "furigana": [
+        [
+          "合わせて",
+          "あわせて"
+        ],
+        [
+          "考えます",
+          "かんがえます"
+        ],
+        [
+          "使い分け",
+          "つかいわけ"
+        ],
+        [
+          "電話",
+          "でんわ"
+        ],
+        [
+          "場面",
+          "ばめん"
+        ],
+        [
+          "使う",
+          "つかう"
+        ],
+        [
+          "話",
+          "はなし"
+        ]
+      ]
+    },
+    {
+      "id": "shokuba",
+      "term": "職場",
+      "reading": "しょくば",
+      "romaji": "shokuba",
+      "meaningJa": "仕事を する ところです。",
+      "englishTerm": "Workplace",
+      "example": "日本の 職場の ルールを 学びます。",
+      "furigana": [
+        [
+          "学びます",
+          "まなびます"
+        ],
+        [
+          "仕事",
+          "しごと"
+        ],
+        [
+          "日本",
+          "にほん"
+        ],
+        [
+          "職場",
+          "しょくば"
+        ],
+        [
+          "日",
+          "ひ"
+        ]
+      ]
+    },
+    {
+      "id": "taichou",
+      "term": "体調",
+      "reading": "たいちょう",
+      "romaji": "taichou",
+      "meaningJa": "体の ぐあいです。",
+      "englishTerm": "Physical condition / Health",
+      "example": "体調が 悪い ときは、すぐ 連絡します。",
+      "furigana": [
+        [
+          "連絡",
+          "れんらく"
+        ],
+        [
+          "悪い",
+          "わるい"
+        ],
+        [
+          "体調",
+          "たいちょう"
+        ],
+        [
+          "体",
+          "からだ"
+        ]
+      ]
+    },
+    {
+      "id": "hannou",
+      "term": "反応",
+      "reading": "はんのう",
+      "romaji": "hannou",
+      "meaningJa": "何かを された ときに、かえって くる 動きや ことばです。",
+      "englishTerm": "Reaction / Response",
+      "example": "ボタンを 押しても、何も 反応しません。",
+      "furigana": [
+        [
+          "押しても",
+          "おしても"
+        ],
+        [
+          "何か",
+          "なにか"
+        ],
+        [
+          "動き",
+          "うごき"
+        ],
+        [
+          "何も",
+          "なにも"
+        ],
+        [
+          "反応",
+          "はんのう"
+        ]
+      ]
+    },
+    {
+      "id": "zenjitsu",
+      "term": "前日",
+      "reading": "ぜんじつ",
+      "romaji": "zenjitsu",
+      "meaningJa": "「あした リリース」なら、きょうが リリースの 前日です。",
+      "englishTerm": "The day before",
+      "example": "リリースの 前日に 確認します。",
+      "furigana": [
+        [
+          "確認",
+          "かくにん"
+        ],
+        [
+          "前日",
+          "ぜんじつ"
+        ],
+        [
+          "前",
+          "まえ"
+        ],
+        [
+          "日",
+          "ひ"
+        ]
+      ]
+    },
+    {
+      "id": "omochi_shimashouka",
+      "term": "お持ちしましょうか",
+      "reading": "おもちしましょうか",
+      "romaji": "omochishimashouka",
+      "meaningJa": "「持って 行きましょうか」の ていねいな 言い方です。",
+      "englishTerm": "Shall I bring it for you? (polite)",
+      "example": "資料を もう 1部 お持ちしましょうか。",
+      "furigana": [
+        [
+          "行きましょうか",
+          "いきましょうか"
+        ],
+        [
+          "言い方",
+          "いいかた"
+        ],
+        [
+          "持って",
+          "もって"
+        ],
+        [
+          "資料",
+          "しりょう"
+        ],
+        [
+          "持ち",
+          "もち"
+        ],
+        [
+          "部",
+          "ぶ"
+        ],
+        [
+          "方",
+          "かた"
+        ]
+      ]
+    },
+    {
+      "id": "akeshime",
+      "term": "開け閉め",
+      "reading": "あけしめ",
+      "romaji": "akeshime",
+      "meaningJa": "ドアや まどを 開けたり 閉めたり する ことです。",
+      "englishTerm": "Opening and closing",
+      "example": "ドアの 開け閉めは しずかに します。",
+      "furigana": [
+        [
+          "開けたり",
+          "あけたり"
+        ],
+        [
+          "閉めたり",
+          "しめたり"
+        ],
+        [
+          "開け閉め",
+          "あけしめ"
+        ]
+      ]
+    },
+    {
+      "id": "kaigishitsu",
+      "term": "会議室",
+      "reading": "かいぎしつ",
+      "romaji": "kaigishitsu",
+      "meaningJa": "会議を する ための 部屋です。",
+      "englishTerm": "Meeting room",
+      "example": "会議室に お客さまを 案内します。",
+      "furigana": [
+        [
+          "会議室",
+          "かいぎしつ"
+        ],
+        [
+          "案内",
+          "あんない"
+        ],
+        [
+          "会議",
+          "かいぎ"
+        ],
+        [
+          "部屋",
+          "へや"
+        ],
+        [
+          "客",
+          "きゃく"
+        ],
+        [
+          "案",
+          "あん"
+        ],
+        [
+          "部",
+          "ぶ"
+        ]
+      ]
+    },
+    {
+      "id": "kaishamei",
+      "term": "会社名",
+      "reading": "かいしゃめい",
+      "romaji": "kaishamei",
+      "meaningJa": "会社の 名前です。",
+      "englishTerm": "Company name",
+      "example": "名刺に 会社名が 書いて あります。",
+      "furigana": [
+        [
+          "書いて",
+          "かいて"
+        ],
+        [
+          "会社名",
+          "かいしゃめい"
+        ],
+        [
+          "会社",
+          "かいしゃ"
+        ],
+        [
+          "名刺",
+          "めいし"
+        ],
+        [
+          "名前",
+          "なまえ"
+        ],
+        [
+          "前",
+          "まえ"
+        ]
+      ]
+    },
+    {
+      "id": "shinpai",
+      "term": "心配",
+      "reading": "しんぱい",
+      "romaji": "shinpai",
+      "meaningJa": "悪い ことが 起きないか、気に なる 気持ちです。",
+      "englishTerm": "Worry / Concern",
+      "example": "心配な ことが あれば、すぐ 相談します。",
+      "furigana": [
+        [
+          "起きない",
+          "おきない"
+        ],
+        [
+          "気持ち",
+          "きもち"
+        ],
+        [
+          "悪い",
+          "わるい"
+        ],
+        [
+          "相談",
+          "そうだん"
+        ],
+        [
+          "持ち",
+          "もち"
+        ],
+        [
+          "心配",
+          "しんぱい"
+        ],
+        [
+          "心",
+          "こころ"
+        ],
+        [
+          "気",
+          "き"
+        ]
+      ]
+    },
+    {
+      "id": "kaihatsusha",
+      "term": "開発者",
+      "reading": "かいはつしゃ",
+      "romaji": "kaihatsusha",
+      "meaningJa": "システムや アプリを 作る 人です。",
+      "englishTerm": "Developer",
+      "example": "開発者に バグを 報告します。",
+      "furigana": [
+        [
+          "開発者",
+          "かいはつしゃ"
+        ],
+        [
+          "報告",
+          "ほうこく"
+        ],
+        [
+          "作る",
+          "つくる"
+        ],
+        [
+          "人",
+          "ひと"
+        ]
+      ]
+    },
+    {
+      "id": "honban",
+      "term": "本番",
+      "reading": "ほんばん",
+      "romaji": "honban",
+      "meaningJa": "練習では なく、ほんとうに 使う ときや 場所です。",
+      "englishTerm": "The real thing (live / production)",
+      "example": "本番の サーバーが 止まりました。",
+      "furigana": [
+        [
+          "止まりました",
+          "とまりました"
+        ],
+        [
+          "場所",
+          "ばしょ"
+        ],
+        [
+          "練習",
+          "れんしゅう"
+        ],
+        [
+          "使う",
+          "つかう"
+        ],
+        [
+          "本番",
+          "ほんばん"
         ]
       ]
     }
