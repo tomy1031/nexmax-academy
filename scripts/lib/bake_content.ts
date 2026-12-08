@@ -41,6 +41,38 @@
  * 生成物は**コミットする**。ビルド順に依存させないため。
  * 中身がずれていないかは `npm run lint:content` が検査する（ずれたら error）。
  *
+ * ## 生成物の型の検査を外す（`// @ts-nocheck`）理由（2026-12-08）
+ *
+ * 生成物は 2MB を超える1つの配列リテラルで、`npm run typecheck` は辞書の語が
+ * 増えると **TS2590（Expression produces a union type that is too complex to
+ * represent）** で落ちる。PR #855 で 94語を足したときに実際に落ちた。
+ *
+ * 原因は TypeScript が配列リテラルの要素の型を1つにまとめる処理
+ *（subtype reduction）。要素どうしを比べ合わせて、比べた回数が 10万回に
+ * 届いた時点で「全部でいくつになるか」を見積もり、**100万回を超えそうなら
+ * あきらめて TS2590 を出す**。比べるのは配列の後ろの要素からで、前のほうに
+ * 同じ形が無い語（`romaji` の欄が無い、など）が後ろに並ぶほど1語あたりの
+ * 比べる回数が増え、見積もりが跳ね上がる。辞書（`content/vocab/vocabulary.json`）の
+ * `words` は 1000語を超え、欄の組み合わせが 20とおりあるので、どこで超えても
+ * おかしくない。#855 は語に `romaji` を足して形をそろえ、その場しのぎで通した。
+ *
+ * 実測（2026-12-08・手元の Mac・TypeScript 5.9.3）:
+ *   - 欄の組み合わせを変えた語を辞書の後ろに 200語 足す → **TS2590 で落ちる**
+ *   - 同じ中身で先頭に `// @ts-nocheck` だけ足す      → 通る
+ *
+ * `// @ts-nocheck` の付いたファイルは、tsc が中身の型を1つも計算しない
+ *（構文の誤りだけは今までどおり error になる）。読み手は `GIT_CONTENTS` に書いた
+ * 型の注釈（`readonly unknown[]`）しか見ないので、外して失うものは無い——
+ * `unknown[]` には何を入れても型の誤りにならず、中身の形は `lint:content` と
+ * `tests/git_contents_baked.test.ts` が zod で見ている。だから辞書がいまの何倍に
+ * 育っても、語の形がまちまちでも落ちない。**型の注釈は外さないこと**（外すと
+ * 読み手のために中身から型を計算し直すことになり、同じところで詰まる）。
+ *
+ * 書き出すプログラムは1バイトも変わらない（足すのはコメントだけ）ので、
+ * 上の「実行時の検証を無くす」理由・実測値も、Worker の大きさもそのまま。
+ * 配列を `JSON.parse` の文字列で持つ案もあったが、esbuild で縮めて gzip した
+ * 大きさが 515.0 KiB → 516.8 KiB と、縮め方しだいで増えるので採らなかった。
+ *
  * 実行は `npm run gen:content`（`scripts/generate_content_index.mjs` 経由）。
  * ここが TypeScript なのは `src/content/schema.ts` を読むためで、素の node からは
  * 直接 import できない。だから mjs 側が tsx を噛ませて呼ぶ。
@@ -91,7 +123,9 @@ export function buildGeneratedSource(): string {
 
   const body = items.map((item) => `  // ${item.file}\n  ${JSON.stringify(item.data)},`).join("\n");
 
-  return `/**
+  return `// eslint-disable-next-line @typescript-eslint/ban-ts-comment -- 生成物の型の検査を外す（理由は下）
+// @ts-nocheck
+/**
  * 自動生成。手で編集しない（\`npm run gen:content\` で作り直す）。
  *
  * content/ の JSON を **contentSchema に通した形で** バンドルへ焼き込んだもの。
@@ -99,6 +133,11 @@ export function buildGeneratedSource(): string {
  * 無い）、同時に **実行時の検証を無くす**ためのファイルでもある
  * （scripts/lib/bake_content.ts に理由と実測値）。
  * ずれていたら \`npm run lint:content\` が error で落とす。
+ *
+ * 先頭の \`@ts-nocheck\` は、語が増えると配列の型の計算が上限を超えて
+ * \`npm run typecheck\` が TS2590 で落ちるのを防ぐためのもの。型は下の注釈
+ * （\`readonly unknown[]\`）だけを使うので、外して失うものは無い
+ * （理由と実測値は scripts/lib/bake_content.ts）。
  */
 
 /** 検証ずみ・既定値ずみの教材（読み手はそのまま使ってよい — src/lib/content.ts）。 */
