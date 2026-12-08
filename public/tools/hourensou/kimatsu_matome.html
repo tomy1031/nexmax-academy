@@ -405,6 +405,8 @@
   #word-popover .wp-en{display:block;margin-top:.375rem;padding-top:.375rem;border-top:1px solid #dcebf5;
     color:#5a7089;font-size:11px;font-weight:600;}
   #word-popover ruby rt{color:#5a7089;}
+  /* 吹き出しは 読みを 引く 所なので、ふりがな OFF でも 読みを 出す（アプリの 吹き出しも 同じ） */
+  body.no-furi #word-popover rt{visibility:visible;}
 </style>
 </head>
 <body>

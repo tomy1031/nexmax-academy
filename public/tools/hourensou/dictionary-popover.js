@@ -212,13 +212,29 @@
     return out + esc(src.slice(plainStart));
   }
 
+  /**
+   * 見出しの 語。漢字の ある 語は 読みを ルビで 上に 付ける（必ず守るルール2）。
+   * アプリは 読みを 語の 横に 置くが、それだと 漢字が ルビの 外に 出て、
+   * e2e の「ルビの 外の 漢字」に 数えられた（2026-12-08、報告の カートの「進捗」）。
+   * 漢字の ない 語（ID・おりまして など）は アプリと 同じく 横に 読みを 添える。
+   */
+  function headingHtml(entry) {
+    const term = String(entry.term == null ? "" : entry.term);
+    const reading = String(entry.reading == null ? "" : entry.reading);
+    if ([...term].some((c) => KANJI.test(c))) {
+      return "<ruby>" + esc(term) + "<rt>" + esc(reading) + "</rt></ruby>";
+    }
+    return (
+      esc(term) +
+      (reading && reading !== term ? '<span class="wp-reading">' + esc(reading) + "</span>" : "")
+    );
+  }
+
   function popoverHtml(entry) {
     return (
       '<span class="wp-term">' +
-      esc(entry.term) +
-      '<span class="wp-reading">' +
-      esc(entry.reading) +
-      "</span></span>" +
+      headingHtml(entry) +
+      "</span>" +
       '<span class="wp-ja">' +
       rubyHtml(entry.explanationJa, entry.furigana) +
       "</span>" +
@@ -282,6 +298,8 @@
     function close() {
       anchor = null;
       box.classList.add("hidden");
+      // 閉じた 吹き出しの 字を ページに 残さない（アプリも 閉じれば 描かない）
+      box.innerHTML = "";
     }
     /** ことばの 上に 出す。上に 入らない ときだけ 下へ。左右は 画面から はみ出さない。 */
     function place() {

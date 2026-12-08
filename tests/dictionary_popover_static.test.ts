@@ -34,6 +34,7 @@ interface NexDict {
   rubyOnly(source: string): string;
   rubyHtml(text: string, furigana: readonly (readonly [string, string])[]): string;
   plain(text: string): string;
+  popoverHtml(entry: DictionaryEntry): string;
 }
 
 const DIR = join("public", "tools", "hourensou");
@@ -218,6 +219,19 @@ describe("ポップアップ辞書：まなびの島の 中身", () => {
       ),
     })).filter((x) => x.kanji.length > 0);
     expect(bare).toEqual([]);
+  });
+
+  it("吹き出し 全体（見出しの 語も）に 裸の 漢字が 残らない（e2e の ルビの 外の 漢字の 見方と 同じ）", () => {
+    // 2026-12-08 CI の e2e で、開いた 吹き出しの 見出し「進捗」が ルビの 外に 出て 落ちた
+    const bare = DICT.map((e) => ({
+      term: e.term,
+      kanji: [...outsideRuby(NEX.popoverHtml(e))].filter((c) => KANJI.test(c)),
+    })).filter((x) => x.kanji.length > 0);
+    expect(bare).toEqual([]);
+    // 漢字の ない 見出しは 横に 読みを 添える（同じ なら 添えない）
+    expect(NEX.popoverHtml({ ...DICT[0]!, term: "ID", reading: "あいでぃー" })).toContain(
+      '<span class="wp-reading">あいでぃー</span>',
+    );
   });
 
   it("N4 より 難しい 語と 文法が 辞書に あり、ページで 下線に なる", () => {
@@ -433,6 +447,8 @@ describe("ポップアップ辞書（静的ページ用）：ページに つな
     // 枠（iframe）の 外へ 出た
     page.fire("mouseout", { relatedTarget: null });
     expect(page.hidden()).toBe(true);
+    // 閉じた 吹き出しの 字は ページに 残さない
+    expect(page.box.innerHTML).toBe("");
     // 開き直して、「戻る」で 画面ごと 隠れた あとに スクロールが 来る
     page.fire("mouseover");
     expect(page.hidden()).toBe(false);
