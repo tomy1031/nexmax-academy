@@ -41,7 +41,7 @@ const win: Rec = {};
 new Function("window", readFileSync(join(DIR, "dictionary-popover.js"), "utf8"))(win);
 new Function("window", readFileSync(join(DIR, "kimatsu_matome.data.js"), "utf8"))(win);
 const NEX = win.NexDict as NexDict;
-const DATA = win.KIMATSU_MATOME as { carts: Rec[] };
+const DATA = win.KIMATSU_MATOME as { carts: Rec[]; hello?: unknown };
 const DICT = JSON.parse(
   readFileSync(join("public", "dictionary", "learner.json"), "utf8"),
 ) as DictionaryEntry[];
@@ -61,6 +61,8 @@ function pageSegments(): Segment[] {
       out.push({ where, source, skip: Array.isArray(skip) ? (skip as string[]) : undefined });
   };
   const pointText = (p: unknown) => (p && typeof p === "object" ? (p as Rec).text : p);
+  // ホームの ふきだし（T(D.hello)）。辞書が 届く 前に 必ず 描かれる
+  add("hello", DATA.hello);
   for (const cart of DATA.carts) {
     const id = String(cart.id);
     add(`${id}.point`, cart.point);
@@ -76,6 +78,10 @@ function pageSegments(): Segment[] {
     });
     (cart.questions as Rec[]).forEach((q, i) => {
       add(`${id}.q${i}`, q.q, q.noDict);
+      // 語群の 問いの 文（ページと 同じく（1）の 所で 切って、切れ端ごとに T(p,q.noDict)）
+      String(q.sentence ?? "")
+        .split(/[（(]\s*\d+\s*[）)]/)
+        .forEach((p, j) => add(`${id}.q${i}.sentence${j}`, p, q.noDict));
       add(`${id}.q${i}.explain`, q.explain);
       add(`${id}.q${i}.fig`, q.figCap);
     });
@@ -92,6 +98,29 @@ const SEGMENTS = pageSegments();
 /** 当たった 語・位置・長さを 1本の 文字に（くらべる ため）。 */
 const key = (list: readonly Matched[]) =>
   list.map((m) => `${m.entry.term}@${m.at}+${m.length}`).join(" ");
+
+/** 下線の 付いた 所を、ルビ記法を 外した 文の 位置 [始め, 終わり, 字] で 返す。 */
+function underlined(html: string): [number, number, string][] {
+  const unesc = (t: string) =>
+    t
+      .replace(/&lt;/g, "<")
+      .replace(/&gt;/g, ">")
+      .replace(/&quot;/g, '"')
+      .replace(/&#39;/g, "'")
+      .replace(/&amp;/g, "&");
+  const out: [number, number, string][] = [];
+  let text = "";
+  let open = -1;
+  for (const m of html.replace(/<rt>.*?<\/rt>/g, "").matchAll(/<[^>]+>|[^<]+/g)) {
+    const piece = m[0];
+    if (piece.startsWith('<span class="vocab-term"')) open = text.length;
+    else if (piece === "</span>" && open !== -1) {
+      out.push([open, text.length, text.slice(open)]);
+      open = -1;
+    } else if (!piece.startsWith("<")) text += unesc(piece);
+  }
+  return out;
+}
 
 /** 吹き出し・下線を 外して、ルビの 外に ある 字だけ（裸の 漢字を 探す ため）。 */
 const outsideRuby = (html: string) =>
@@ -238,18 +267,33 @@ describe("ポップアップ辞書：まなびの島の 中身", () => {
     expect(withSkip.length).toBe(6);
     const leaks: string[] = [];
     for (const { where, source, skip } of withSkip) {
-      const terms = [...NEX.annotate(source, DICT, skip).matchAll(/data-term="([^"]+)"/g)].map(
-        (m) => m[1],
-      );
+      const text = NEX.plain(source);
+      const lines = underlined(NEX.annotate(source, DICT, skip));
       for (const one of skip ?? []) {
         const term = NEX.plain(one);
         // 書いた 語が 辞書に 無ければ 外しても 意味が ない（空回り）
         if (!DICT.some((e) => e.term === term)) leaks.push(`${where}: 辞書に 無い ${term}`);
-        if (!NEX.plain(source).includes(term)) leaks.push(`${where}: 問いに 無い ${term}`);
-        if (terms.includes(term)) leaks.push(`${where}: ${term} に 下線が 付いた`);
+        const at = text.indexOf(term);
+        if (at === -1) leaks.push(`${where}: 問いに 無い ${term}`);
+        // 見出しが ちがっても（長い 語・語幹の 語）、その 字に 重なる 下線が あれば 漏れ
+        for (const [from, to, shown] of lines) {
+          for (let i = at; i !== -1; i = text.indexOf(term, i + 1)) {
+            if (from < i + term.length && i < to)
+              leaks.push(`${where}: ${term} が「${shown}」で 見える`);
+          }
+        }
       }
     }
     expect(leaks).toEqual([]);
+  });
+
+  it("外した 語を 含む 長い 語にも 下線を 付けない（「検討」を 外せば「再検討」も 外れる）", () => {
+    const source = "この {案|あん}は {再検討|さいけんとう}します。";
+    expect(DICT.some((e) => e.term === "再検討")).toBe(true);
+    // 外さなければ「再検討」に 下線が 付く（空回り でない ことの 確かめ）
+    expect(underlined(NEX.annotate(source, DICT)).map((l) => l[2])).toContain("再検討");
+    const shown = underlined(NEX.annotate(source, DICT, ["{検討|けんとう}"])).map((l) => l[2]);
+    expect(shown.some((s) => s.includes("検討"))).toBe(false);
   });
 
   it("選択肢・カード・ごぐんには 下線を 付けない（押す 所に 重ねない）", () => {
@@ -261,5 +305,154 @@ describe("ポップアップ辞書：まなびの島の 中身", () => {
     expect(HTML.match(/T\(q\.q,q\.noDict\)/g)?.length).toBe(5);
     expect(HTML.match(/T\(s\.prompt,s\.noDict\)/g)?.length).toBe(3);
     expect(HTML.match(/T\(q\.explain\)|T\(s\.explain\)/g)?.length).toBe(8);
+  });
+});
+
+/*
+ * ページに つないだ ときの 動き（mount）。jsdom が 無いので、ブラウザの 代わりに
+ * 要る 所だけの 小さな 部品を 渡す。
+ */
+interface Live extends NexDict {
+  text(source: string, skip?: string[]): string;
+  mount(options: { url: string }): Promise<unknown>;
+}
+type Handler = (event: Rec) => void;
+interface WaitSpan {
+  dataset: { src: string; skip: string };
+  innerHTML: string;
+  waiting: boolean;
+  classList: { remove(name: string): void };
+}
+
+function fakePage(hover: boolean) {
+  const w: Rec = {};
+  new Function("window", readFileSync(join(DIR, "dictionary-popover.js"), "utf8"))(w);
+  const handlers = new Map<string, Handler>();
+  // ページの 最初は 隠れて いる（className = "hidden"）
+  const classes = new Set<string>(["hidden"]);
+  const box = {
+    id: "",
+    className: "",
+    innerHTML: "",
+    offsetHeight: 80,
+    offsetWidth: 240,
+    style: {} as Rec,
+    setAttribute() {},
+    classList: {
+      add: (name: string) => classes.add(name),
+      remove: (name: string) => classes.delete(name),
+    },
+  };
+  const spans: WaitSpan[] = [];
+  w.document = {
+    getElementById: () => null,
+    createElement: () => box,
+    body: { appendChild() {}, contains: () => true },
+    addEventListener: (type: string, fn: Handler) => handlers.set(type, fn),
+    querySelectorAll: (sel: string) => (sel === ".nd-wait" ? spans.filter((s) => s.waiting) : []),
+  };
+  w.addEventListener = (type: string, fn: Handler) => handlers.set(`window:${type}`, fn);
+  w.innerWidth = 390;
+  w.matchMedia = () => ({ matches: hover });
+  w.fetch = async () => ({ ok: true, json: async () => DICT });
+  const unesc = (t: string) =>
+    t
+      .replace(/&lt;/g, "<")
+      .replace(/&gt;/g, ">")
+      .replace(/&quot;/g, '"')
+      .replace(/&#39;/g, "'")
+      .replace(/&amp;/g, "&");
+  /** 描いた HTML を、ブラウザが 読んだ ように 部品に する（属性の 字は 元に 戻る）。 */
+  const put = (html: string) => {
+    for (const m of html.matchAll(
+      /<span class="nd-wait" data-src="([^"]*)" data-skip="([^"]*)">/g,
+    )) {
+      const span: WaitSpan = {
+        dataset: { src: unesc(m[1] ?? ""), skip: unesc(m[2] ?? "") },
+        innerHTML: "",
+        waiting: true,
+        classList: { remove: () => (span.waiting = false) },
+      };
+      spans.push(span);
+    }
+  };
+  /** 下線の 語の 代わり。 */
+  let rect = { top: 300, bottom: 320, left: 100, width: 60, height: 20 };
+  const word = {
+    dataset: { term: "名刺交換" },
+    closest: () => word,
+    matches: () => false,
+    getBoundingClientRect: () => rect,
+  };
+  const fire = (type: string, event: Rec = {}) => handlers.get(type)?.({ target: word, ...event });
+  return {
+    live: w.NexDict as Live,
+    spans,
+    put,
+    fire,
+    word,
+    box,
+    hidden: () => classes.has("hidden"),
+    hide: () => (rect = { top: 0, bottom: 0, left: 0, width: 0, height: 0 }),
+  };
+}
+
+describe("ポップアップ辞書（静的ページ用）：ページに つないだ ときの 動き", () => {
+  it("辞書が 届く 前に 描いた 文も、届いた あとで 同じ 下線に なる（ホームの ふきだし・noDict の 問い）", async () => {
+    const page = fakePage(false);
+    const targets = SEGMENTS.filter((s) => s.where === "hello" || s.skip?.length);
+    expect(targets.length).toBe(7);
+    for (const { source, skip } of targets) {
+      const html = page.live.text(source, skip);
+      expect(html.startsWith('<span class="nd-wait"')).toBe(true);
+      // 届く 前は ルビだけ（字は 届いた 後と 同じ）
+      expect(html).toContain(NEX.rubyOnly(source));
+      page.put(html);
+    }
+    await page.live.mount({ url: "/dictionary/learner.json" });
+    expect(page.spans.map((s) => s.innerHTML)).toEqual(
+      targets.map(({ source, skip }) => NEX.annotate(source, DICT, skip)),
+    );
+    expect(page.spans.every((s) => !s.waiting)).toBe(true);
+    // 届いた あとに 描く 文は はじめから 下線つき
+    const first = targets[0]!;
+    expect(page.live.text(first.source, first.skip)).toBe(
+      NEX.annotate(first.source, DICT, first.skip),
+    );
+  });
+
+  it("マウスの きかい：枠の 外へ 出たら 閉じる・画面ごと 隠れたら 閉じる", async () => {
+    const page = fakePage(true);
+    await page.live.mount({ url: "/dictionary/learner.json" });
+    page.fire("mouseover");
+    expect(page.hidden()).toBe(false);
+    expect(page.box.innerHTML).toContain("名刺交換");
+    // 枠の 中の 別の 所へ 移った だけ（相手が いる）なら ここでは 閉じない
+    page.fire("mouseout", { relatedTarget: {} });
+    expect(page.hidden()).toBe(false);
+    // 枠（iframe）の 外へ 出た
+    page.fire("mouseout", { relatedTarget: null });
+    expect(page.hidden()).toBe(true);
+    // 開き直して、「戻る」で 画面ごと 隠れた あとに スクロールが 来る
+    page.fire("mouseover");
+    expect(page.hidden()).toBe(false);
+    page.hide();
+    page.fire("window:scroll");
+    expect(page.hidden()).toBe(true);
+  });
+
+  it("指の きかい：1回目の タップで 開き、2回目で 閉じる（フォーカスでは 開かない）", async () => {
+    const page = fakePage(false);
+    await page.live.mount({ url: "/dictionary/learner.json" });
+    // タップでは :focus-visible に ならない
+    page.fire("focusin");
+    expect(page.hidden()).toBe(true);
+    page.fire("click");
+    expect(page.hidden()).toBe(false);
+    // 指の きかいの まねの mouseout では 閉じない
+    page.fire("mouseout", { relatedTarget: null });
+    expect(page.hidden()).toBe(false);
+    page.fire("click");
+    expect(page.hidden()).toBe(true);
   });
 });

@@ -4551,6 +4551,10 @@
         [
           "静かに",
           "しずかに"
+        ],
+        [
+          "対応",
+          "たいおう"
         ]
       ]
     },
@@ -22118,7 +22122,7 @@
       "id": "jiko_pr",
       "term": "自己PR",
       "reading": "じこぴーあーる",
-      "romaji": "jikopiiaaru",
+      "romaji": "jiko piiaaru",
       "meaningJa": "自分の よい ところや できる ことを、相手に 伝える ことです。",
       "englishTerm": "Self-promotion (your strengths)",
       "example": "面接で 自己PRを します。",
@@ -22504,7 +22508,7 @@
       "term": "流れ",
       "reading": "ながれ",
       "romaji": "nagare",
-      "meaningJa": "ことが 進んで いく 順番です。",
+      "meaningJa": "仕事などが 進んで いく 順番です。",
       "englishTerm": "Flow / Sequence",
       "example": "仕事の 流れを 覚えます。",
       "furigana": [
@@ -22860,7 +22864,7 @@
       "reading": "じちょう",
       "romaji": "jichou",
       "meaningJa": "部長の 次の 立場の 人です。部長を 助けます。",
-      "englishTerm": "Deputy manager",
+      "englishTerm": "Deputy General Manager",
       "example": "次長に 報告します。",
       "furigana": [
         [
@@ -23077,7 +23081,7 @@
       "term": "お酌",
       "reading": "おしゃく",
       "romaji": "oshaku",
-      "meaningJa": "人の コップに 飲みものを ついで あげる ことです。",
+      "meaningJa": "飲み会などで、人の コップに 飲みものを 入れる ことです。",
       "englishTerm": "Pouring drinks for others",
       "example": "上司に お酌を します。",
       "furigana": [
@@ -23096,6 +23100,14 @@
         [
           "酌",
           "しゃく"
+        ],
+        [
+          "飲み会",
+          "のみかい"
+        ],
+        [
+          "入れる",
+          "いれる"
         ]
       ]
     },
@@ -23625,7 +23637,7 @@
       "term": "期待",
       "reading": "きたい",
       "romaji": "kitai",
-      "meaningJa": "「こう なると いいな」と 思って 待つ ことです。",
+      "meaningJa": "「こう なる はず」「こう なって ほしい」と 思う ことです。「期待する 結果」は、本当は こう なる はずの 結果です。",
       "englishTerm": "Expectation",
       "example": "期待する 結果を 書きます。",
       "furigana": [
@@ -23634,20 +23646,20 @@
           "かきます"
         ],
         [
-          "思って",
-          "おもって"
-        ],
-        [
-          "待つ",
-          "まつ"
-        ],
-        [
           "結果",
           "けっか"
         ],
         [
           "期待",
           "きたい"
+        ],
+        [
+          "思う",
+          "おもう"
+        ],
+        [
+          "本当",
+          "ほんとう"
         ]
       ]
     },
@@ -23730,7 +23742,7 @@
       "term": "添える",
       "reading": "そえる",
       "romaji": "soeru",
-      "meaningJa": "大切な ものに、もう 1つ 足す ことです。",
+      "meaningJa": "メインの ものに、小さな ものを 足す ことです。",
       "englishTerm": "To add (as a supplement)",
       "example": "メールに 一言 添えます。",
       "furigana": [
@@ -23739,16 +23751,16 @@
           "そえます"
         ],
         [
-          "大切",
-          "たいせつ"
-        ],
-        [
           "足す",
           "たす"
         ],
         [
           "一言",
           "ひとこと"
+        ],
+        [
+          "小さな",
+          "ちいさな"
         ]
       ]
     },
@@ -23757,17 +23769,13 @@
       "term": "抱える",
       "reading": "かかえる",
       "romaji": "kakaeru",
-      "meaningJa": "こまった ことを、だれにも 言わずに 自分だけで 持って いる ことです。",
-      "englishTerm": "To keep (a problem) to oneself",
+      "meaningJa": "こまった ことを 持って いる ことです。「一人で 抱える」は、だれにも 言わないで 自分だけで なんとか しようと する ことです。",
+      "englishTerm": "To have (a problem) / carry (a burden)",
       "example": "一人で 問題を 抱えないで ください。",
       "furigana": [
         [
           "抱えないで",
           "かかえないで"
-        ],
-        [
-          "言わずに",
-          "いわずに"
         ],
         [
           "持って",
@@ -23788,6 +23796,14 @@
         [
           "人",
           "ひと"
+        ],
+        [
+          "言わないで",
+          "いわないで"
+        ],
+        [
+          "抱える",
+          "かかえる"
         ]
       ]
     },
@@ -24295,7 +24311,7 @@
       "id": "mi_ni_tsukeru",
       "term": "身に つける",
       "reading": "みに つける",
-      "romaji": "mini tsukeru",
+      "romaji": "mi ni tsukeru",
       "meaningJa": "練習して、自分の ものに する ことです。",
       "englishTerm": "To learn / master (a skill)",
       "example": "ビジネスの マナーを 身に つけます。",
@@ -24357,7 +24373,7 @@
       "id": "atama_wo_sageru",
       "term": "頭を 下げる",
       "reading": "あたまを さげる",
-      "romaji": "atamao sageru",
+      "romaji": "atama o sageru",
       "meaningJa": "おじぎを する ことです。",
       "englishTerm": "To bow",
       "example": "深く 頭を 下げます。",
@@ -24423,7 +24439,7 @@
       "id": "aru_uchi_ni",
       "term": "ある うちに",
       "reading": "ある うちに",
-      "romaji": "aru uchini",
+      "romaji": "aru uchi ni",
       "meaningJa": "「〜うちに」は、その ようすが かわる 前に、と いう 意味です。「時間が ある うちに」は、時間が なくなる 前に です。",
       "englishTerm": "While there is still (time)",
       "example": "時間が ある うちに 相談します。",
@@ -24612,39 +24628,23 @@
       "romaji": "orimashite",
       "meaningJa": "「〜て いて」の とても ていねいな 言い方です。",
       "englishTerm": "(humble) be … (and so)",
-      "example": "ただ今 会議に 出て おりまして、あとで 電話します。",
+      "example": "いま 名刺を 切らして おりまして、すみません。",
       "furigana": [
-        [
-          "話します",
-          "はなします"
-        ],
         [
           "言い方",
           "いいかた"
         ],
         [
-          "会議",
-          "かいぎ"
-        ],
-        [
-          "電話",
-          "でんわ"
-        ],
-        [
-          "出て",
-          "でて"
-        ],
-        [
-          "話",
-          "はなし"
-        ],
-        [
-          "今",
-          "いま"
-        ],
-        [
           "方",
           "かた"
+        ],
+        [
+          "名刺",
+          "めいし"
+        ],
+        [
+          "切らして",
+          "きらして"
         ]
       ]
     },
@@ -24761,7 +24761,7 @@
       "id": "ma_ni_au_spaced",
       "term": "間に 合う",
       "reading": "まに あう",
-      "romaji": "mani au",
+      "romaji": "ma ni au",
       "meaningJa": "決めた 時間までに できる ことです。「間に 合わない」は、時間までに できない ことです。",
       "englishTerm": "To be in time (make the deadline)",
       "example": "締切に 間に 合います。",

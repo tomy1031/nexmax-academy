@@ -1688,7 +1688,7 @@ export const GLOSSARY = [
   {
     term: "流れ",
     reading: "ながれ",
-    meaning: "ことが 進んで いく 順番です。",
+    meaning: "仕事などが 進んで いく 順番です。",
     en: "Flow / Sequence",
   },
   { term: "名前", reading: "なまえ", meaning: "その 人を よぶ ときの 言葉です。", en: "Name" },

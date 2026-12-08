@@ -144,14 +144,22 @@
 
   /**
    * ルビ記法の 文を、辞書の ことばに 下線を 付けた HTML に する。
-   * `skip` に 入れた 見出しは 下線を 付けない（吹き出しが 答えを 見せて しまう 問い）。
+   * `skip` に 入れた 語には 下線を 付けない（吹き出しが 答えを 見せて しまう 問い）。
    * 外した 所に 短い 語が 当たり直さない よう、当てて から 外す。
+   * 見出しではなく **文の 中の 位置**で 外す——「検討」を 外しても「再検討」「検討中」が
+   * 長い 語として 勝つと、別の 見出しで 同じ 答えが 見えて しまう ため。
    */
   function annotate(source, entries, skip) {
     const parsed = parse(source);
-    const skipped = new Set((skip || []).map(plain));
+    const hidden = [];
+    for (const word of (skip || []).map(plain)) {
+      if (!word) continue;
+      for (let at = parsed.text.indexOf(word); at !== -1; at = parsed.text.indexOf(word, at + 1)) {
+        hidden.push([at, at + word.length]);
+      }
+    }
     const matches = findTerms(parsed.text, entries, parsed.noCut).filter(
-      (m) => !skipped.has(m.entry.term),
+      (m) => !hidden.some(([from, to]) => m.at < to && from < m.at + m.length),
     );
     let out = "";
     let cursor = 0;
@@ -281,6 +289,8 @@
       // 問題を 描き直すと ことばごと 消える
       if (!doc.body.contains(anchor)) return close();
       const rect = anchor.getBoundingClientRect();
+      // 画面ごと 隠れた（「戻る」で ホームへ 出た など）。左上に 残さない
+      if (rect.width === 0 && rect.height === 0) return close();
       const height = box.offsetHeight;
       const width = box.offsetWidth;
       const below = rect.top < height + EDGE_MARGIN;
@@ -295,6 +305,11 @@
       const el = event.target.closest && event.target.closest(".vocab-term");
       if (el && el !== anchor) open(el);
       else if (!el && anchor) close();
+    });
+    // ページは アプリの 中の 枠（iframe）。語から 枠の 外へ 速く 出ると 上の mouseover が
+    // 来ないので、外へ 出た ことで 閉じる（dictionary-text.tsx の onMouseLeave と 同じ 役目）
+    doc.addEventListener("mouseout", (event) => {
+      if (canHover() && anchor && !event.relatedTarget) close();
     });
     doc.addEventListener("click", (event) => {
       const el = event.target.closest && event.target.closest(".vocab-term");
