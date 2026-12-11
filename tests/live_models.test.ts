@@ -38,42 +38,40 @@ describe("たいわに使うモデルの選び方", () => {
 });
 
 /**
- * 4 Live を たいわと 音声づくりの 先頭に する（2026-12-03。前は 3.8・2026-09-16）
+ * 4 Live を Live の 先頭に する（2026-12-03。前は 3.8・2026-09-16）
  *
  * Live の つなぎは 3つ（たいわ・音声づくり・見かた）あり、一覧も 3つ ある。
- * 先頭が ちがう のは **見かただけ**で、わざと（下の 了承）。
  *
  * このテストの 期待値を 3.8 から 4 に 書き換えるのは tomy さんの 了承ずみ
  *（2026-12-03「書き換えてよい」。控えの 並びは「4 → 3.8 → 3.1」を 選んだ。
  * 「3.8のつぎは3.5のはず」と 聞いて 調べたが、会話に 使える 3.5 の Live は 無かった——
  * 3.5 は 通訳 専用と 文字起こし 専用だけ）。
  * 鍵ありで ためした あと、同じ日に「たいわと 音声づくりを 4 に」を 選んだ——AIの みかたは
- * 4 が 同じ 見かたを 二重に 送る ことが あった ので 3.8 の まま（`src/lib/ai/models.ts`）。
+ * 4 が 同じ 見かたを 二重に 送る ことが あった ので、いったん 3.8 の まま に した。
+ *
+ * AIの みかたも 4 から ためす 形に 書き換えるのは、同じ日の tomy さんの 了承ずみ
+ *（2026-12-03「書き換えてよい」・要望 #830）。古い 呼び出しを 捨てる 守り
+ *（`src/lib/ai/live-tool-turns.ts`）を 入れてから 4 を 先頭に した。
  */
-describe("Live の 先頭は 4（AIの みかたは 3.8）", () => {
+describe("Live の 先頭は 4（AIの みかたも 守りを 入れて 4）", () => {
   it("たいわと 音声づくりは gemini-4-live から ためす", () => {
     expect(LIVE_TALK_MODELS[0]).toBe("gemini-4-live");
     expect(LIVE_TTS_MODELS[0]).toBe("gemini-4-live");
     expect(DEFAULT_LIVE_TALK_MODEL).toBe("gemini-4-live");
   });
 
-  it("AIの みかたは 二重の 見かたへの 守りが 入るまで 3.8 から ためし、4 は 入れない", () => {
-    expect(LIVE_TEXT_MODELS[0]).toBe("gemini-3.8-live");
-    expect(LIVE_TEXT_MODELS).not.toContain("gemini-4-live");
+  it("AIの みかたも 二重の 見かたへの 守りを 入れて gemini-4-live から ためす", () => {
+    expect(LIVE_TEXT_MODELS[0]).toBe("gemini-4-live");
   });
 
   it("4 に つながらない 鍵の ために、3.8 → 3.1 の 順で 控えを 残す", () => {
-    for (const list of [LIVE_TALK_MODELS, LIVE_TTS_MODELS]) {
+    for (const list of [LIVE_TALK_MODELS, LIVE_TTS_MODELS, LIVE_TEXT_MODELS]) {
       expect(list.slice(0, 3)).toEqual([
         "gemini-4-live",
         "gemini-3.8-live",
         "gemini-3.1-flash-live-preview",
       ]);
     }
-    expect(LIVE_TEXT_MODELS.slice(0, 2)).toEqual([
-      "gemini-3.8-live",
-      "gemini-3.1-flash-live-preview",
-    ]);
   });
 
   it("3.8 に つながらない 鍵の ために、3.1 を 控えとして 残す", () => {

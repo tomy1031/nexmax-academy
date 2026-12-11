@@ -17,6 +17,7 @@ import {
 } from "@/lib/ai/claude-review";
 import { liveDebug } from "@/lib/ai/live-debug";
 import { createLiveToken } from "@/lib/ai/live-token";
+import { createToolTurns, silentToolResponse } from "@/lib/ai/live-tool-turns";
 import { LIVE_TEXT_MODELS } from "@/lib/ai/models";
 import {
   ASAKAI_JUDGE_SYSTEM,
@@ -123,8 +124,25 @@ export interface JudgeRequest {
 export type JudgeApiResult =
   { ok: true; judge: JudgeResult; model: string } | { ok: false; reason: string };
 
-/** 1つの 頼みの 返事を 待つ 上限。 */
-const REPLY_TIMEOUT_MS = 12_000;
+/** 1つの 頼みの 返事を 待つ 上限（鍵ありの 通し検証も 同じ 値で 見る）。 */
+export const REPLY_TIMEOUT_MS = 12_000;
+
+/**
+ * 同じ 接続で 続けて 頼む とき、前の ターンの 言い終わりを 待つ 上限（要望 #830）。
+ *
+ * ふだんは 答えの すぐ あとに 言い終わりが 来るので、待つのは 漢字の 言い直しなど
+ * 続けて 頼む ときの 1秒 足らず。過ぎたら その 接続は 使わず、呼ぶ 側が 張り直す。
+ * 鍵ありの 通し検証（`tests/e2e/live-models.ai.spec.ts`）も 同じ 値で 見る。
+ */
+export const DRAIN_TIMEOUT_MS = 8_000;
+
+/**
+ * 言い終わったあと、相手が 何も 送って こないのを 見る 時間（要望 #830）。
+ *
+ * 空の 返事への 反応の ターンが、次の 頼みと 入れちがいで 始まるのを 避ける。
+ * 続けて 頼む とき（漢字の 言い直し など）だけ、この ぶん 待つ。
+ */
+export const QUIET_MS = 500;
 
 /**
  * つないで したくが 済むまでの 上限（過ぎたら つぎの モデル名を ためす）。
@@ -329,7 +347,7 @@ async function askAsakai(
     if (!opened.ok) return { ok: false, reason: opened.reason };
     if (gaveUp()) return { ok: false, reason: "timeout" };
     mine = opened.session;
-    const args = await mine.ask(buildAsakaiJudgePrompt(context));
+    const args = await mine.ask(buildAsakaiJudgePrompt(context), () => !gaveUp());
     const judge = parseAsakaiJudge(
       args,
       facts,
@@ -468,10 +486,14 @@ async function askQuizReview(
   if (gaveUp()) return { ok: false, reason: "timeout" };
   const session = opened.session;
   try {
-    let review = parseQuizReview(await session.ask(buildQuizReviewPrompt(context)), context);
+    const stillWanted = () => !gaveUp();
+    let review = parseQuizReview(
+      await session.ask(buildQuizReviewPrompt(context), stillWanted),
+      context,
+    );
     if (review && needsKanjiRetry(review)) {
       const again = parseQuizReview(
-        await session.ask(buildQuizReviewPrompt(context, true)),
+        await session.ask(buildQuizReviewPrompt(context, true), stillWanted),
         context,
       );
       // 2回目が 崩れて いたら 1回目を 使う（読めない 文は 画面が 落とす）
@@ -572,9 +594,12 @@ async function askBugReview(
   if (gaveUp()) return { ok: false, reason: "timeout" };
   const session = opened.session;
   try {
-    let review = parseBugReview(await session.ask(buildBugReviewPrompt(context)));
+    const stillWanted = () => !gaveUp();
+    let review = parseBugReview(await session.ask(buildBugReviewPrompt(context), stillWanted));
     if (review && needsKanjiRetry(review)) {
-      const again = parseBugReview(await session.ask(buildBugReviewPrompt(context, true)));
+      const again = parseBugReview(
+        await session.ask(buildBugReviewPrompt(context, true), stillWanted),
+      );
       if (again) review = again;
     }
     if (!review) return { ok: false, reason: "badShape" };
@@ -631,7 +656,7 @@ export async function requestNovelJudge(
       if (!opened.ok) return { ok: false, reason: opened.reason };
       if (gaveUp) return { ok: false, reason: "timeout" };
       mine = opened.session;
-      const judgment = parseNovelJudgment(await mine.ask(prompt), utterance);
+      const judgment = parseNovelJudgment(await mine.ask(prompt, () => !gaveUp), utterance);
       return judgment
         ? { ok: true, judgment, model: mine.model }
         : { ok: false, reason: "badShape" };
@@ -693,7 +718,7 @@ export async function requestLinkJudge(key: string, prompt: string): Promise<Lin
       if (!opened.ok) return { ok: false, reason: opened.reason };
       if (gaveUp) return { ok: false, reason: "timeout" };
       mine = opened.session;
-      const args = readLinkJudgeArgs(await mine.ask(prompt));
+      const args = readLinkJudgeArgs(await mine.ask(prompt, () => !gaveUp));
       return args ? { ok: true, args, model: mine.model } : { ok: false, reason: "badShape" };
     } catch (error) {
       if (mine && SLOTS.link.session === mine) dropSlot(SLOTS.link);
@@ -840,8 +865,12 @@ class JudgeError extends Error {
 
 interface JudgeSession {
   readonly model: string;
-  /** 1つ 頼んで、道具の 引数（見かた）を 受け取る。 */
-  readonly ask: (prompt: string) => Promise<Record<string, unknown>>;
+  /**
+   * 1つ 頼んで、道具の 引数（見かた）を 受け取る。
+   * `stillWanted` は 前の ターンの 言い終わりを 待った あと、送る 直前に 見る
+   *（呼ぶ 側が 待ちを 諦めて いたら 送らない）。
+   */
+  readonly ask: (prompt: string, stillWanted?: () => boolean) => Promise<Record<string, unknown>>;
   readonly close: () => void;
   readonly alive: () => boolean;
 }
@@ -997,8 +1026,12 @@ async function openJudge(apiKey: string, kind: SlotKind, key: string): Promise<O
   const slot = SLOTS[kind];
   const live = slot.session;
   if (live?.alive() && slot.key === key) return { ok: true, session: live };
-  // しつもんが 変わった（＝前の 話の 続きに しない）
-  if (live && slot.key !== key) dropSlot(slot);
+  /*
+   * しつもんが 変わった（＝前の 話の 続きに しない）か、使えなく なった つなぎ。
+   * 使えない つなぎは まだ 開いて いる ことが ある（答えが 来ないまま 期限が 来た など・
+   * 要望 #830）ので、置き去りに せず 閉じる。
+   */
+  if (live && (slot.key !== key || !live.alive())) dropSlot(slot);
   slot.session = null;
   slot.key = key;
   slot.opening ??= connectJudge(apiKey, slot);
@@ -1048,8 +1081,6 @@ async function openSession(auth: string, model: string, slot: Slot): Promise<Jud
   const ai = new GoogleGenAI({ apiKey: auth, apiVersion: "v1beta" });
 
   let alive = true;
-  let settle: ((args: Record<string, unknown>) => void) | null = null;
-  let fail: ((error: Error) => void) | null = null;
   let ready: () => void = () => {};
   const setupDone = new Promise<void>((resolve) => {
     ready = resolve;
@@ -1057,6 +1088,26 @@ async function openSession(auth: string, model: string, slot: Slot): Promise<Jud
   let session: Session | null = null;
   /** したくの 合図を 待つ 門。断られたら 期限を 待たずに 投げる（つぎの モデルへ）。 */
   const gate = createSetupGate<Session>(CONNECT_TIMEOUT_MS);
+  /*
+   * 頼みと 答えの 結びつけ（要望 #830・2026-12-03）。前は 届いた 呼び出しを「いま 待って いる
+   * 1件」の 答えに して いたので、4 Live が 二重に 送ってきた 2回目が 次の 頼みの 答えに
+   * なりえた。送ったあとに届いた最初の1件だけを答えにし、相手が言い終わるまで次を送らない
+   *（くわしくは `src/lib/ai/live-tool-turns.ts`）。
+   */
+  const turns = createToolTurns({
+    send: (prompt) =>
+      session?.sendClientContent({
+        turns: [{ role: "user", parts: [{ text: prompt }] }],
+        turnComplete: true,
+      }),
+    // 返事を 返さないと 相手が 待ちつづける。空の 返事を すぐ 返す（話し出させない形で）
+    respond: (calls) => session?.sendToolResponse?.(silentToolResponse(calls)),
+    makeError: (reason) => new JudgeError(reason),
+    replyTimeoutMs: REPLY_TIMEOUT_MS,
+    drainTimeoutMs: DRAIN_TIMEOUT_MS,
+    quietMs: QUIET_MS,
+    onStale: (call, reason) => liveDebug("judge.stale", `${call.name} ${reason}`, true),
+  });
 
   const connected = ai.live.connect({
     model,
@@ -1076,16 +1127,7 @@ async function openSession(auth: string, model: string, slot: Slot): Promise<Jud
         // 諦めた つなぎ（遅れて つながり、門が 閉じる もの）の 届きものは 捨てる
         if (gate.phase() === "abandoned") return;
         if (isSetupComplete(message)) ready();
-        const call = readToolCall(message);
-        if (!call) return;
-        // 返事を 返さないと 相手が 待ちつづける。空の 返事を すぐ 返す
-        session?.sendToolResponse?.({
-          functionResponses: [{ id: call.id, name: call.name, response: { ok: true } }],
-        });
-        const answer = settle;
-        settle = null;
-        fail = null;
-        answer?.(call.args);
+        turns.onMessage(message);
       },
       /*
        * したくの 前の 切断は「この モデルに 断られた」。SDK の connect は 断られても
@@ -1096,20 +1138,14 @@ async function openSession(auth: string, model: string, slot: Slot): Promise<Jud
         gate.fail("upstream");
         alive = false;
         ready();
-        const bad = fail;
-        settle = null;
-        fail = null;
-        bad?.(new JudgeError("upstream"));
+        turns.close(new JudgeError("upstream"));
       },
       onclose: (event: unknown) => {
         // 使いすぎで 閉じられた ときは その 名前で（学習者の 文言が「つかいすぎ」に なる）
         gate.fail(reasonFromClose(event));
         alive = false;
         ready();
-        const bad = fail;
-        settle = null;
-        fail = null;
-        bad?.(new JudgeError("network"));
+        turns.close(new JudgeError("network"));
       },
     },
   });
@@ -1119,39 +1155,19 @@ async function openSession(auth: string, model: string, slot: Slot): Promise<Jud
 
   return {
     model,
-    alive: () => alive,
+    // 答えが 来ないまま 期限が 来た・言い終わらない 接続も 使わない（遅れた 呼び出しが まだ 来うる）
+    alive: () => alive && turns.usable(),
     close: () => {
       alive = false;
+      turns.close(new JudgeError("network"));
       try {
         session?.close();
       } catch {
         // もう 閉じて いる ものは 閉じられない（それで よい）
       }
     },
-    ask: (prompt: string) =>
-      new Promise<Record<string, unknown>>((resolve, reject) => {
-        if (!alive) {
-          reject(new JudgeError("network"));
-          return;
-        }
-        const timer = setTimeout(() => {
-          settle = null;
-          fail = null;
-          reject(new JudgeError("timeout"));
-        }, REPLY_TIMEOUT_MS);
-        settle = (args) => {
-          clearTimeout(timer);
-          resolve(args);
-        };
-        fail = (error) => {
-          clearTimeout(timer);
-          reject(error);
-        };
-        session?.sendClientContent({
-          turns: [{ role: "user", parts: [{ text: prompt }] }],
-          turnComplete: true,
-        });
-      }),
+    ask: (prompt, stillWanted) =>
+      alive ? turns.ask(prompt, stillWanted) : Promise.reject(new JudgeError("network")),
   };
 }
 
@@ -1168,26 +1184,6 @@ async function withTimeout<T>(work: Promise<T>, ms: number): Promise<T> {
     work,
     new Promise<T>((_, reject) => setTimeout(() => reject(new JudgeError("timeout")), ms)),
   ]);
-}
-
-/** 道具の 呼び出しを 取り出す（形が 変わっても 落ちない ように 必要な ところだけ 見る）。 */
-function readToolCall(
-  message: unknown,
-): { id: string; name: string; args: Record<string, unknown> } | null {
-  if (!message || typeof message !== "object") return null;
-  const calls = (
-    message as { toolCall?: { functionCalls?: { id?: string; name?: string; args?: unknown }[] } }
-  ).toolCall?.functionCalls;
-  for (const call of calls ?? []) {
-    if (call?.args && typeof call.args === "object") {
-      return {
-        id: call.id ?? "",
-        name: call.name ?? "",
-        args: call.args as Record<string, unknown>,
-      };
-    }
-  }
-  return null;
 }
 
 /** 相手の したくが 済んだか（ここから 送ってよい）。 */
