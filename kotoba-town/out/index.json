@@ -13004,5 +13004,467 @@
   "model": "gemini-3.8-live",
   "transcript": "光 の かけら を 持っ て き た か 。 貸し て みろ 。 その 剣 、 まだまだ 化ける ぞ 。",
   "ratio": 1
+ },
+ "ww/ja/v5_hana_after_0": {
+  "hash": "0c7e4fa421",
+  "seconds": 6.196208,
+  "model": "gemini-3.8-live",
+  "transcript": "ふふ 、 隣 の 部屋 から 笑い声 が する の 。 それ だけ で スープ が 美味しく できる の よ 。",
+  "ratio": 0.853
+ },
+ "ww/ja/v5_hana_after_1": {
+  "hash": "288c019efc",
+  "seconds": 3.2265,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "さ、すわって。きょうは、おかわり自由。",
+  "ratio": 1
+ },
+ "ww/ja/v5_hana_first_0": {
+  "hash": "af74ff41ee",
+  "seconds": 11.394833,
+  "model": "gemini-3.8-live",
+  "transcript": "まあ、歩いてる……。ちゃんと、歩いてる。ごめんなさいね、いちねん、寝顔ばかり見ていたものだから。",
+  "ratio": 1
+ },
+ "ww/ja/v5_hana_first_1": {
+  "hash": "606f500930",
+  "seconds": 5.903958,
+  "model": "gemini-3.8-live",
+  "transcript": "みな ちゃん の 部屋 、 明かり を 消し て い ない の ? 帰っ て き て 真っ暗 じゃ 寂しい でしょ ?",
+  "ratio": 0.763
+ },
+ "ww/ja/v5_hana_first_2": {
+  "hash": "408569f539",
+  "seconds": 6.135125,
+  "model": "gemini-3.8-live",
+  "transcript": "さあ 食べ て 。 野菜 ゴロゴロ の スープ 旅 は お腹 から 始まる の 。",
+  "ratio": 0.76
+ },
+ "ww/ja/v5_hana_idle_0": {
+  "hash": "1ea4776320",
+  "seconds": 5.259375,
+  "model": "gemini-3.8-live",
+  "transcript": "お帰りなさい 。この言葉好きなの。何度でも言わせてね。",
+  "ratio": 0.917
+ },
+ "ww/ja/v5_kuro_after_0": {
+  "hash": "6587d852ef",
+  "seconds": 6.229667,
+  "model": "gemini-3.8-live",
+  "transcript": "あやまったんだ。あの夜のことを。そうしたら……パンを、くれた。",
+  "ratio": 0.833
+ },
+ "ww/ja/v5_kuro_after_1": {
+  "hash": "30c5b8b1d8",
+  "seconds": 6.60675,
+  "model": "gemini-3.8-live",
+  "transcript": " だが、うまかった。……俺は一生、この町の門を守る。",
+  "ratio": 0.826
+ },
+ "ww/ja/v5_kuro_first_0": {
+  "hash": "79d1cf8ece",
+  "seconds": 5.700625,
+  "model": "gemini-3.8-live",
+  "transcript": "すまない あの夜 俺は 足がすくんで 動けなかった",
+  "ratio": 0.778
+ },
+ "ww/ja/v5_kuro_first_1": {
+  "hash": "0daa50802b",
+  "seconds": 8.132583,
+  "model": "gemini-3.8-live",
+  "transcript": "お前は走り 、みなどのわおい 。俺は立っていた 。だから決めたんだ 。二度と立ち尽くさん と 。",
+  "ratio": 0.816
+ },
+ "ww/ja/v5_kuro_first_2": {
+  "hash": "7249713b0b",
+  "seconds": 4.478667,
+  "model": "gemini-3.8-live",
+  "transcript": "門 の 内 は 俺 が 守る 。 お前 は 後ろ を 見 ず に 行け 。",
+  "ratio": 0.727
+ },
+ "ww/ja/v5_kuro_n1_0": {
+  "hash": "d5e3fe2fab",
+  "seconds": 7.219917,
+  "model": "gemini-3.8-live",
+  "transcript": "カー ネ を 聞い た と き 手 が 震え た 怖 か っ た ん じゃ ない た ぶ ん 嬉 し か っ た ん だ 。",
+  "ratio": 0.794
+ },
+ "ww/ja/v5_kuro_idle_0": {
+  "hash": "a047cf344f",
+  "seconds": 6.90025,
+  "model": "gemini-3.8-live",
+  "transcript": "テゴわい 剣士は 守りを 固めて 待つ 受けて から 返す か 風 のように 周り込め",
+  "ratio": 0.794
+ },
+ "ww/ja/v5_lina_after_0": {
+  "hash": "bbe527e707",
+  "seconds": 7.78875,
+  "model": "gemini-3.8-live",
+  "transcript": "見てください、この子！いちねんつぼみだったのに、けさ咲いたんです。……ミナさんが、歌っ",
+  "ratio": 0.923
+ },
+ "ww/ja/v5_lina_first_0": {
+  "hash": "57685c4751",
+  "seconds": 11.768542,
+  "model": "gemini-3.8-live",
+  "transcript": "ひゃっ 、 て 。 あ 、 ご 、 ごめん なさい 。 葉っぱ と お 話し 中 で 、 あの 、 聞い て まし た ?",
+  "ratio": 0.966
+ },
+ "ww/ja/v5_lina_first_1": {
+  "hash": "82b7e737bd",
+  "seconds": 8.507417,
+  "model": "gemini-3.8-live",
+  "transcript": "これ 、 日輪 ご です 。 風 が 止まっ て から 甘く なら なく て 。 でも 、 この 2 つ だけ 頑張っ た ん です 。",
+  "ratio": 0.775
+ },
+ "ww/ja/v5_lina_n2_0": {
+  "hash": "125ed606b4",
+  "seconds": 6.982333,
+  "model": "gemini-3.8-live",
+  "transcript": "畑のみんなが、そよそよ言ってます！「風だ、風だ」って！……へ、変じゃないですか？",
+  "ratio": 0.967
+ },
+ "ww/ja/v5_lina_n2_1": {
+  "hash": "3617fb865c",
+  "seconds": 2.410458,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "うん。わたしに、きこえるよ。",
+  "ratio": 0.917
+ },
+ "ww/ja/v5_lina_idle_0": {
+  "hash": "c23a49e93c",
+  "seconds": 6.135583,
+  "model": "gemini-3.8-live",
+  "transcript": "旅 の 途中 で 花 を 見つけ たら 教え て ください ね 名前 を つけ て あげ たい ん です",
+  "ratio": 0.886
+ },
+ "ww/ja/v5_mio_after_0": {
+  "hash": "68ec0e95ac",
+  "seconds": 6.593708,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "ミナおねえちゃんに、とびかた、おしえてもらったの！ えいって！ ……三センチ、とべた！",
+  "ratio": 1
+ },
+ "ww/ja/v5_mio_camp_0": {
+  "hash": "3e2a6221d4",
+  "seconds": 5.207292,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "かぜわたりごっこ、しよ！わたしがかぜわたりで、ソラが、はしご！",
+  "ratio": 1
+ },
+ "ww/ja/v5_mio_camp_1": {
+  "hash": "023d92642d",
+  "seconds": 4.853917,
+  "model": "gemini-3.8-live",
+  "transcript": "ほんものの塔には、のぼっちゃだめって言われてるの。……",
+  "ratio": 0.697
+ },
+ "ww/ja/v5_sora_after_0": {
+  "hash": "e286d83630",
+  "seconds": 7.590167,
+  "model": "gemini-3.8-live",
+  "transcript": "ぼく、大きくなったらかぜわたりになる。はしごは、もうやめる。",
+  "ratio": 1
+ },
+ "ww/ja/v5_sora_camp_0": {
+  "hash": "ab70e7a450",
+  "seconds": 5.646292,
+  "model": "gemini-3.8-live",
+  "transcript": "ぼく、いっつもはしごなんだ…。でもね、ひみつ、知ってるよ。",
+  "ratio": 1
+ },
+ "ww/ja/v5_sora_camp_1": {
+  "hash": "18b4815340",
+  "seconds": 6.585042,
+  "model": "gemini-3.8-live",
+  "transcript": " 夜のみずうみにね、大きな光る魚がいるんだ。空を、およいでるの。ほんとだよ！",
+  "ratio": 1
+ },
+ "ww/ja/v5_sera_after_0": {
+  "hash": "b9a39ec73e",
+  "seconds": 7.177958,
+  "model": "gemini-3.8-live",
+  "transcript": "本に、最後のページを書き足しました。「みこアリアと騎士は、いっしょに吹いた」と。",
+  "ratio": 1
+ },
+ "ww/ja/v5_sera_after_1": {
+  "hash": "28500fc026",
+  "seconds": 5.687958,
+  "model": "gemini-3.8-live",
+  "transcript": "300年誰も知らなかった結末です。研究者でよかった。",
+  "ratio": 0.833
+ },
+ "ww/ja/v5_sera_first_0": {
+  "hash": "0134f2acb1",
+  "seconds": 8.563458,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "しーっ。いま、森が……あ、いえ。すみません、お客さまでしたね。セラと申します。",
+  "ratio": 0.931
+ },
+ "ww/ja/v5_sera_first_1": {
+  "hash": "a7a4d65b3a",
+  "seconds": 8.006417,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "「風のみこ」をごぞんじですか。三百年まえ、歌で風を吹かせた人。なは、アリア。",
+  "ratio": 1
+ },
+ "ww/ja/v5_sera_first_2": {
+  "hash": "6e6f79c0ea",
+  "seconds": 8.475458,
+  "model": "gemini-3.8-live",
+  "transcript": "彼女の隣りにはいつも一人の騎士がいた。その名だけがどの本からも削られているんです。",
+  "ratio": 0.81
+ },
+ "ww/ja/v5_sera_n2_0": {
+  "hash": "58a1e68373",
+  "seconds": 8.51775,
+  "model": "gemini-3.8-live",
+  "transcript": "見つけました 。削られた次の行 。風が彼女を連れ去った 。ならば風など止めてしまおう 。",
+  "ratio": 0.868
+ },
+ "ww/ja/v5_sera_n2_1": {
+  "hash": "b13c468871",
+  "seconds": 6.790375,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "……影の王は、 怪物ではなく。泣いている人、なのかもしれません。",
+  "ratio": 1
+ },
+ "ww/ja/v5_sera_idle_0": {
+  "hash": "daf89d62dd",
+  "seconds": 8.375375,
+  "model": "gemini-3.8-live",
+  "transcript": "森の光るきのこは、歌うと明るくなるんですよ。………た、ためしてませんよ?",
+  "ratio": 1
+ },
+ "ww/ja/v5_ren_after_0": {
+  "hash": "d7df76ac9f",
+  "seconds": 6.383417,
+  "model": "gemini-3.8-live",
+  "transcript": "風 が 戻っ て 矢 が 全部 外れる よう に なっ た 。 最高 だ 。 腕 の 見せ所 だ ぜ 。",
+  "ratio": 0.75
+ },
+ "ww/ja/v5_ren_first_0": {
+  "hash": "eff2c16a9a",
+  "seconds": 7.683792,
+  "model": "gemini-3.8-live",
+  "transcript": " ……よし、逃げた。いや、あんたじゃない。うしろの鹿だ。",
+  "ratio": 0.87
+ },
+ "ww/ja/v5_ren_first_1": {
+  "hash": "b4f40406e5",
+  "seconds": 7.044875,
+  "model": "gemini-3.8-live",
+  "transcript": "風のない 森っ て の は 怖い ぞ 。 矢 が まっすぐ 飛び すぎる 。 生き物 の 声 も し ない 。",
+  "ratio": 0.882
+ },
+ "ww/ja/v5_ren_first_2": {
+  "hash": "a975b1ad52",
+  "seconds": 4.866792,
+  "model": "gemini-3.8-live",
+  "transcript": "強国 の 座 に あっ たら 、 言っ とい て くれ 。 木 の 登り なら 負け ね えっ て な 。",
+  "ratio": 0.8
+ },
+ "ww/ja/v5_ren_idle_0": {
+  "hash": "85bdef092c",
+  "seconds": 6.439,
+  "model": "gemini-3.8-live",
+  "transcript": "闇 は 足り てる か ? 光 の 球 を 打つ やつ は 盾 で 打ち返し て やる と びっくり する ぞ 。",
+  "ratio": 0.909
+ },
+ "ww/ja/v5_ruka_after_0": {
+  "hash": "adcb2cf7a6",
+  "seconds": 5.467667,
+  "model": "gemini-3.8-live",
+  "transcript": " あの青い布、空を歩いたかい？……だろう？おれの目は、たしかなのさ。",
+  "ratio": 1
+ },
+ "ww/ja/v5_ruka_first_0": {
+  "hash": "04a30279c3",
+  "seconds": 8.799917,
+  "model": "gemini-3.8-live",
+  "transcript": "いらっしゃい 、その 方 の 青い 犬 の 、 うん 、 そう か 、 あんた が ね 、",
+  "ratio": 0.75
+ },
+ "ww/ja/v5_ruka_first_1": {
+  "hash": "3f941ee69e",
+  "seconds": 5.767125,
+  "model": "gemini-3.8-live",
+  "transcript": "2 年 前 泣き そう な 顔 で 握っ た 子 が い て ね どう し て も これ が い いっ て さ",
+  "ratio": 0.848
+ },
+ "ww/ja/v5_ruka_first_2": {
+  "hash": "ae0cc2142b",
+  "seconds": 4.181,
+  "model": "gemini-3.8-live",
+  "transcript": "うあ！ うあ！ ルカ さん 、 それ 言わ ない で 。",
+  "ratio": 0.867
+ },
+ "ww/ja/v5_ruka_first_3": {
+  "hash": "378a316c7b",
+  "seconds": 5.919833,
+  "model": "gemini-3.8-live",
+  "transcript": "奢り あげる ん だ いっ て 聞い たら 耳 まで まっ か 。 大事 に し な よ 。",
+  "ratio": 0.793
+ },
+ "ww/ja/v5_ruka_idle_0": {
+  "hash": "d15a4fa353",
+  "seconds": 5.74425,
+  "model": "gemini-3.8-live",
+  "transcript": " 見るだけなら ただ。さわったら半分買ったようなもの。 さあ、",
+  "ratio": 0.833
+ },
+ "ww/ja/v5_doran_after_0": {
+  "hash": "943e5af79a",
+  "seconds": 7.348083,
+  "model": "gemini-3.8-live",
+  "transcript": " ……三百年まえの風も、きっと、こんなふうにやさしかったんじゃろう。",
+  "ratio": 0.848
+ },
+ "ww/ja/v5_doran_first_0": {
+  "hash": "85c26dad95",
+  "seconds": 5.749292,
+  "model": "gemini-3.8-live",
+  "transcript": "ほう。風のにおいのする若いのが来た。……ふたり、じゃな。",
+  "ratio": 1
+ },
+ "ww/ja/v5_doran_first_1": {
+  "hash": "8bd4ecdaab",
+  "seconds": 0.942917,
+  "model": "gemini-3.8-live",
+  "transcript": "わかる の ?",
+  "ratio": 1
+ },
+ "ww/ja/v5_doran_first_2": {
+  "hash": "65bbb3f72a",
+  "seconds": 8.583708,
+  "model": "gemini-3.8-live",
+  "transcript": " 年をとると、目はかすむが、いらんものは見えてくる。ふぉっふぉ。茶でも飲んでいけ。",
+  "ratio": 1
+ },
+ "ww/ja/v5_doran_n3_0": {
+  "hash": "cd14afb373",
+  "seconds": 7.348792,
+  "model": "gemini-3.8-live",
+  "transcript": "わしのじいさまのそのまたじいさまがの 騎士の涙を見たそうじゃ",
+  "ratio": 1
+ },
+ "ww/ja/v5_doran_n3_1": {
+  "hash": "ed04b66f2b",
+  "seconds": 10.414833,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "「手をはなしたのは、わたしだ」と。……人はのう、守れなんだものを、忘れられんのじゃよ。",
+  "ratio": 1
+ },
+ "ww/ja/v5_doran_idle_0": {
+  "hash": "89f0bc84ad",
+  "seconds": 6.365542,
+  "model": "gemini-3.8-live",
+  "transcript": "拾った思い出は重かろう 思いほうが 風に飛ばされんで良い",
+  "ratio": 0.923
+ },
+ "ww/ja/v5_zaji_after_0": {
+  "hash": "b01a59e438",
+  "seconds": 7.37825,
+  "model": "gemini-3.8-live",
+  "transcript": "なぁ 、 次 は あの 雲 の 上 の 島 だ 。 上り 口 ? 知ら ん 。 だ から 面白い ん だろう 。",
+  "ratio": 0.793
+ },
+ "ww/ja/v5_zaji_first_0": {
+  "hash": "09bc568b91",
+  "seconds": 6.347042,
+  "model": "gemini-3.8-live",
+  "transcript": " よっ！ザジだ！いま、まっさかさまに落ちたとこだ！けがはない！たぶん！",
+  "ratio": 1
+ },
+ "ww/ja/v5_zaji_first_1": {
+  "hash": "0dbeb2dfff",
+  "seconds": 6.878917,
+  "model": "gemini-3.8-live",
+  "transcript": "ガキ は な 上 を 見る な 。 次 の 手 1 つ 分 だけ 見る ん だ 。 そ し たら いつ の 間 に か 空 だ 。",
+  "ratio": 0.771
+ },
+ "ww/ja/v5_zaji_first_2": {
+  "hash": "26cfb21085",
+  "seconds": 2.31075,
+  "model": "gemini-3.8-live",
+  "transcript": "それ いい 言葉 だ ね 。",
+  "ratio": 0.667
+ },
+ "ww/ja/v5_zaji_again_0": {
+  "hash": "75ca599eea",
+  "seconds": 5.639167,
+  "model": "gemini-3.8-live",
+  "transcript": "レンガ 、 木のぼり なら 負け ないっ て 。 はあ 、 木 なんて 立っ てる だけ だろ 。",
+  "ratio": 0.862
+ },
+ "ww/ja/v5_yukime_after_0": {
+  "hash": "240dab0bf8",
+  "seconds": 6.767792,
+  "model": "gemini-3.8-live",
+  "transcript": " ミナに、しかられた。「ひみつを守ってくれて、ありがとう。でも、",
+  "ratio": 0.714
+ },
+ "ww/ja/v5_yukime_after_1": {
+  "hash": "c6d40aaf41",
+  "seconds": 4.171417,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "……ずるい子だ。泣くなというほうが、むりだろう。",
+  "ratio": 1
+ },
+ "ww/ja/v5_yukime_mem_0": {
+  "hash": "3fb4ededcb",
+  "seconds": 4.378208,
+  "model": "gemini-3.8-live",
+  "transcript": "……見たのだな。あの日の、ふたりの",
+  "ratio": 0.867
+ },
+ "ww/ja/v5_yukime_mem_1": {
+  "hash": "7f0e2879ac",
+  "seconds": 8.83525,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "「あの人には、言わないで」。わたしは、うなずいた。うなずいて……いちねん、眠れなかった。",
+  "ratio": 1
+ },
+ "ww/ja/v5_yukime_mem_2": {
+  "hash": "c5e49de6b5",
+  "seconds": 5.358917,
+  "model": "gemini-3.8-live",
+  "transcript": " うらんでくれていい。だが、頼む。あの子を、つれもどしてくれ。",
+  "ratio": 1
+ },
+ "ww/ja/v5_yukime_first_0": {
+  "hash": "686a30b235",
+  "seconds": 6.273125,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "止まれ。……その目。そうか、起きたのか。……よく、この雪をのぼってきた。",
+  "ratio": 1
+ },
+ "ww/ja/v5_yukime_first_1": {
+  "hash": "3c9e2b414e",
+  "seconds": 5.063792,
+  "model": "gemini-3.8-live",
+  "transcript": "ゆきめだ 。 この とり で を 預かっ て いる 日 に あたれ 。 命令 だ 。",
+  "ratio": 0.667
+ },
+ "ww/ja/v5_yukime_first_2": {
+  "hash": "d2940c0349",
+  "seconds": 8.822125,
+  "model": "gemini-3.8-live",
+  "transcript": "氷の鎧の騎士は火に弱い。 剣が通らぬなら まず溶かせ。 死ぬな。 それも命令だ。",
+  "ratio": 0.912
+ },
+ "ww/ja/v5_yukime_idle_0": {
+  "hash": "bd6148d092",
+  "seconds": 6.054958,
+  "model": "gemini-3.8-live",
+  "transcript": "夜の空を見ていくといい。ここ のオーロラは風が止まっても消えなかった。",
+  "ratio": 1
+ },
+ "ww/ja/v5_toto_after_0": {
+  "hash": "9ef16fbb9e",
+  "seconds": 8.107583,
+  "model": "gemini-3.8-live",
+  "transcript": "1 年 ぶ り に 明 か り を 消 し た よ 。 も う 誰 も 迷 わ ん か ら な 。 や 、 や っ ぱ り じ け と く か 。",
+  "ratio": 0.757
  }
 }
