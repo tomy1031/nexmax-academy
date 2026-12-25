@@ -13466,5 +13466,558 @@
   "model": "gemini-3.8-live",
   "transcript": "1 年 ぶ り に 明 か り を 消 し た よ 。 も う 誰 も 迷 わ ん か ら な 。 や 、 や っ ぱ り じ け と く か 。",
   "ratio": 0.757
+ },
+ "ww/ja/v5_toto_n4_0": {
+  "hash": "f9a03eaca6",
+  "seconds": 6.900333,
+  "model": "gemini-3.8-live",
+  "transcript": "見ろ 。 光 の 橋 だ 。 じい さん の 昔話 は 本当 だっ た ん だ な 。",
+  "ratio": 0.704
+ },
+ "ww/ja/v5_toto_n4_1": {
+  "hash": "6039d6bb7d",
+  "seconds": 4.70375,
+  "model": "gemini-3.8-live",
+  "transcript": "行っといで。あかりは、つけておく。ふたりぶん、な。",
+  "ratio": 1
+ },
+ "ww/ja/v5_toto_first_0": {
+  "hash": "0959a73855",
+  "seconds": 6.930917,
+  "model": "gemini-3.8-live",
+  "transcript": "……釣れんよ。風が止まってから、一匹もな。それでも、毎日すわっとる。",
+  "ratio": 1
+ },
+ "ww/ja/v5_toto_first_1": {
+  "hash": "811c3970dd",
+  "seconds": 8.881958,
+  "model": "gemini-3.8-live",
+  "transcript": "あの夜、わしはみとったんだ。小さな光が、ひとつ。あんたの胸に、すうっと入っていくのをな。",
+  "ratio": 0.974
+ },
+ "ww/ja/v5_toto_first_2": {
+  "hash": "b9ba37a4a3",
+  "seconds": 8.388958,
+  "model": "gemini-3.8-live",
+  "transcript": "……あんまりきれいで、いまも毎晩、桟橋にあかりをともしとる。目じるしにな。",
+  "ratio": 0.838
+ },
+ "ww/ja/v5_toto_idle_0": {
+  "hash": "92982c4ce5",
+  "seconds": 5.969458,
+  "model": "gemini-3.8-live",
+  "transcript": " 港の店は、 いつでも あけとる。釣りざおは…… 売っとらん。わしのだ。",
+  "ratio": 1
+ },
+ "ww/en/fire_0_0": {
+  "hash": "2e523a15cf",
+  "seconds": 6.3115,
+  "model": "gemini-3.8-live",
+  "transcript": "Fire is strange. Just watching it makes me hungry. Well, not really.",
+  "ratio": 1
+ },
+ "ww/en/fire_0_1": {
+  "hash": "27f1e4c0d6",
+  "seconds": 6.404625,
+  "model": "gemini-3.8-live",
+  "transcript": "Hey, do you like burnt bread? Mine always burns, so say you do.",
+  "ratio": 1
+ },
+ "ww/en/fire_0_2": {
+  "hash": "63d8848a25",
+  "seconds": 5.033292,
+  "model": "gemini-3.8-live",
+  "transcript": "I made you say it. Good night. I'll keep watch over the fire.",
+  "ratio": 0.918
+ },
+ "ww/en/fire_1_0": {
+  "hash": "7844b9959d",
+  "seconds": 9.241958,
+  "model": "gemini-3.8-live",
+  "transcript": "Look, you can almost see my hand. If I hold it to the fire, there, it shines through, like stars.",
+  "ratio": 1
+ },
+ "ww/en/fire_1_1": {
+  "hash": "34b000a2aa",
+  "seconds": 6.521125,
+  "model": "gemini-3.8-live",
+  "transcript": " Your hands are covered in blisters. ...Do they hurt? A sword must be so heavy.",
+  "ratio": 1
+ },
+ "ww/en/fire_1_2": {
+  "hash": "995115fd40",
+  "seconds": 4.446667,
+  "model": "gemini-3.8-live",
+  "transcript": "When it gets too heavy, I'll carry half. I'm stronger than I look.",
+  "ratio": 1
+ },
+ "ww/en/fire_2_0": {
+  "hash": "05169b3790",
+  "seconds": 4.25975,
+  "model": "gemini-3.8-live",
+  "transcript": "Promise not to laugh. Will you tell me about the day we first met?",
+  "ratio": 1
+ },
+ "ww/en/fire_2_1": {
+  "hash": "a34284a4a4",
+  "seconds": 5.850458,
+  "model": "gemini-3.8-live",
+  "transcript": "Uh, it's not that I forgot, okay? I just want to hear it in your voice.",
+  "ratio": 0.961
+ },
+ "ww/en/fire_2_2": {
+  "hash": "b0351adb79",
+  "seconds": 5.649875,
+  "model": "gemini-3.8-live",
+  "transcript": "Mhm. Mhm. I see. It must have been a lovely day.",
+  "ratio": 0.944
+ },
+ "ww/en/fire_3_0": {
+  "hash": "a38ff2cd5f",
+  "seconds": 5.603333,
+  "model": "gemini-3.8-live",
+  "transcript": "It's warm, not the fire. This side of me,",
+  "ratio": 1
+ },
+ "ww/en/fire_3_1": {
+  "hash": "69c0291d97",
+  "seconds": 6.702125,
+  "model": "gemini-3.8-live",
+  "transcript": "If, if I ever say nice to meet you to you, will you try not to be angry?",
+  "ratio": 1
+ },
+ "ww/en/fire_3_2": {
+  "hash": "e8772a3535",
+  "seconds": 5.650417,
+  "model": "gemini-3.8-live",
+  "transcript": "Just kidding. Go to sleep, sleepyhead. I'll sing you the song you like.",
+  "ratio": 1
+ },
+ "ww/en/fire_4_0": {
+  "hash": "e97e1e3cda",
+  "seconds": 7.795708,
+  "model": "gemini-3.8-live",
+  "transcript": " ...What should we talk about? It feels like a last night. How silly.",
+  "ratio": 0.725
+ },
+ "ww/en/fire_4_1": {
+  "hash": "18db515149",
+  "seconds": 5.981,
+  "model": "gemini-3.8-live",
+  "transcript": "Then a promise: when we get home, help me bake, I'll be in charge of burning it.",
+  "ratio": 1
+ },
+ "ww/en/fire_4_2": {
+  "hash": "cb3ca5ed86",
+  "seconds": 4.232333,
+  "model": "gemini-3.8-live",
+  "transcript": "Don't let go of my hand, not until morning.",
+  "ratio": 1
+ },
+ "ww/en/fire_6_0": {
+  "hash": "e855d157c4",
+  "seconds": 5.953958,
+  "model": "gemini-3.8-live",
+  "transcript": "Guess what? I remembered three things today: your bed hair, your bed hair, and your bed hair.",
+  "ratio": 1
+ },
+ "ww/en/fire_6_1": {
+  "hash": "443a97767d",
+  "seconds": 4.827917,
+  "model": "gemini-3.8-live",
+  "transcript": " We can make new ones for all the ones I lost. We have plenty of time.",
+  "ratio": 1
+ },
+ "ww/en/fire_6_2": {
+  "hash": "a69355a19e",
+  "seconds": 2.20625,
+  "model": "gemini-3.8-live",
+  "transcript": "Good night. See you tomorrow.",
+  "ratio": 1
+ },
+ "ww/en/st_wake_0": {
+  "hash": "1fc642f9ca",
+  "seconds": 2.689958,
+  "model": "gemini-3.8-live",
+  "transcript": "Hey, can you hear me?",
+  "ratio": 1
+ },
+ "ww/en/st_wake_1": {
+  "hash": "f4dd65242c",
+  "seconds": 4.018625,
+  "model": "gemini-3.8-live",
+  "transcript": "Oh, good. The wind, it finally reached you.",
+  "ratio": 1
+ },
+ "ww/en/st_wake_2": {
+  "hash": "c0b19ef9f3",
+  "seconds": 8.600458,
+  "model": "gemini-3.8-live",
+  "transcript": " It's me, Mina. My body is still in the castle. But my voice... I rode the wind and slipped away.",
+  "ratio": 1
+ },
+ "ww/en/st_wake_3": {
+  "hash": "0ad252ca8b",
+  "seconds": 3.970708,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Let's go together. This time, I'll be the one who lights your way.",
+  "ratio": 1
+ },
+ "ww/en/mem_awakening_0": {
+  "hash": "48a59610ff",
+  "seconds": 1.620333,
+  "model": "gemini-3.8-live",
+  "transcript": "I'm not crying.",
+  "ratio": 1
+ },
+ "ww/en/mem_awakening_1": {
+  "hash": "6cf338e7e5",
+  "seconds": 4.4255,
+  "model": "gemini-3.8-live",
+  "transcript": " Everyone says I made it up. They say the wind can't talk.",
+  "ratio": 1
+ },
+ "ww/en/mem_awakening_2": {
+  "hash": "b121865cc8",
+  "seconds": 4.516292,
+  "model": "gemini-3.8-live",
+  "transcript": "You said nothing and sat down beside her.",
+  "ratio": 1
+ },
+ "ww/en/mem_awakening_3": {
+  "hash": "908d726258",
+  "seconds": 1.727542,
+  "model": "gemini-3.8-live",
+  "transcript": "You're not going to laugh?",
+  "ratio": 1
+ },
+ "ww/en/mem_awakening_4": {
+  "hash": "9d1a5e3149",
+  "seconds": 3.498125,
+  "model": "gemini-3.8-live",
+  "transcript": " There! Did you hear it? It said \"Nice to meet you!\"",
+  "ratio": 1
+ },
+ "ww/en/mem_awakening_5": {
+  "hash": "2cf155038a",
+  "seconds": 5.745208,
+  "model": "gemini-3.8-live",
+  "transcript": "Then this wind, I'll give you half. Half for you, half for me.",
+  "ratio": 1
+ },
+ "ww/en/mem_awakening_6": {
+  "hash": "e9653a4ea9",
+  "seconds": 5.021833,
+  "model": "gemini-3.8-live",
+  "transcript": "Ever since that day, half of my wind has always been yours.",
+  "ratio": 1
+ },
+ "ww/en/mem_forge_0": {
+  "hash": "9188996619",
+  "seconds": 4.620042,
+  "model": "gemini-3.8-live",
+  "transcript": "Hey Mina, what exactly did you bake in my forge?",
+  "ratio": 1
+ },
+ "ww/en/mem_forge_1": {
+  "hash": "a037035c69",
+  "seconds": 3.241958,
+  "model": "gemini-3.8-live",
+  "transcript": "Um bread it was going to be bread.",
+  "ratio": 1
+ },
+ "ww/en/mem_forge_2": {
+  "hash": "8d1f9c56b7",
+  "seconds": 3.132208,
+  "model": "gemini-3.8-live",
+  "transcript": "That's charcoal. Better charcoal than mine.",
+  "ratio": 1
+ },
+ "ww/en/mem_forge_3": {
+  "hash": "2106387c0d",
+  "seconds": 4.985417,
+  "model": "gemini-3.8-live",
+  "transcript": "Oh, stop it. Hey, just one bite, please?",
+  "ratio": 1
+ },
+ "ww/en/mem_forge_4": {
+  "hash": "06600baa2d",
+  "seconds": 5.582,
+  "model": "gemini-3.8-live",
+  "transcript": " You ate it. All of it. ...It made a terrible crunch.",
+  "ratio": 1
+ },
+ "ww/en/mem_forge_5": {
+  "hash": "64f5017b19",
+  "seconds": 5.565458,
+  "model": "gemini-3.8-live",
+  "transcript": " ...You said it was good. Liar. You should see your face.",
+  "ratio": 1
+ },
+ "ww/en/mem_forge_6": {
+  "hash": "0d9f1b5fb9",
+  "seconds": 6.585167,
+  "model": "gemini-3.8-live",
+  "transcript": "That's it. One day, I'll make you say it and mean it. Until then, don't go anywhere, okay?",
+  "ratio": 1
+ },
+ "ww/en/mem_forest_0": {
+  "hash": "c952694766",
+  "seconds": 5.43425,
+  "model": "gemini-3.8-live",
+  "transcript": " That night, the whole forest was listening to a single song.",
+  "ratio": 1
+ },
+ "ww/en/mem_forest_1": {
+  "hash": "a50366ef42",
+  "seconds": 4.209917,
+  "model": "gemini-3.8-live",
+  "transcript": "that song, where did you learn it?",
+  "ratio": 1
+ },
+ "ww/en/mem_forest_2": {
+  "hash": "62cefbe0a6",
+  "seconds": 4.561958,
+  "model": "gemini-3.8-live",
+  "transcript": "Huh? I don't know. I just always knew it.",
+  "ratio": 1
+ },
+ "ww/en/mem_forest_3": {
+  "hash": "dce4228ad2",
+  "seconds": 11.870125,
+  "model": "gemini-3.8-live",
+  "transcript": "It belongs to the wind maiden. Three hundred years ago, one girl sang, and that was what made the wind blow.",
+  "ratio": 1
+ },
+ "ww/en/mem_forest_4": {
+  "hash": "35f8875734",
+  "seconds": 3.516667,
+  "model": "gemini-3.8-live",
+  "transcript": "How lovely. What happened to her after that?",
+  "ratio": 1
+ },
+ "ww/en/mem_forest_5": {
+  "hash": "3ab9db3509",
+  "seconds": 8.020083,
+  "model": "gemini-3.8-live",
+  "transcript": "On the day of the great storm, she saved the island and became the wind.",
+  "ratio": 1
+ },
+ "ww/en/mem_forest_6": {
+  "hash": "26b204afb9",
+  "seconds": 4.990667,
+  "model": "gemini-3.8-live",
+  "transcript": " If you become the wind, you can't hold hands anymore.",
+  "ratio": 0.911
+ },
+ "ww/en/mem_canyon_0": {
+  "hash": "3c1f6abf96",
+  "seconds": 4.6055,
+  "model": "gemini-3.8-live",
+  "transcript": "Welcome. Oh, on your own today? That's rare.",
+  "ratio": 1
+ },
+ "ww/en/mem_canyon_1": {
+  "hash": "907e0de651",
+  "seconds": 3.948625,
+  "model": "gemini-3.8-live",
+  "transcript": "Shh, it's a secret. It's a present.",
+  "ratio": 1
+ },
+ "ww/en/mem_canyon_2": {
+  "hash": "2e7c50b073",
+  "seconds": 2.84025,
+  "model": "gemini-3.8-live",
+  "transcript": "Oh, a present, you say?",
+  "ratio": 0.941
+ },
+ "ww/en/mem_canyon_3": {
+  "hash": "96be79ac5b",
+  "seconds": 5.0485,
+  "model": "gemini-3.8-live",
+  "transcript": "Not like that. It's just they're always falling off high places.",
+  "ratio": 0.98
+ },
+ "ww/en/mem_canyon_4": {
+  "hash": "a7f455d6f5",
+  "seconds": 9.011042,
+  "model": "gemini-3.8-live",
+  "transcript": "Sure, sure. Then this is the one. Blue cloth that catches the wind. Sew it well, and you could walk the sky.",
+  "ratio": 1
+ },
+ "ww/en/mem_canyon_5": {
+  "hash": "556e96b7a9",
+  "seconds": 5.125542,
+  "model": "gemini-3.8-live",
+  "transcript": "Yes, this one. Then even if they fall, my wind will catch them.",
+  "ratio": 1
+ },
+ "ww/en/mem_canyon_6": {
+  "hash": "66a5aa8e6b",
+  "seconds": 7.178583,
+  "model": "gemini-3.8-live",
+  "transcript": " You still carry that cloth on your back. The wind cloak: the wings Mina sewed.",
+  "ratio": 1
+ },
+ "ww/en/mem_peaks_0": {
+  "hash": "140f355d08",
+  "seconds": 5.603958,
+  "model": "gemini-3.8-live",
+  "transcript": "Then, it is true, that shadow is coming for you.",
+  "ratio": 1
+ },
+ "ww/en/mem_peaks_1": {
+  "hash": "398b0ed061",
+  "seconds": 7.291917,
+  "model": "gemini-3.8-live",
+  "transcript": "Yes, the wind told me, if I go, the island's wind can keep blowing for a little longer.",
+  "ratio": 1
+ },
+ "ww/en/mem_peaks_2": {
+  "hash": "ff93964d5c",
+  "seconds": 1.805083,
+  "model": "gemini-3.8-live",
+  "transcript": "Have you told them?",
+  "ratio": 1
+ },
+ "ww/en/mem_peaks_3": {
+  "hash": "349b65cdcb",
+  "seconds": 4.717083,
+  "model": "gemini-3.8-live",
+  "transcript": " If I did, they'd never let me go. ...So it's a secret.",
+  "ratio": 1
+ },
+ "ww/en/mem_peaks_4": {
+  "hash": "dd080bfabf",
+  "seconds": 2.493792,
+  "model": "gemini-3.8-live",
+  "transcript": "A cruel thing to ask of me.",
+  "ratio": 1
+ },
+ "ww/en/mem_peaks_5": {
+  "hash": "1992e12daf",
+  "seconds": 6.211208,
+  "model": "gemini-3.8-live",
+  "transcript": "Honestly, I'm scared. And I still haven't baked it right. Not even once.",
+  "ratio": 1
+ },
+ "ww/en/mem_pier_0": {
+  "hash": "2ddcbfcb2b",
+  "seconds": 7.914167,
+  "model": "gemini-3.8-live",
+  "transcript": "hey. Do you remember? I said I'd give you half of this wind.",
+  "ratio": 1
+ },
+ "ww/en/mem_pier_1": {
+  "hash": "f133a3fa26",
+  "seconds": 3.075083,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "The other half, too... You can have it all.",
+  "ratio": 1
+ },
+ "ww/en/mem_pier_2": {
+  "hash": "4e2fe4d908",
+  "seconds": 4.340917,
+  "model": "gemini-3.8-live",
+  "transcript": "This is my memory. Everything you and I ever saw,",
+  "ratio": 1
+ },
+ "ww/en/mem_pier_3": {
+  "hash": "79c8ed1ced",
+  "seconds": 5.470458,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "So... the next time we meet, I might not... know who you are.",
+  "ratio": 1
+ },
+ "ww/en/mem_pier_4": {
+  "hash": "2237929f05",
+  "seconds": 5.094833,
+  "model": "gemini-3.8-live",
+  "transcript": " But it's all right. We'll just start over, from \"Nice to meet you.\"",
+  "ratio": 1
+ },
+ "ww/en/mem_pier_5": {
+  "hash": "aba3fc5232",
+  "seconds": 4.9855,
+  "model": "gemini-3.8-live",
+  "transcript": " And Mina walked toward the shadow, without once looking back.",
+  "ratio": 1
+ },
+ "ww/en/tower_1_0": {
+  "hash": "4ac8a13129",
+  "seconds": 4.901875,
+  "model": "gemini-3.8-live",
+  "transcript": " Look, look! I have hands! ...A little see-through, though.",
+  "ratio": 0.911
+ },
+ "ww/en/tower_1_1": {
+  "hash": "785a107f07",
+  "seconds": 7.507833,
+  "model": "gemini-3.8-live",
+  "transcript": "When a tower rings, the wind bound in the castle comes loose, and a little more of me comes back.",
+  "ratio": 1
+ },
+ "ww/en/tower_1_2": {
+  "hash": "9d09ca6aad",
+  "seconds": 5.797208,
+  "model": "gemini-3.8-live",
+  "transcript": "So here, use this wind. Wherever you are, I'll lift you into the sky.",
+  "ratio": 1
+ },
+ "ww/en/tower_1_3": {
+  "hash": "c78fcaf53e",
+  "seconds": 7.817708,
+  "model": "gemini-3.8-live",
+  "transcript": " My first time up a bell tower....Huh? We've been here before?",
+  "ratio": 0.83
+ },
+ "ww/en/tower_2_0": {
+  "hash": "d1ce12b2aa",
+  "seconds": 6.712875,
+  "model": "gemini-3.8-live",
+  "transcript": "My colors are back. See, the blue of my ribbon? Well, am I a bit more presentable?",
+  "ratio": 1
+ },
+ "ww/en/tower_2_1": {
+  "hash": "f79bcceefe",
+  "seconds": 6.880333,
+  "model": "gemini-3.8-live",
+  "transcript": " I can't stand just watching you get hurt. When you read a blow just right, I'll heal you with the wind.",
+  "ratio": 1
+ },
+ "ww/en/tower_2_2": {
+  "hash": "c088303d05",
+  "seconds": 9.439333,
+  "model": "gemini-3.8-live",
+  "transcript": "I can't wait to show Toa. Toa um my sister, right? My little sister.",
+  "ratio": 0.962
+ },
+ "ww/en/tower_3_0": {
+  "hash": "3d4956a08e",
+  "seconds": 1.355208,
+  "model": "gemini-3.8-live",
+  "transcript": "Give me your hand.",
+  "ratio": 1
+ },
+ "ww/en/tower_3_1": {
+  "hash": "94f8e748ab",
+  "seconds": 6.266417,
+  "model": "gemini-3.8-live",
+  "transcript": "There, I can touch you. You're warm. So, that's what warmth feels like.",
+  "ratio": 0.962
+ },
+ "ww/en/tower_3_2": {
+  "hash": "37870be18b",
+  "seconds": 6.091667,
+  "model": "gemini-3.8-live",
+  "transcript": "From now on, I fight with you. Right behind your sword, my wind will follow.",
+  "ratio": 1
+ },
+ "ww/en/tower_3_3": {
+  "hash": "e48ecb7e68",
+  "seconds": 6.175458,
+  "model": "gemini-3.8-live",
+  "transcript": "Hey, my favorite food of all, what was it again? No. Never mind.",
+  "ratio": 1
  }
 }
