@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T17:32:05.328Z",
+ "generated": "2026-12-25T18:42:53.643Z",
  "count": 2136,
  "lines": [
   {
@@ -13680,10 +13680,10 @@
    "id": "ww/ja/b_tower1",
    "who": "mina",
    "voice": "Aoede",
-   "text": "あのとう、鳴らしてみて。鐘の音が、風のむすび目をほどくの。",
-   "displayText": "あの塔、鳴らしてみて。鐘の音が、風のむすび目をほどくの。",
+   "text": "あの塔の鐘を、鳴らしてみて。音が、風のむすび目をほどくの。",
+   "displayText": "あの塔の鐘を、鳴らしてみて。音が、風のむすび目をほどくの。",
    "style": "主人公の幼なじみ・ミナとして、澄んだやさしい声で、すぐとなりにいる人へ話すように自然に話してください。この行は、明るく。",
-   "hash": "c722063518"
+   "hash": "b401f7d3e3"
   },
   {
    "id": "ww/ja/b_camp",
@@ -14040,10 +14040,10 @@
    "id": "ww/ja/b_after3",
    "who": "mina",
    "voice": "Aoede",
-   "text": "けさの、パン、どうだった？ その顔！ また、うそついてるでしょ！",
-   "displayText": "今朝のパン、どうだった？ ……その顔！ また、うそついてるでしょ！",
+   "text": "今朝わたしが焼いたパン、どうだった？ ……その顔！ また、うそついてるでしょ！",
+   "displayText": "今朝わたしが焼いたパン、どうだった？ ……その顔！ また、うそついてるでしょ！",
    "style": "主人公の幼なじみ・ミナとして、澄んだやさしい声で、すぐとなりにいる人へ話すように自然に話してください。この行は、笑いながら。",
-   "hash": "be95364ec5"
+   "hash": "55166bcd40"
   },
   {
    "id": "ww/ja/v5_leon_after_0",
@@ -16740,10 +16740,10 @@
    "id": "ww/en/v5_marco_after_0",
    "who": "marco",
    "voice": "Achird",
-   "text": "Listen to this. Mina saw her tab in my ledger and went white. \"I bought THIS much?\"",
+   "text": "Listen to this! Mina saw her tab in my ledger and went white. \"I bought THIS much?\"",
    "displayText": "Listen to this. Mina saw her tab in my ledger and went white. \"I bought THIS much?\"",
    "style": "Speak as Marco, a cheerful and welcoming town item & gear shopkeeper. Friendly, lively male voice. For this line: laughing.",
-   "hash": "4814870972"
+   "hash": "333086a4f2"
   },
   {
    "id": "ww/en/v5_marco_after_1",
