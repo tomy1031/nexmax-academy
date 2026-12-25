@@ -12507,5 +12507,502 @@
   "model": "gemini-3.8-live",
   "transcript": "星 が いっぱい 。 怖く ない よ 。 あなた の 足音 が 聞こえる から 。",
   "ratio": 0.88
+ },
+ "ww/ja/b_dawn": {
+  "hash": "d90776bb08",
+  "seconds": 5.573583,
+  "model": "gemini-3.8-live",
+  "transcript": "おはよう。 パン の 焼ける 時間 だ よ 。 ああ 焼け ない ん だっ た 。",
+  "ratio": 0.958
+ },
+ "ww/ja/b_rain": {
+  "hash": "e993325596",
+  "seconds": 5.20175,
+  "model": "gemini-3.8-live",
+  "transcript": "雨 の 匂い 好き な ん だ 。 ほら 、 あなた の 後ろ に 隠れ ちゃおう 。",
+  "ratio": 0.731
+ },
+ "ww/ja/b_fight1": {
+  "hash": "77e54a37f1",
+  "seconds": 4.3555,
+  "model": "gemini-3.8-live",
+  "transcript": " 気をつけて！ 目が赤くひかったら、うけとめるか、",
+  "ratio": 0.87
+ },
+ "ww/ja/b_fight2": {
+  "hash": "12d6ccb307",
+  "seconds": 5.771333,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "なぎの子たち……ほんとは、風だったの。早く、ほどいてあげて。",
+  "ratio": 0.88
+ },
+ "ww/ja/b_win1": {
+  "hash": "2a1c987a56",
+  "seconds": 4.607917,
+  "model": "gemini-3.8-live",
+  "transcript": "やった。 ふう。 私まで息を止めてた。",
+  "ratio": 0.706
+ },
+ "ww/ja/b_win2": {
+  "hash": "1b85dfa523",
+  "seconds": 5.539583,
+  "model": "gemini-3.8-live",
+  "transcript": "今の件、かっこよかったって口に出ててた？",
+  "ratio": 0.833
+ },
+ "ww/ja/b_win3": {
+  "hash": "ce058d4508",
+  "seconds": 4.107625,
+  "model": "gemini-3.8-live",
+  "transcript": "私たち 息ぴったりだね 。 ふふ 。 何 だろう 。",
+  "ratio": 0.684
+ },
+ "ww/ja/b_low": {
+  "hash": "8356b65c3b",
+  "seconds": 6.315958,
+  "model": "gemini-3.8-live",
+  "transcript": " まって、むりしないで……！ ごはん、食べて。ね？おねがい。",
+  "ratio": 1
+ },
+ "ww/ja/b_low2": {
+  "hash": "0e82c5bd37",
+  "seconds": 5.211708,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "もう、あんな思いは、いやなの。……はなれて、息を整えて！",
+  "ratio": 0.792
+ },
+ "ww/ja/b_perfect": {
+  "hash": "e4c84134d3",
+  "seconds": 3.73075,
+  "model": "gemini-3.8-live",
+  "transcript": "いまの、みえてたの？すごい、かぜみたい！",
+  "ratio": 0.875
+ },
+ "ww/ja/b_dead": {
+  "hash": "d20cf2b56a",
+  "seconds": 6.741833,
+  "model": "gemini-3.8-live",
+  "transcript": "……よかった。もどってきて、くれた。もう、ひとりにしないでね。",
+  "ratio": 1
+ },
+ "ww/ja/b_glide": {
+  "hash": "b156fbedfb",
+  "seconds": 5.813583,
+  "model": "gemini-3.8-live",
+  "transcript": "きゃー飛んでるー。落ちても平気。私の風が受け止めるから。",
+  "ratio": 0.731
+ },
+ "ww/ja/b_glide2": {
+  "hash": "5a6077cc95",
+  "seconds": 5.751292,
+  "model": "gemini-3.8-live",
+  "transcript": "その 青い 犬の 似合ってる どこかで 見たこと あるような",
+  "ratio": 0.833
+ },
+ "ww/ja/b_horse": {
+  "hash": "17d709658f",
+  "seconds": 4.50675,
+  "model": "gemini-3.8-live",
+  "transcript": "うまさん、よろしくね。……あ、いま、わたしのこと見えた？",
+  "ratio": 1
+ },
+ "ww/ja/b_climb": {
+  "hash": "35b3d5459f",
+  "seconds": 5.065958,
+  "model": "gemini-3.8-live",
+  "transcript": " がんばれ！ 下は……見ないほうが、いいかも。",
+  "ratio": 0.8
+ },
+ "ww/ja/b_high": {
+  "hash": "928b5ce2a5",
+  "seconds": 5.582542,
+  "model": "gemini-3.8-live",
+  "transcript": "島 が 全部 見える ここ に 風 が 戻っ たら どんな 音 が する の か な ?",
+  "ratio": 0.821
+ },
+ "ww/ja/b_idle1": {
+  "hash": "5e2763d3a7",
+  "seconds": 3.639875,
+  "model": "gemini-3.8-live",
+  "transcript": " ねえねえ、暇?わたし、しりとりなら強いよ。",
+  "ratio": 0.789
+ },
+ "ww/ja/b_idle2": {
+  "hash": "8a1ac98a7e",
+  "seconds": 5.240083,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "あ、ちょうちょ。……ふふ、わたしの光、花とまちがえてる。",
+  "ratio": 1
+ },
+ "ww/ja/b_idle3": {
+  "hash": "2ae3e7521a",
+  "seconds": 4.663625,
+  "model": "gemini-3.8-live",
+  "transcript": "そんなに見られると照れるよ。 透けてるとこ見ないで。",
+  "ratio": 0.875
+ },
+ "ww/ja/b_idle4": {
+  "hash": "151b59307b",
+  "seconds": 7.222708,
+  "model": "gemini-3.8-live",
+  "transcript": "パン の 作り 方 ね こな と 水 と ハーブ と それ から えと 何 だっ け ?",
+  "ratio": 0.778
+ },
+ "ww/ja/b_idle5": {
+  "hash": "4a12b3d2b7",
+  "seconds": 8.080125,
+  "model": "gemini-3.8-live",
+  "transcript": "手 つない で も いい ? ちょっと だけ 。 ちゃんと ここ に い るって 分かる から 。",
+  "ratio": 0.967
+ },
+ "ww/ja/b_idle6": {
+  "hash": "d1c6a29e70",
+  "seconds": 5.930167,
+  "model": "gemini-3.8-live",
+  "transcript": "あなた の こと を もっと 聞か せ て 。 うーん 。 知っ てる はず な ん だ けど 。",
+  "ratio": 0.926
+ },
+ "ww/ja/b_idle7": {
+  "hash": "a2f0aa875f",
+  "seconds": 7.784875,
+  "model": "gemini-3.8-live",
+  "transcript": " ……うそ。ちょっとだけ、こわい。だから、いっしょに行こう。",
+  "ratio": 0.786
+ },
+ "ww/ja/b_mem": {
+  "hash": "fbfa19173a",
+  "seconds": 6.149042,
+  "model": "gemini-3.8-live",
+  "transcript": "あの 光 懐かしい 感じ が する ねえ 触っ て み て",
+  "ratio": 0.81
+ },
+ "ww/ja/b_mem2": {
+  "hash": "9328270259",
+  "seconds": 7.54525,
+  "model": "gemini-3.8-live",
+  "transcript": "今 の 私 ? そっ か 。 あなた は 全部 覚え て て くれる ん だ ね 。",
+  "ratio": 0.63
+ },
+ "ww/ja/b_chest": {
+  "hash": "3133ffb71b",
+  "seconds": 4.638417,
+  "model": "gemini-3.8-live",
+  "transcript": "宝くじ を 何々 何 が 入っ て た ? 見せ て 見せ て 。",
+  "ratio": 0.632
+ },
+ "ww/ja/b_shrine": {
+  "hash": "0e516e9ab9",
+  "seconds": 3.038625,
+  "model": "gemini-3.8-live",
+  "transcript": " かひが、うれしそうに鳴ってる。",
+  "ratio": 0.765
+ },
+ "ww/ja/b_whale": {
+  "hash": "b2ea969669",
+  "seconds": 5.281958,
+  "model": "gemini-3.8-live",
+  "transcript": "みて風クジラ 風が残ってる空にしか来ないんだよ",
+  "ratio": 0.667
+ },
+ "ww/ja/b_after1": {
+  "hash": "e3ab3bb525",
+  "seconds": 4.404625,
+  "model": "gemini-3.8-live",
+  "transcript": "ただいまっ て いい 言葉 だ ね 。 何 度 も 言い たく なっ ちゃう 。",
+  "ratio": 0.88
+ },
+ "ww/ja/b_after2": {
+  "hash": "444e0d0871",
+  "seconds": 7.79575,
+  "model": "gemini-3.8-live",
+  "transcript": "次 は どこ へ 行く 初めて の 場所 で も 懐かしい 場所 で も いい よ",
+  "ratio": 0.793
+ },
+ "ww/ja/b_after3": {
+  "hash": "032a1b23d6",
+  "seconds": 6.170083,
+  "model": "gemini-3.8-live",
+  "transcript": "今朝 の 番 どう だっ た ? その 顔 また 嘘 つい てる でしょ ?",
+  "ratio": 0.833
+ },
+ "ww/ja/v5_leon_after_0": {
+  "hash": "bb1943e113",
+  "seconds": 9.212208,
+  "model": "gemini-3.8-live",
+  "transcript": "はっはっはっ。見ろ。依頼の板が真っ白だ。こんなに気持ちのいい暇は生まれて初めてだぞ。",
+  "ratio": 0.947
+ },
+ "ww/ja/v5_leon_after_1": {
+  "hash": "e3b89cc81d",
+  "seconds": 5.631125,
+  "model": "gemini-3.8-live",
+  "transcript": "まあ 、 3 日 で 飽きる だろう が な 。 さあ 、 好き な 旅 を 選べ 。",
+  "ratio": 0.955
+ },
+ "ww/ja/v5_leon_first_0": {
+  "hash": "743ca94a3f",
+  "seconds": 9.259333,
+  "model": "gemini-3.8-live",
+  "transcript": " 起きたか！ 起きたのか！ おい、だれか酒――いや、朝だった。水だ、水を持ってこい！",
+  "ratio": 1
+ },
+ "ww/ja/v5_leon_first_1": {
+  "hash": "8ae7128da7",
+  "seconds": 8.902167,
+  "model": "gemini-3.8-live",
+  "transcript": "お前が守った橋のこちら側 それがこの町 だ 。 だから 今度 は 町 が お前 に 力 を 貸す 。",
+  "ratio": 0.889
+ },
+ "ww/ja/v5_leon_first_2": {
+  "hash": "983929733e",
+  "seconds": 8.461625,
+  "model": "gemini-3.8-live",
+  "transcript": "困りごとのイタを作った。字がきたない？　……俺が書いた。文句は、読めてから言え。",
+  "ratio": 0.938
+ },
+ "ww/ja/v5_leon_n2_0": {
+  "hash": "065b3c9932",
+  "seconds": 8.48875,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "鐘が、ふたつ。寝ていたかざみどりが、けさ回ったんだ。町じゅうで、口をあけて見ていたよ。",
+  "ratio": 1
+ },
+ "ww/ja/v5_leon_n2_1": {
+  "hash": "92b178dbe6",
+  "seconds": 7.466792,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "俺もな、若いころかぜわたりを目ざしたんだ。三日であきらめた。……おまえは、あきらめるな。",
+  "ratio": 1
+ },
+ "ww/ja/v5_leon_idle_0": {
+  "hash": "4eab9ef499",
+  "seconds": 6.2355,
+  "model": "gemini-3.8-live",
+  "transcript": "よう 風当たり 板 は そこ だ 。 読め ない 字 が あっ たら 気合 で 読め 。",
+  "ratio": 0.857
+ },
+ "ww/ja/v5_marco_after_0": {
+  "hash": "6f3decdf21",
+  "seconds": 6.307042,
+  "model": "gemini-3.8-live",
+  "transcript": " 聞いてくれよ。ミナちゃん、帳面のつけを見て「わたし、こんなに？」って、青くなってさ。",
+  "ratio": 1
+ },
+ "ww/ja/v5_marco_after_1": {
+  "hash": "68f6f2df12",
+  "seconds": 6.598542,
+  "model": "gemini-3.8-live",
+  "transcript": "払わなくていいって言ったら怒られた 。 ああ、ほんとに帰ってきたんだなって思ったよ。",
+  "ratio": 0.947
+ },
+ "ww/ja/v5_marco_first_0": {
+  "hash": "0b4cfee547",
+  "seconds": 8.657583,
+  "model": "gemini-3.8-live",
+  "transcript": "いらっしゃ……ええっ！？本物！？よかった、よかったなあ！三割引き！いや、二割！",
+  "ratio": 1
+ },
+ "ww/ja/v5_marco_first_1": {
+  "hash": "77e219c7a7",
+  "seconds": 7.690125,
+  "model": "gemini-3.8-live",
+  "transcript": " これ、見てくれよ。ミナちゃんのつけ。小麦粉、よんじゅうななふくろ。……いちねん、消してない。",
+  "ratio": 1
+ },
+ "ww/ja/v5_marco_first_2": {
+  "hash": "2a08a12a0c",
+  "seconds": 5.990667,
+  "model": "gemini-3.8-live",
+  "transcript": "帰ってきたらきっちり払ってもらうんだ。 だからさ、 ちゃんと連れてきてくれよな。",
+  "ratio": 0.971
+ },
+ "ww/ja/v5_marco_n3_0": {
+  "hash": "e991ec6a57",
+  "seconds": 4.729958,
+  "model": "gemini-3.8-live",
+  "transcript": "さっき誰もいないのに、棚の小麦粉がふわって浮いてさ。",
+  "ratio": 0.92
+ },
+ "ww/ja/v5_marco_n3_1": {
+  "hash": "f9013b9372",
+  "seconds": 2.253792,
+  "model": "gemini-3.8-live",
+  "transcript": "ごめん 、 それ 私",
+  "ratio": 0.625
+ },
+ "ww/ja/v5_marco_n3_2": {
+  "hash": "53fd951c0b",
+  "seconds": 3.021542,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "……よんじゅうはちふくろめ、つけとくよ。ミナちゃん。",
+  "ratio": 1
+ },
+ "ww/ja/v5_marco_idle_0": {
+  "hash": "65644f3ea0",
+  "seconds": 5.378417,
+  "model": "gemini-3.8-live",
+  "transcript": " はいはい、いらっしゃい！ 旅は荷物で決まるんだ。安心を買っていきな！",
+  "ratio": 1
+ },
+ "ww/ja/v5_towa_after_0": {
+  "hash": "b8ec5e034c",
+  "seconds": 6.252917,
+  "model": "gemini-3.8-live",
+  "transcript": "お姉ちゃんね、毎朝わたしに「はじめまして」って言うの。わざと。……ひどくない？",
+  "ratio": 1
+ },
+ "ww/ja/v5_towa_after_1": {
+  "hash": "b34dcbd119",
+  "seconds": 6.772292,
+  "model": "gemini-3.8-live",
+  "transcript": "だから、毎朝「おかえり」って言ってあげるんだ。いちねんぶん、ためてたから。",
+  "ratio": 1
+ },
+ "ww/ja/v5_towa_n4_0": {
+  "hash": "90f587e0c8",
+  "seconds": 6.001958,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "お姉ちゃん、わたしの名前、呼ばなかったね。……ううん、いいの。わかってる。",
+  "ratio": 1
+ },
+ "ww/ja/v5_towa_n4_1": {
+  "hash": "c152d6c092",
+  "seconds": 5.614667,
+  "model": "gemini-3.8-live",
+  "transcript": "わすれちゃってもお姉ちゃんはお姉ちゃんだもん。わたしが、二人ぶんおぼえてる！",
+  "ratio": 1
+ },
+ "ww/ja/v5_towa_n3_0": {
+  "hash": "54fb8afac3",
+  "seconds": 6.911417,
+  "model": "gemini-3.8-live",
+  "transcript": "……いま、ほっぺに、だれかさわった。あったかかった。お姉ちゃん、だよね？",
+  "ratio": 1
+ },
+ "ww/ja/v5_towa_n3_1": {
+  "hash": "6ef0fd1e0f",
+  "seconds": 3.601958,
+  "model": "gemini-3.8-live",
+  "transcript": "うん 。 戸 は 背 が 伸び た ね 。",
+  "ratio": 0.7
+ },
+ "ww/ja/v5_towa_n3_2": {
+  "hash": "83ad2384ec",
+  "seconds": 2.686333,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "あと、ひとつ。いっしょに、鳴らそう。",
+  "ratio": 1
+ },
+ "ww/ja/v5_towa_n1_0": {
+  "hash": "2e2e27540a",
+  "seconds": 6.230083,
+  "model": "gemini-3.8-live",
+  "transcript": "聞こえた ? 金 の 音 。 その 時 誰 か が と あっ て 呼ん だ 気 が し て 。",
+  "ratio": 0.692
+ },
+ "ww/ja/v5_towa_n1_1": {
+  "hash": "3938162c7c",
+  "seconds": 6.633667,
+  "model": "gemini-3.8-live",
+  "transcript": "ね 、 そこ に いる ん でしょ ? 返事 し なく て いい よ 。 私 勝手 に 喋る から 。",
+  "ratio": 0.697
+ },
+ "ww/ja/v5_towa_n1_2": {
+  "hash": "1bc65fa0df",
+  "seconds": 4.943333,
+  "model": "gemini-3.8-live",
+  "transcript": "きのうはね、パンが、半分だけこげたの。半分は、成功！",
+  "ratio": 1
+ },
+ "ww/ja/v5_towa_first_0": {
+  "hash": "3787daed4a",
+  "seconds": 5.031833,
+  "model": "gemini-3.8-live",
+  "transcript": "……うそ、うそ！起きてる！ほんとに、起きてる！",
+  "ratio": 0.889
+ },
+ "ww/ja/v5_towa_first_1": {
+  "hash": "462aced84a",
+  "seconds": 14.874417,
+  "model": "gemini-3.8-live",
+  "transcript": "ごめん ね 。 なか な いっ て 決め て た の に 。 お姉ちゃん が ね 、 言っ て た の 。 寝坊助 だ から 待っ て て あげ てっ て 。",
+  "ratio": 0.886
+ },
+ "ww/ja/v5_towa_first_2": {
+  "hash": "029ab819e1",
+  "seconds": 8.10375,
+  "model": "gemini-3.8-live",
+  "transcript": "お姉ちゃんは、あのお城で眠ってる。よっつの塔の鐘が鳴れば、風がもどって、道がひらくの。",
+  "ratio": 1
+ },
+ "ww/ja/v5_towa_first_3": {
+  "hash": "7579ad377f",
+  "seconds": 9.073958,
+  "model": "gemini-3.8-live",
+  "transcript": "私 、 毎日 パン を 焼い て 待っ てる 。 焦げ てる けど だ から 2人 で 帰っ て き て ね 。",
+  "ratio": 0.794
+ },
+ "ww/ja/v5_gando_after_0": {
+  "hash": "e7a90f4fc6",
+  "seconds": 6.236708,
+  "model": "gemini-3.8-live",
+  "transcript": "みんなのやつ 俺 のろ で また 罪 を 焼きおっ た 。 うまかっ た ぞ 。 誰 に も 言う な 。",
+  "ratio": 0.781
+ },
+ "ww/ja/v5_gando_after_1": {
+  "hash": "88ded91713",
+  "seconds": 7.384417,
+  "model": "gemini-3.8-live",
+  "transcript": "で、その剣だ。いくさが終わっても、やいばは手入れしてやれ。ともだちだろうが。",
+  "ratio": 1
+ },
+ "ww/ja/v5_gando_first_0": {
+  "hash": "980162db1e",
+  "seconds": 5.524167,
+  "model": "gemini-3.8-live",
+  "transcript": "……ふん。やっと起きたか。いちねんも寝おって。腕がなまっとるだろう。",
+  "ratio": 1
+ },
+ "ww/ja/v5_gando_first_1": {
+  "hash": "9a171ff059",
+  "seconds": 6.865958,
+  "model": "gemini-3.8-live",
+  "transcript": "剣 は 打ち直し て おい た 。 毎日 だ 。 眠れ ん 夜 は 土 を 振るう に 限る から な 。",
+  "ratio": 0.9
+ },
+ "ww/ja/v5_gando_first_2": {
+  "hash": "8f27a7247a",
+  "seconds": 8.084042,
+  "model": "gemini-3.8-live",
+  "transcript": " いいか。剣は、力でふるな。風を切るんじゃない、風にのせるんだ。……ミナの受け売りだがな。",
+  "ratio": 1
+ },
+ "ww/ja/v5_gando_shield_0": {
+  "hash": "d01c5a7cdd",
+  "seconds": 8.715583,
+  "model": "gemini-3.8-live",
+  "transcript": "その手 飾り か 相手 の 剣 が 光る 時 押し返せ 崩れ た 相手 は 好き だらけ だ 。",
+  "ratio": 0.758
+ },
+ "ww/ja/v5_gando_n4_0": {
+  "hash": "c4f77a0e53",
+  "seconds": 6.228708,
+  "model": "gemini-3.8-live",
+  "transcript": "いくのか。 持って行け。 露の日だ。 言葉の代わりだと思え。",
+  "ratio": 0.783
+ },
+ "ww/ja/v5_gando_n4_1": {
+  "hash": "7cc3f825e7",
+  "seconds": 4.737292,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "ふたりぶんの飯を、用意しておく。冷めんうちに、もどれ。",
+  "ratio": 1
+ },
+ "ww/ja/v5_gando_idle_0": {
+  "hash": "04a08c9296",
+  "seconds": 6.646417,
+  "model": "gemini-3.8-live",
+  "transcript": "光 の かけら を 持っ て き た か 。 貸し て みろ 。 その 剣 、 まだまだ 化ける ぞ 。",
+  "ratio": 1
  }
 }
