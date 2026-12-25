@@ -14971,5 +14971,439 @@
   "model": "gemini-3.8-live",
   "transcript": "You ran. Me and ran after you. I stood there. So I made up my mind, never again.",
   "ratio": 0.948
+ },
+ "ww/en/v5_kuro_first_2": {
+  "hash": "674e3cfbcb",
+  "seconds": 5.150708,
+  "model": "gemini-3.8-live",
+  "transcript": "I will hold the gate. You go, and do not look back.",
+  "ratio": 1
+ },
+ "ww/en/v5_kuro_n1_0": {
+  "hash": "684f1543ad",
+  "seconds": 6.160208,
+  "model": "gemini-3.8-live",
+  "transcript": " My hands shook when I heard the bell. Not from fear. ...I think I was happy.",
+  "ratio": 1
+ },
+ "ww/en/v5_kuro_idle_0": {
+  "hash": "e71ae31c3e",
+  "seconds": 8.313458,
+  "model": "gemini-3.8-live",
+  "transcript": "A skilled swordsman waits behind his guard. Take the blow, and answer it. Or slip around like the wind.",
+  "ratio": 1
+ },
+ "ww/en/v5_lina_after_0": {
+  "hash": "2a2a2c14f9",
+  "seconds": 7.259542,
+  "model": "gemini-3.8-live",
+  "transcript": " A bud for a whole year, and it bloomed today. ...The very morning Mina sang.",
+  "ratio": 0.812
+ },
+ "ww/en/v5_lina_first_0": {
+  "hash": "66811228e3",
+  "seconds": 11.965667,
+  "model": "gemini-3.8-live",
+  "transcript": "Eek. Oh, sorry. I was talking to the leaves. Um you did not hear that. Did you?",
+  "ratio": 0.983
+ },
+ "ww/en/v5_lina_first_1": {
+  "hash": "80a79a8a8d",
+  "seconds": 8.519667,
+  "model": "gemini-3.8-live",
+  "transcript": "Here, sun apples. They have not grown sweet since the wind stopped, but these two tried very hard.",
+  "ratio": 1
+ },
+ "ww/en/v5_lina_n2_0": {
+  "hash": "e91d77aa05",
+  "seconds": 6.129917,
+  "model": "gemini-3.8-live",
+  "transcript": "\nEveryone in the field is rustling! \"Wind! Wind!\" they say! ...I am not strange, you know?",
+  "ratio": 1
+ },
+ "ww/en/v5_lina_n2_1": {
+  "hash": "09ef4d5e2d",
+  "seconds": 2.366,
+  "model": "gemini-3.8-live",
+  "transcript": "Mhm, I can hear them too.",
+  "ratio": 0.947
+ },
+ "ww/en/v5_lina_idle_0": {
+  "hash": "0e77c2d986",
+  "seconds": 5.654375,
+  "model": "gemini-3.8-live",
+  "transcript": " If you find a flower on the road, please tell me. I would like to give it a name.",
+  "ratio": 1
+ },
+ "ww/en/v5_mio_after_0": {
+  "hash": "9b3e462ec6",
+  "seconds": 5.100167,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Mina taught me how to fly! Like this, hup! ...I flew three centimetres!",
+  "ratio": 1
+ },
+ "ww/en/v5_mio_camp_0": {
+  "hash": "780fea7c73",
+  "seconds": 5.286125,
+  "model": "gemini-3.8-live",
+  "transcript": " Let us play windwalkers! I will be the windwalker, and Sora is the ladder!",
+  "ratio": 1
+ },
+ "ww/en/v5_mio_camp_1": {
+  "hash": "7170fe87fa",
+  "seconds": 5.844208,
+  "model": "gemini-3.8-live",
+  "transcript": "They say we must not climb the real tower, so you climb it for us.",
+  "ratio": 1
+ },
+ "ww/en/v5_sora_after_0": {
+  "hash": "179096dfac",
+  "seconds": 5.775917,
+  "model": "gemini-3.8-live",
+  "transcript": " When I grow up I am going to be a windwalker. I am done being the ladder.",
+  "ratio": 1
+ },
+ "ww/en/v5_sora_camp_0": {
+  "hash": "43c4f816c1",
+  "seconds": 4.878667,
+  "model": "gemini-3.8-live",
+  "transcript": "I always have to be the ladder, but I know a secret.",
+  "ratio": 1
+ },
+ "ww/en/v5_sora_camp_1": {
+  "hash": "d05768a60d",
+  "seconds": 7.057958,
+  "model": "gemini-3.8-live",
+  "transcript": " At night there are great shining fish at the lake. Swimming in the sky. It is true!",
+  "ratio": 1
+ },
+ "ww/en/v5_sera_after_0": {
+  "hash": "a233a088cb",
+  "seconds": 6.722,
+  "model": "gemini-3.8-live",
+  "transcript": " I have added the last page to the book. \"And Aria and her knight blew on together.\"",
+  "ratio": 1
+ },
+ "ww/en/v5_sera_after_1": {
+  "hash": "b6eb21c229",
+  "seconds": 8.462,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "An ending nobody knew for three hundred years. ...I am so glad I am a scholar.",
+  "ratio": 1
+ },
+ "ww/en/v5_sera_first_0": {
+  "hash": "ac2ec6ef59",
+  "seconds": 7.814083,
+  "model": "gemini-3.8-live",
+  "transcript": " Shh. The forest is just... oh, no, forgive me, a visitor. My name is Sera.",
+  "ratio": 1
+ },
+ "ww/en/v5_sera_first_1": {
+  "hash": "095fde7b77",
+  "seconds": 8.501333,
+  "model": "gemini-3.8-live",
+  "transcript": " Do you know of the Wind Maiden? Three hundred years ago she sang the wind into being. Her name was Aria.",
+  "ratio": 1
+ },
+ "ww/en/v5_sera_first_2": {
+  "hash": "8db03c3c19",
+  "seconds": 7.025583,
+  "model": "gemini-3.8-live",
+  "transcript": " And beside her there was always a knight. ...His name alone has been scratched out of every book.",
+  "ratio": 1
+ },
+ "ww/en/v5_sera_n2_0": {
+  "hash": "7283a09dff",
+  "seconds": 8.874292,
+  "model": "gemini-3.8-live",
+  "transcript": " \"I found it. The line after the scratched one. \"The wind took her from me. Then let there be no wind.\"\"",
+  "ratio": 1
+ },
+ "ww/en/v5_sera_n2_1": {
+  "hash": "07edd708ce",
+  "seconds": 6.446,
+  "model": "gemini-3.8-live",
+  "transcript": " The Shadow King may not be a monster at all. He may be someone who is weeping.",
+  "ratio": 1
+ },
+ "ww/en/v5_sera_idle_0": {
+  "hash": "487afe1f2d",
+  "seconds": 6.388083,
+  "model": "gemini-3.8-live",
+  "transcript": "The glowing mushrooms grow brighter if you sing to them. Not that I have tried,",
+  "ratio": 0.984
+ },
+ "ww/en/v5_ren_after_0": {
+  "hash": "530bb76b61",
+  "seconds": 8.552542,
+  "model": "gemini-3.8-live",
+  "transcript": "The wind is back, and now every arrow goes wide. It is wonderful, finally a challenge.",
+  "ratio": 1
+ },
+ "ww/en/v5_ren_first_0": {
+  "hash": "dbcf6928c0",
+  "seconds": 10.696417,
+  "model": "gemini-3.8-live",
+  "transcript": "Do not move. Good, it ran. No, not you. The deer behind you.",
+  "ratio": 1
+ },
+ "ww/en/v5_ren_first_1": {
+  "hash": "ae122e16e2",
+  "seconds": 8.300958,
+  "model": "gemini-3.8-live",
+  "transcript": " A forest with no wind is a frightening place. The arrows fly too straight. Nothing makes a sound.",
+  "ratio": 1
+ },
+ "ww/en/v5_ren_first_2": {
+  "hash": "fb34aeaead",
+  "seconds": 5.53675,
+  "model": "gemini-3.8-live",
+  "transcript": " If you meet Zaji in the canyon, pass this on. \"At climbing trees, I win.\"",
+  "ratio": 1
+ },
+ "ww/en/v5_ren_idle_0": {
+  "hash": "a9afa6ad50",
+  "seconds": 6.217958,
+  "model": "gemini-3.8-live",
+  "transcript": " The ones that throw lights get a real shock when you bat them back with a shield.",
+  "ratio": 0.842
+ },
+ "ww/en/v5_ruka_after_0": {
+  "hash": "5c6fe8182d",
+  "seconds": 6.0875,
+  "model": "gemini-3.8-live",
+  "transcript": " So, did that blue cloth walk the sky? ...Did I not say so? I have an eye for these things.",
+  "ratio": 1
+ },
+ "ww/en/v5_ruka_first_0": {
+  "hash": "cf62138f15",
+  "seconds": 8.091,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Welcome! ...Oh my. That blue cloth on your shoulder. Well, well. So you are the one.",
+  "ratio": 1
+ },
+ "ww/en/v5_ruka_first_1": {
+  "hash": "e4cba21399",
+  "seconds": 6.073958,
+  "model": "gemini-3.8-live",
+  "transcript": " Two years ago a girl haggled with me, close to tears. \"It has to be this one,\" she said.",
+  "ratio": 1
+ },
+ "ww/en/v5_ruka_first_2": {
+  "hash": "30b844a901",
+  "seconds": 3.654917,
+  "model": "gemini-3.8-live",
+  "transcript": "Woah, Ruka, do not tell that story.",
+  "ratio": 0.926
+ },
+ "ww/en/v5_ruka_first_3": {
+  "hash": "d7a61cee5b",
+  "seconds": 5.797708,
+  "model": "gemini-3.8-live",
+  "transcript": "I asked who it was for, and she went red to the ears. Ah, you take good care of it.",
+  "ratio": 0.967
+ },
+ "ww/en/v5_ruka_idle_0": {
+  "hash": "aa85a04d72",
+  "seconds": 5.301375,
+  "model": "gemini-3.8-live",
+  "transcript": " Looking is free. Touching is half a sale. Now, hold out your hands!",
+  "ratio": 1
+ },
+ "ww/en/v5_doran_after_0": {
+  "hash": "9adada218a",
+  "seconds": 6.810667,
+  "model": "gemini-3.8-live",
+  "transcript": " ...I expect it was just this gentle, three hundred years ago.",
+  "ratio": 0.836
+ },
+ "ww/en/v5_doran_first_0": {
+  "hash": "236e52ca7d",
+  "seconds": 6.117917,
+  "model": "gemini-3.8-live",
+  "transcript": "Ho, a young one who smells of wind. Two of you, I see.",
+  "ratio": 1
+ },
+ "ww/en/v5_doran_first_1": {
+  "hash": "a348b4c4df",
+  "seconds": 1.225958,
+  "model": "gemini-3.8-live",
+  "transcript": "You can tell",
+  "ratio": 1
+ },
+ "ww/en/v5_doran_first_2": {
+  "hash": "f1a383f6b3",
+  "seconds": 10.569625,
+  "model": "gemini-3.8-live",
+  "transcript": " With age the eyes grow dim, but you begin to see all sorts of other things. Ho",
+  "ratio": 0.822
+ },
+ "ww/en/v5_doran_n3_0": {
+  "hash": "90da6e6c7f",
+  "seconds": 6.526167,
+  "model": "gemini-3.8-live",
+  "transcript": " My grandfather's grandfather once saw the knight weep, so they say.",
+  "ratio": 1
+ },
+ "ww/en/v5_doran_n3_1": {
+  "hash": "5cad7dfcad",
+  "seconds": 8.820583,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Hi was the one who let go of her hand. You see, a person cannot forget the one they could not protect.",
+  "ratio": 0.987
+ },
+ "ww/en/v5_doran_idle_0": {
+  "hash": "0a1a928a39",
+  "seconds": 7.057958,
+  "model": "gemini-3.8-live",
+  "transcript": "Memories are heavy to carry, hey? Good. That is what keeps you from blowing away.",
+  "ratio": 0.968
+ },
+ "ww/en/v5_zaji_after_0": {
+  "hash": "893dd2003c",
+  "seconds": 6.705542,
+  "model": "gemini-3.8-live",
+  "transcript": "Next up, that's Island Above the Clouds. The way up? No idea. That is what makes it fun.",
+  "ratio": 0.985
+ },
+ "ww/en/v5_zaji_first_0": {
+  "hash": "a422e2943d",
+  "seconds": 6.652292,
+  "model": "gemini-3.8-live",
+  "transcript": "Hey, I'm Zaji. I just fell straight off that cliff, no injuries, probably.",
+  "ratio": 0.982
+ },
+ "ww/en/v5_zaji_first_1": {
+  "hash": "ad2134d28e",
+  "seconds": 8.497958,
+  "model": "gemini-3.8-live",
+  "transcript": " With a cliff, do not look up. Look one handhold ahead. And before you know it, you are in the sky.",
+  "ratio": 1
+ },
+ "ww/en/v5_zaji_first_2": {
+  "hash": "fa93a4f69c",
+  "seconds": 2.199625,
+  "model": "gemini-3.8-live",
+  "transcript": "That is a lovely way to put it.",
+  "ratio": 1
+ },
+ "ww/en/v5_zaji_again_0": {
+  "hash": "a6a2fe50ec",
+  "seconds": 5.73875,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Ren says he wins at trees? A tree's just a cliff standing up!",
+  "ratio": 0.92
+ },
+ "ww/en/v5_yukime_after_0": {
+  "hash": "6323405d90",
+  "seconds": 7.011458,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Mina scolded me. \"Thank you for keeping my secret. But it must have been so hard,\" she said.",
+  "ratio": 1
+ },
+ "ww/en/v5_yukime_after_1": {
+  "hash": "d4196c690d",
+  "seconds": 3.734833,
+  "model": "gemini-3.8-live",
+  "transcript": "That is not fair! How could I not cry?",
+  "ratio": 1
+ },
+ "ww/en/v5_yukime_mem_0": {
+  "hash": "b2025b8cfd",
+  "seconds": 4.652917,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "...So you saw. What the two of us spoke of that day.",
+  "ratio": 1
+ },
+ "ww/en/v5_yukime_mem_1": {
+  "hash": "bde7c13c89",
+  "seconds": 7.618125,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "\"Do not tell them.\" I nodded. I nodded, and I have not slept for a year.",
+  "ratio": 1
+ },
+ "ww/en/v5_yukime_mem_2": {
+  "hash": "bfc10cf835",
+  "seconds": 5.207875,
+  "model": "gemini-3.8-live",
+  "transcript": "Hate me if you will, but I beg you, bring that child back.",
+  "ratio": 1
+ },
+ "ww/en/v5_yukime_first_0": {
+  "hash": "ec0a4bc0de",
+  "seconds": 10.0885,
+  "model": "gemini-3.8-live",
+  "transcript": " ...Those eyes. I see. So you woke. ...You did well to climb through this snow.",
+  "ratio": 0.931
+ },
+ "ww/en/v5_yukime_first_1": {
+  "hash": "9e0828d003",
+  "seconds": 7.521958,
+  "model": "gemini-3.8-live",
+  "transcript": " I command this fortress. Sit by the fire. That is an order.",
+  "ratio": 0.833
+ },
+ "ww/en/v5_yukime_first_2": {
+  "hash": "17a02fe847",
+  "seconds": 10.093708,
+  "model": "gemini-3.8-live",
+  "transcript": " The knights in ice fear fire. If your sword will not bite, melt them first. ...Do not die. That",
+  "ratio": 0.843
+ },
+ "ww/en/v5_yukime_idle_0": {
+  "hash": "9d0284512d",
+  "seconds": 6.287583,
+  "model": "gemini-3.8-live",
+  "transcript": "Stay and look at the night sky. Our aurora never went out even when the wind did.",
+  "ratio": 1
+ },
+ "ww/en/v5_toto_after_0": {
+  "hash": "4db3bdbea4",
+  "seconds": 8.763917,
+  "model": "gemini-3.8-live",
+  "transcript": " I put the lamp out for the first time in a year. Nobody is lost any more. ...No. On second thought, I will leave it lit.",
+  "ratio": 1
+ },
+ "ww/en/v5_toto_n4_0": {
+  "hash": "67e55cfded",
+  "seconds": 6.084333,
+  "model": "gemini-3.8-live",
+  "transcript": "Look at it, a bridge of light. So the old man's stories were true.",
+  "ratio": 1
+ },
+ "ww/en/v5_toto_n4_1": {
+  "hash": "1ff66957a8",
+  "seconds": 6.324833,
+  "model": "gemini-3.8-live",
+  "transcript": " Off you go. I will keep the lamp lit. Bright enough for two.",
+  "ratio": 1
+ },
+ "ww/en/v5_toto_first_0": {
+  "hash": "d0745714be",
+  "seconds": 7.737,
+  "model": "gemini-3.8-live",
+  "transcript": " Not one since the wind stopped. I sit here every day all the same.",
+  "ratio": 0.85
+ },
+ "ww/en/v5_toto_first_1": {
+  "hash": "e57e487ebc",
+  "seconds": 6.070625,
+  "model": "gemini-3.8-live",
+  "transcript": "I saw it. That night, one small light, it slipped right into your chest.",
+  "ratio": 1
+ },
+ "ww/en/v5_toto_first_2": {
+  "hash": "5c0d19c2a5",
+  "seconds": 7.503708,
+  "model": "gemini-3.8-live",
+  "transcript": " It was beautiful. ...So beautiful that I still light a lamp on the pier every night. So she can find her way.",
+  "ratio": 1
+ },
+ "ww/en/v5_toto_idle_0": {
+  "hash": "674e3dced3",
+  "seconds": 7.623708,
+  "model": "gemini-3.8-live",
+  "transcript": " The harbour shop is always open. The fishing rod is... not for sale. That one is mine.",
+  "ratio": 1
  }
 }
