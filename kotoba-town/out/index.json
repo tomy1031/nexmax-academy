@@ -11613,11 +11613,11 @@
   "ratio": 1
  },
  "ww/ja/fire_0_0": {
-  "hash": "e974ce0bf8",
-  "seconds": 6.899542,
+  "hash": "1ce2225cc3",
+  "seconds": 5.645833,
   "model": "gemini-3.8-live",
-  "transcript": "きって不思議。見てるだけでお腹が空いてくるの。少いけど",
-  "ratio": 0.643
+  "transcript": "ひ、って、ふしぎ。見てるだけで、おなかがすいてくるの。……すかないけど。",
+  "ratio": 1
  },
  "ww/ja/fire_0_1": {
   "hash": "7fc9fb94ef",
@@ -11662,18 +11662,18 @@
   "ratio": 0.786
  },
  "ww/ja/fire_2_1": {
-  "hash": "5cc9557402",
-  "seconds": 4.514792,
+  "hash": "92cd0ceb02",
+  "seconds": 3.545708,
   "model": "gemini-3.8-live",
-  "transcript": "すれ た ん じゃ ない よ 。 ただ あなた の 声 で 聞き たい の 。",
-  "ratio": 0.913
+  "transcript": "忘れ た ん じゃ ない よ ただ あなた の 声 で 聞き たい の",
+  "ratio": 1
  },
  "ww/ja/fire_2_2": {
-  "hash": "46950dae6a",
-  "seconds": 6.290875,
+  "hash": "a026a4a140",
+  "seconds": 4.22,
   "model": "gemini-3.8-live",
-  "transcript": "うーん。 そっか。 いい 日 だっ た ん だ ね。",
-  "ratio": 0.875
+  "transcript": "うん。うん。 そっか。 いい日だったんだね。",
+  "ratio": 1
  },
  "ww/ja/fire_3_0": {
   "hash": "942bf26ebe",
@@ -11690,11 +11690,11 @@
   "ratio": 1
  },
  "ww/ja/fire_3_2": {
-  "hash": "e2cc4b3143",
-  "seconds": 6.148375,
+  "hash": "e5f48700d9",
+  "seconds": 6.02375,
   "model": "gemini-3.8-live",
-  "transcript": "なんてね。 もう寝 なさい。 ねぼけさん。 好き な 歌 歌 って あげる。",
-  "ratio": 0.852
+  "transcript": "なんて、ね。もう寝なさい、ネボスケさん。……すきな歌、うたってあげる。",
+  "ratio": 1
  },
  "ww/ja/fire_4_0": {
   "hash": "b598adc255",
@@ -11711,11 +11711,11 @@
   "ratio": 0.857
  },
  "ww/ja/fire_4_2": {
-  "hash": "490f2c84bc",
-  "seconds": 3.132042,
-  "model": "gemini-3.1-flash-live-preview",
-  "transcript": "で 、 話さ ない で 朝 まで",
-  "ratio": 0.7
+  "hash": "210c0ed141",
+  "seconds": 3.379583,
+  "model": "gemini-3.8-live",
+  "transcript": "手離さ ない で 朝 まで",
+  "ratio": 1
  },
  "ww/ja/fire_6_0": {
   "hash": "6a54f9d511",
@@ -11753,11 +11753,11 @@
   "ratio": 0.882
  },
  "ww/ja/st_wake_2": {
-  "hash": "d1ea51c0e0",
-  "seconds": 7.20525,
+  "hash": "5873060df3",
+  "seconds": 8.10325,
   "model": "gemini-3.8-live",
-  "transcript": "に だ よ 。 体 は まだ お 城 の 中 。 でも ね 、 声 だけ 風 に 乗っ て 逃げ て き ちゃっ た 。",
-  "ratio": 0.818
+  "transcript": "みんなだよ。 体 は まだ お 城 の 中 。 でも ね 声 だけ 風 に 乗っ て 逃げ て き ちゃっ た 。",
+  "ratio": 0.875
  },
  "ww/ja/st_wake_3": {
   "hash": "9f83973c1d",
@@ -11879,11 +11879,11 @@
   "ratio": 1
  },
  "ww/ja/mem_forest_2": {
-  "hash": "75c2ac48a7",
-  "seconds": 5.439958,
+  "hash": "c139b3a131",
+  "seconds": 3.954333,
   "model": "gemini-3.8-live",
-  "transcript": "え ? それ は 分から ない 。 気 が つい たら 知っ て た の 。",
-  "ratio": 0.8
+  "transcript": "え 、 わから ない 。 気 が つい たら 知っ て た の 。",
+  "ratio": 1
  },
  "ww/ja/mem_forest_3": {
   "hash": "2a0df802fd",
@@ -11949,11 +11949,11 @@
   "ratio": 1
  },
  "ww/ja/mem_canyon_5": {
-  "hash": "cae56366c0",
-  "seconds": 6.413583,
+  "hash": "4d3cd744e6",
+  "seconds": 5.315083,
   "model": "gemini-3.8-live",
-  "transcript": "それ うん 。 これ に する 。 落ち て も 私 の 風 が 受け止める の 。",
-  "ratio": 0.826
+  "transcript": "うん 。これにする 。落ちても 、わたしの風が受けとめる",
+  "ratio": 0.957
  },
  "ww/ja/mem_canyon_6": {
   "hash": "e76b2668c0",
@@ -12439,11 +12439,11 @@
   "ratio": 0.742
  },
  "ww/ja/b_tower1": {
-  "hash": "e9041e1b89",
-  "seconds": 6.48425,
+  "hash": "c722063518",
+  "seconds": 5.84725,
   "model": "gemini-3.8-live",
-  "transcript": "あの 塔 を 鳴らし て み て 。 鐘 の 音 が 風 の 結び目 を ほどく の 。",
-  "ratio": 0.917
+  "transcript": "あの と 鳴らし て み て 。 鐘 の 音 が 風 の 結び目 を ほどく の 。",
+  "ratio": 0.88
  },
  "ww/ja/b_camp": {
   "hash": "b61f5ec4a4",
@@ -12719,11 +12719,11 @@
   "ratio": 0.793
  },
  "ww/ja/b_after3": {
-  "hash": "032a1b23d6",
-  "seconds": 6.170083,
+  "hash": "be95364ec5",
+  "seconds": 5.308208,
   "model": "gemini-3.8-live",
   "transcript": "今朝 の 番 どう だっ た ? その 顔 また 嘘 つい てる でしょ ?",
-  "ratio": 0.833
+  "ratio": 0.75
  },
  "ww/ja/v5_leon_after_0": {
   "hash": "bb1943e113",
@@ -13062,11 +13062,11 @@
   "ratio": 0.826
  },
  "ww/ja/v5_kuro_first_0": {
-  "hash": "79d1cf8ece",
-  "seconds": 5.700625,
+  "hash": "5fb92a238d",
+  "seconds": 8.550083,
   "model": "gemini-3.8-live",
-  "transcript": "すまない あの夜 俺は 足がすくんで 動けなかった",
-  "ratio": 0.778
+  "transcript": "生きて い た か 。 すま ない 。 あの 夜 俺 は 足 が すくん で 動け なかっ た 。",
+  "ratio": 1
  },
  "ww/ja/v5_kuro_first_1": {
   "hash": "0daa50802b",
@@ -13244,11 +13244,11 @@
   "ratio": 0.75
  },
  "ww/ja/v5_ren_first_0": {
-  "hash": "eff2c16a9a",
-  "seconds": 7.683792,
+  "hash": "78b9fd0fec",
+  "seconds": 6.938208,
   "model": "gemini-3.8-live",
-  "transcript": " ……よし、逃げた。いや、あんたじゃない。うしろの鹿だ。",
-  "ratio": 0.87
+  "transcript": "動く な 。 よし 、 逃げ た 。 いや 、 あんた じゃ ない 。 後ろ の 鹿 だ 。",
+  "ratio": 0.833
  },
  "ww/ja/v5_ren_first_1": {
   "hash": "b4f40406e5",
@@ -13279,11 +13279,11 @@
   "ratio": 1
  },
  "ww/ja/v5_ruka_first_0": {
-  "hash": "04a30279c3",
-  "seconds": 8.799917,
+  "hash": "9d6b290164",
+  "seconds": 8.098333,
   "model": "gemini-3.8-live",
-  "transcript": "いらっしゃい 、その 方 の 青い 犬 の 、 うん 、 そう か 、 あんた が ね 、",
-  "ratio": 0.75
+  "transcript": "いらっしゃい。 おや? その肩の青い布。 ふうん、そうかい。 あんたがね。",
+  "ratio": 0.964
  },
  "ww/ja/v5_ruka_first_1": {
   "hash": "3f941ee69e",
@@ -13412,11 +13412,11 @@
   "ratio": 1
  },
  "ww/ja/v5_yukime_mem_0": {
-  "hash": "3fb4ededcb",
-  "seconds": 4.378208,
+  "hash": "9e7352a41a",
+  "seconds": 3.797417,
   "model": "gemini-3.8-live",
-  "transcript": "……見たのだな。あの日の、ふたりの",
-  "ratio": 0.867
+  "transcript": "みたのだな あの日の2人の話を",
+  "ratio": 0.733
  },
  "ww/ja/v5_yukime_mem_1": {
   "hash": "7f0e2879ac",
@@ -14537,5 +14537,439 @@
   "model": "gemini-3.8-live",
   "transcript": "Uh, you're making me shy. Don't look at the see-through parts.",
   "ratio": 0.957
+ },
+ "ww/en/b_idle4": {
+  "hash": "b92277f86c",
+  "seconds": 8.300625,
+  "model": "gemini-3.8-live",
+  "transcript": "How to make the bread, flour, water, herbs, and then, um, what was it?",
+  "ratio": 1
+ },
+ "ww/en/b_idle5": {
+  "hash": "496756bd6f",
+  "seconds": 4.898625,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Can I hold your hand? Just for a bit, so I know I'm really here.",
+  "ratio": 1
+ },
+ "ww/en/b_idle6": {
+  "hash": "bb7fc7f913",
+  "seconds": 4.999125,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Tell me more about you. ...No, I mean, I should already know.",
+  "ratio": 1
+ },
+ "ww/en/b_idle7": {
+  "hash": "3d8f74e5a8",
+  "seconds": 6.157458,
+  "model": "gemini-3.8-live",
+  "transcript": "I'm not scared, that's a lie. A little scared. So let's go together.",
+  "ratio": 1
+ },
+ "ww/en/b_mem": {
+  "hash": "e8b3288bc4",
+  "seconds": 6.544583,
+  "model": "gemini-3.8-live",
+  "transcript": "That light. It feels so familiar. Hey, try touching it.",
+  "ratio": 1
+ },
+ "ww/en/b_mem2": {
+  "hash": "04cce19e41",
+  "seconds": 6.592458,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Was that... me? ...I see. You remember all of it, for me.",
+  "ratio": 1
+ },
+ "ww/en/b_chest": {
+  "hash": "d4fd28f88d",
+  "seconds": 4.65425,
+  "model": "gemini-3.8-live",
+  "transcript": " A treasure chest! What was inside? Show me, show me!",
+  "ratio": 1
+ },
+ "ww/en/b_shrine": {
+  "hash": "afcf118471",
+  "seconds": 3.610375,
+  "model": "gemini-3.8-live",
+  "transcript": "You did it! The songstone sounds so happy.",
+  "ratio": 1
+ },
+ "ww/en/b_whale": {
+  "hash": "a3dcefdc51",
+  "seconds": 4.690125,
+  "model": "gemini-3.8-live",
+  "transcript": "Look, a wind whale! They only come where the sky still has wind.",
+  "ratio": 1
+ },
+ "ww/en/b_after1": {
+  "hash": "d9be902101",
+  "seconds": 5.367333,
+  "model": "gemini-3.8-live",
+  "transcript": "I'm home is such a nice thing to say. I want to say it over and over",
+  "ratio": 1
+ },
+ "ww/en/b_after2": {
+  "hash": "9b79b048f7",
+  "seconds": 4.741167,
+  "model": "gemini-3.8-live",
+  "transcript": "Where to next? Somewhere new, somewhere old? I don't mind.",
+  "ratio": 1
+ },
+ "ww/en/b_after3": {
+  "hash": "949ba09263",
+  "seconds": 5.971417,
+  "model": "gemini-3.8-live",
+  "transcript": "How was this morning's bread? That face, you're lying again, aren't you?",
+  "ratio": 1
+ },
+ "ww/en/v5_leon_after_0": {
+  "hash": "003c7a2c1d",
+  "seconds": 7.199458,
+  "model": "gemini-3.8-live",
+  "transcript": "Look at the board, blank. I have never been so happily bored in my life.",
+  "ratio": 0.902
+ },
+ "ww/en/v5_leon_after_1": {
+  "hash": "1823f243da",
+  "seconds": 5.233958,
+  "model": "gemini-3.8-live",
+  "transcript": " Give me three days and I will be sick of it. Go on, pick yourself",
+  "ratio": 0.86
+ },
+ "ww/en/v5_leon_first_0": {
+  "hash": "acd1e2ea21",
+  "seconds": 8.17675,
+  "model": "gemini-3.8-live",
+  "transcript": " You are actually up! Someone bring the ale -- no, it is morning. Water! Bring water!",
+  "ratio": 0.886
+ },
+ "ww/en/v5_leon_first_1": {
+  "hash": "bccde224ed",
+  "seconds": 6.08325,
+  "model": "gemini-3.8-live",
+  "transcript": " This town is the side of the bridge you kept safe. So now it is our turn to lend you a hand.",
+  "ratio": 1
+ },
+ "ww/en/v5_leon_first_2": {
+  "hash": "e4524c7daa",
+  "seconds": 7.769708,
+  "model": "gemini-3.8-live",
+  "transcript": " I made a board of folk who need help. Terrible handwriting? ...It is mine. Complain once you can read",
+  "ratio": 0.975
+ },
+ "ww/en/v5_leon_n2_0": {
+  "hash": "ffb6b99d04",
+  "seconds": 5.735292,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Two bells now! The old weather cock turned this morning. The whole town stood and gaped.",
+  "ratio": 1
+ },
+ "ww/en/v5_leon_n2_1": {
+  "hash": "8dfd627a52",
+  "seconds": 6.529958,
+  "model": "gemini-3.8-live",
+  "transcript": " I wanted to be a windwalker once. I gave up in three days. ...Do not you dare.",
+  "ratio": 1
+ },
+ "ww/en/v5_leon_idle_0": {
+  "hash": "ceba9ccb9c",
+  "seconds": 6.132875,
+  "model": "gemini-3.8-live",
+  "transcript": " Hey, windwalker. The board is right there. If you cannot read a word... read it with spirit.",
+  "ratio": 1
+ },
+ "ww/en/v5_marco_after_0": {
+  "hash": "4814870972",
+  "seconds": 6.428833,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Mina saw her tab in my ledger and went white. I bought this much?",
+  "ratio": 0.806
+ },
+ "ww/en/v5_marco_after_1": {
+  "hash": "7b308076c2",
+  "seconds": 6.993375,
+  "model": "gemini-3.8-live",
+  "transcript": " I told her to forget it and she scolded me. ...That is when it hit me. She is really home.",
+  "ratio": 1
+ },
+ "ww/en/v5_marco_first_0": {
+  "hash": "f53b792a00",
+  "seconds": 8.275917,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "Welcome -- what?! It is really you?! Oh, I am so glad! Thirty percent off! No, twenty!",
+  "ratio": 1
+ },
+ "ww/en/v5_marco_first_1": {
+  "hash": "b2614b0e35",
+  "seconds": 8.069417,
+  "model": "gemini-3.8-live",
+  "transcript": "Look at this, Minas Tab flour 47 sacks. I have not crossed it out all year.",
+  "ratio": 0.846
+ },
+ "ww/en/v5_marco_first_2": {
+  "hash": "2bb04414cb",
+  "seconds": 5.484333,
+  "model": "gemini-3.8-live",
+  "transcript": " She is going to pay every coin when she comes back. So... you bring her back, all right?",
+  "ratio": 1
+ },
+ "ww/en/v5_marco_n3_0": {
+  "hash": "8c43e43c74",
+  "seconds": 5.289333,
+  "model": "gemini-3.8-live",
+  "transcript": "Just now, with nobody there, a sack of flour floated right off my shelf.",
+  "ratio": 1
+ },
+ "ww/en/v5_marco_n3_1": {
+  "hash": "07e2151be6",
+  "seconds": 2.106167,
+  "model": "gemini-3.8-live",
+  "transcript": "Sorry. That was me.",
+  "ratio": 1
+ },
+ "ww/en/v5_marco_n3_2": {
+  "hash": "aafa6265f0",
+  "seconds": 3.746208,
+  "model": "gemini-3.8-live",
+  "transcript": " ...That makes forty-eight. On the tab, Mina.",
+  "ratio": 1
+ },
+ "ww/en/v5_marco_idle_0": {
+  "hash": "ced9a153ac",
+  "seconds": 6.26875,
+  "model": "gemini-3.8-live",
+  "transcript": " Come in, come in! A journey is made by what you carry. Buy yourself some peace of mind!",
+  "ratio": 1
+ },
+ "ww/en/v5_towa_after_0": {
+  "hash": "90f0faf108",
+  "seconds": 8.344333,
+  "model": "gemini-3.8-live",
+  "transcript": " You know what she does? Every morning she says \"Nice to meet you\" to me. On purpose. ...Is that not awful?",
+  "ratio": 1
+ },
+ "ww/en/v5_towa_after_1": {
+  "hash": "c5bc82060a",
+  "seconds": 7.846292,
+  "model": "gemini-3.8-live",
+  "transcript": " So every morning I tell her \"Welcome home\". I have a whole year of them saved up.",
+  "ratio": 1
+ },
+ "ww/en/v5_towa_n4_0": {
+  "hash": "6878f39ebe",
+  "seconds": 6.82875,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "She did not say my name, did she. ...No, it is all right. I understand.",
+  "ratio": 1
+ },
+ "ww/en/v5_towa_n4_1": {
+  "hash": "49f3a08b92",
+  "seconds": 6.805167,
+  "model": "gemini-3.8-live",
+  "transcript": " Even if she forgets, she is still my sister. I will remember enough for the both of us!",
+  "ratio": 1
+ },
+ "ww/en/v5_towa_n3_0": {
+  "hash": "69d401c13c",
+  "seconds": 6.531542,
+  "model": "gemini-3.8-live",
+  "transcript": " ...Someone just touched my cheek. It was warm. That was",
+  "ratio": 0.788
+ },
+ "ww/en/v5_towa_n3_1": {
+  "hash": "692f9ee666",
+  "seconds": 3.926042,
+  "model": "gemini-3.8-live",
+  "transcript": "Mmm. You have grown so tall, Toa.",
+  "ratio": 0.923
+ },
+ "ww/en/v5_towa_n3_2": {
+  "hash": "a3ec747b42",
+  "seconds": 3.146042,
+  "model": "gemini-3.8-live",
+  "transcript": "One more. Let us ring it together.",
+  "ratio": 1
+ },
+ "ww/en/v5_towa_n1_0": {
+  "hash": "15a5191191",
+  "seconds": 6.217958,
+  "model": "gemini-3.8-live",
+  "transcript": " Did you hear it? The bell! And right then, I thought someone called my name...",
+  "ratio": 1
+ },
+ "ww/en/v5_towa_n1_1": {
+  "hash": "e9b0134670",
+  "seconds": 7.157875,
+  "model": "gemini-3.8-live",
+  "transcript": " You are there, are you not. ...You do not have to answer. I will just keep talking anyway.",
+  "ratio": 1
+ },
+ "ww/en/v5_towa_n1_2": {
+  "hash": "9436b85bc8",
+  "seconds": 4.836083,
+  "model": "gemini-3.8-live",
+  "transcript": "Yesterday only half the bread burned, so the other half was a success.",
+  "ratio": 1
+ },
+ "ww/en/v5_towa_first_0": {
+  "hash": "19b5f81d94",
+  "seconds": 6.487833,
+  "model": "gemini-3.8-live",
+  "transcript": " ...No way, no way! You are awake! You are really awake!",
+  "ratio": 0.884
+ },
+ "ww/en/v5_towa_first_1": {
+  "hash": "01a334918f",
+  "seconds": 10.83225,
+  "model": "gemini-3.8-live",
+  "transcript": " I am sorry, I swore I would not cry. ...She told me, you see. \"That one sleeps in. Wait for them, will you?\"",
+  "ratio": 1
+ },
+ "ww/en/v5_towa_first_2": {
+  "hash": "09aec6c31d",
+  "seconds": 8.196875,
+  "model": "gemini-3.8-live",
+  "transcript": " She is asleep in that castle. If the bells of the four towers ring, the wind will come back and open the way.",
+  "ratio": 1
+ },
+ "ww/en/v5_towa_first_3": {
+  "hash": "71dd2606f4",
+  "seconds": 6.479917,
+  "model": "gemini-3.8-live",
+  "transcript": "I will be baking bread everyday till then. Burnt bread. So come home, both of you.",
+  "ratio": 1
+ },
+ "ww/en/v5_gando_after_0": {
+  "hash": "0b15db68aa",
+  "seconds": 7.613,
+  "model": "gemini-3.8-live",
+  "transcript": " That girl baked charcoal in my forge again. It was delicious. Tell",
+  "ratio": 0.914
+ },
+ "ww/en/v5_gando_after_1": {
+  "hash": "b95a8ef917",
+  "seconds": 5.617958,
+  "model": "gemini-3.8-live",
+  "transcript": " Now, that sword. The fighting may be done, but you still look after a friend.",
+  "ratio": 1
+ },
+ "ww/en/v5_gando_first_0": {
+  "hash": "c7cc9fff84",
+  "seconds": 6.248458,
+  "model": "gemini-3.8-live",
+  "transcript": " ...Hmph. Up at last. A whole year in bed. Your arm must be made of dough.",
+  "ratio": 1
+ },
+ "ww/en/v5_gando_first_1": {
+  "hash": "e5d7598d23",
+  "seconds": 9.76525,
+  "model": "gemini-3.8-live",
+  "transcript": "I reforged your sword every single day. On nights a man cannot sleep, there is always the hammer.",
+  "ratio": 1
+ },
+ "ww/en/v5_gando_first_2": {
+  "hash": "209f767f01",
+  "seconds": 10.203167,
+  "model": "gemini-3.8-live",
+  "transcript": "Listen.Do notswingwith strength.Do notcut the wind.Ride it....Thatis Mina'sline,",
+  "ratio": 0.901
+ },
+ "ww/en/v5_gando_shield_0": {
+  "hash": "830efb3e6d",
+  "seconds": 7.775083,
+  "model": "gemini-3.8-live",
+  "transcript": " Is that shield for show? When their blade flashes, shove it back. A foe off balance is wide open.",
+  "ratio": 1
+ },
+ "ww/en/v5_gando_n4_0": {
+  "hash": "8da859b247",
+  "seconds": 7.952792,
+  "model": "gemini-3.8-live",
+  "transcript": " So you are going. ...Then take the fire of my forge with you. Call it what I cannot say.",
+  "ratio": 1
+ },
+ "ww/en/v5_gando_n4_1": {
+  "hash": "a63e1acfd8",
+  "seconds": 5.414292,
+  "model": "gemini-3.8-live",
+  "transcript": "There will be supper for two on the table. Be back before it goes cold.",
+  "ratio": 1
+ },
+ "ww/en/v5_gando_idle_0": {
+  "hash": "5f2bc02ff8",
+  "seconds": 5.764125,
+  "model": "gemini-3.8-live",
+  "transcript": " Brought me light shards? Hand it over. That blade has a long way to go yet.",
+  "ratio": 1
+ },
+ "ww/en/v5_hana_after_0": {
+  "hash": "f9dbe86fad",
+  "seconds": 5.938875,
+  "model": "gemini-3.8-live",
+  "transcript": "Huh. I can hear laughing from the next room. That alone makes the soup turn out right.",
+  "ratio": 0.985
+ },
+ "ww/en/v5_hana_after_1": {
+  "hash": "3016467ecb",
+  "seconds": 3.601958,
+  "model": "gemini-3.8-live",
+  "transcript": "Now sit. Seconds are free today.",
+  "ratio": 1
+ },
+ "ww/en/v5_hana_first_0": {
+  "hash": "ffe86f70be",
+  "seconds": 12.026375,
+  "model": "gemini-3.8-live",
+  "transcript": "Oh, you are walking. Really walking. Forgive me. I have looked at nothing but your sleeping face for a year.",
+  "ratio": 1
+ },
+ "ww/en/v5_hana_first_1": {
+  "hash": "e2af4a2bc9",
+  "seconds": 8.665958,
+  "model": "gemini-3.8-live",
+  "transcript": " I have never put out the lamp in Mina's room. It would be sad to come home to the dark, would it not?",
+  "ratio": 1
+ },
+ "ww/en/v5_hana_first_2": {
+  "hash": "d375d6fb97",
+  "seconds": 5.578542,
+  "model": "gemini-3.8-live",
+  "transcript": "Now, eat soup with great big vegetables. Every journey starts in the belly.",
+  "ratio": 1
+ },
+ "ww/en/v5_hana_idle_0": {
+  "hash": "22ee69a0b2",
+  "seconds": 6.78525,
+  "model": "gemini-3.8-live",
+  "transcript": "Welcome home. I love saying that. Let me say it as often as I can.",
+  "ratio": 1
+ },
+ "ww/en/v5_kuro_after_0": {
+  "hash": "bf116d4b88",
+  "seconds": 7.153958,
+  "model": "gemini-3.8-live",
+  "transcript": "I apologized to Mina for that night, and she gave me bread.",
+  "ratio": 0.978
+ },
+ "ww/en/v5_kuro_after_1": {
+  "hash": "ad53c5ef69",
+  "seconds": 6.749667,
+  "model": "gemini-3.8-live",
+  "transcript": " It was good. I will guard this gate for the rest of my life.",
+  "ratio": 0.75
+ },
+ "ww/en/v5_kuro_first_0": {
+  "hash": "ac5a49baf7",
+  "seconds": 8.175625,
+  "model": "gemini-3.8-live",
+  "transcript": "You lived. I am sorry. That night, my legs would not move.",
+  "ratio": 1
+ },
+ "ww/en/v5_kuro_first_1": {
+  "hash": "53db137e9f",
+  "seconds": 7.827583,
+  "model": "gemini-3.8-live",
+  "transcript": "You ran. Me and ran after you. I stood there. So I made up my mind, never again.",
+  "ratio": 0.948
  }
 }
