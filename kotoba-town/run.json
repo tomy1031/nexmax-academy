@@ -1,9 +1,9 @@
 {
-  "note": "WINDWALKER v4 JA+EN (154 lines: 6 memories + 16 NPCs incl. Leon & Marco) Gemini Live generation",
+  "note": "WINDWALKER: 書き直した物語のせりふ（日本語 → 英語の順）",
   "selfcheck": false,
   "generate": true,
   "only": "ww/",
-  "rounds": 6,
-  "roundMinutes": 22,
+  "rounds": 8,
+  "roundMinutes": 19,
   "interviewCheck": []
 }
