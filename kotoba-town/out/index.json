@@ -12439,11 +12439,11 @@
   "ratio": 0.742
  },
  "ww/ja/b_tower1": {
-  "hash": "c722063518",
-  "seconds": 5.84725,
+  "hash": "b401f7d3e3",
+  "seconds": 4.852667,
   "model": "gemini-3.8-live",
-  "transcript": "あの と 鳴らし て み て 。 鐘 の 音 が 風 の 結び目 を ほどく の 。",
-  "ratio": 0.88
+  "transcript": "あの 塔 の 鐘 を 鳴らし て み て 。 音 が 風 の 結び目 を ほどく の 。",
+  "ratio": 0.92
  },
  "ww/ja/b_camp": {
   "hash": "b61f5ec4a4",
@@ -12719,11 +12719,11 @@
   "ratio": 0.793
  },
  "ww/ja/b_after3": {
-  "hash": "be95364ec5",
-  "seconds": 5.308208,
+  "hash": "55166bcd40",
+  "seconds": 6.483208,
   "model": "gemini-3.8-live",
-  "transcript": "今朝 の 番 どう だっ た ? その 顔 また 嘘 つい てる でしょ ?",
-  "ratio": 0.75
+  "transcript": "今朝私が焼いたパン、どうだった？\nその顔、また嘘ついてるでしょう？",
+  "ratio": 0.833
  },
  "ww/ja/v5_leon_after_0": {
   "hash": "bb1943e113",
@@ -14679,8 +14679,8 @@
   "ratio": 1
  },
  "ww/en/v5_marco_after_0": {
-  "hash": "4814870972",
-  "seconds": 6.428833,
+  "hash": "333086a4f2",
+  "seconds": 6.920708,
   "model": "gemini-3.1-flash-live-preview",
   "transcript": "Mina saw her tab in my ledger and went white. I bought this much?",
   "ratio": 0.806
