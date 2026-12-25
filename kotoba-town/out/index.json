@@ -14019,5 +14019,523 @@
   "model": "gemini-3.8-live",
   "transcript": "Hey, my favorite food of all, what was it again? No. Never mind.",
   "ratio": 1
+ },
+ "ww/en/tower_4_0": {
+  "hash": "ba420ed702",
+  "seconds": 5.252208,
+  "model": "gemini-3.8-live",
+  "transcript": "All the towers are singing. Look, a bridge is forming across the lake.",
+  "ratio": 1
+ },
+ "ww/en/tower_4_1": {
+  "hash": "b6253b4ec3",
+  "seconds": 2.96625,
+  "model": "gemini-3.8-live",
+  "transcript": "I'm sorry. There's something I've been hiding.",
+  "ratio": 1
+ },
+ "ww/en/tower_4_2": {
+  "hash": "d23cd79ee0",
+  "seconds": 8.8035,
+  "model": "gemini-3.8-live",
+  "transcript": " Each time a tower rings, I come back. But each time I come back... my memories spill away.",
+  "ratio": 1
+ },
+ "ww/en/tower_4_3": {
+  "hash": "e73cf4580b",
+  "seconds": 4.131125,
+  "model": "gemini-3.8-live",
+  "transcript": "Your name, I can't remember it anymore.",
+  "ratio": 1
+ },
+ "ww/en/tower_4_4": {
+  "hash": "22fd75efa6",
+  "seconds": 7.671292,
+  "model": "gemini-3.8-live",
+  "transcript": "But it's strange. Your hand is warm. That much I still know.",
+  "ratio": 1
+ },
+ "ww/en/tower_4_5": {
+  "hash": "6814d17efd",
+  "seconds": 3.331542,
+  "model": "gemini-3.8-live",
+  "transcript": " Let's go and bring me home.",
+  "ratio": 0.769
+ },
+ "ww/en/pier_towa_0": {
+  "hash": "84b41d5bc2",
+  "seconds": 5.891708,
+  "model": "gemini-3.8-live",
+  "transcript": " Wait! ...Hah, hah. ...I made",
+  "ratio": 0.882
+ },
+ "ww/en/pier_towa_1": {
+  "hash": "46e56c639d",
+  "seconds": 5.7275,
+  "model": "gemini-3.8-live",
+  "transcript": " Take this. It's her herb bread. ...I baked it. I burned it a little, though.",
+  "ratio": 1
+ },
+ "ww/en/pier_towa_2": {
+  "hash": "260e3364ad",
+  "seconds": 6.162208,
+  "model": "gemini-3.8-live",
+  "transcript": "Even when it's cold, the smell stays. She'd never ever forget that smell.",
+  "ratio": 1
+ },
+ "ww/en/pier_towa_3": {
+  "hash": "633594a56c",
+  "seconds": 3.927,
+  "model": "gemini-3.8-live",
+  "transcript": " ...Come home, both of you. Promise.",
+  "ratio": 1
+ },
+ "ww/en/king_meet_0": {
+  "hash": "383fc0750b",
+  "seconds": 6.287208,
+  "model": "gemini-3.8-live",
+  "transcript": "I hear the wind. It has been a long time.",
+  "ratio": 1
+ },
+ "ww/en/king_meet_1": {
+  "hash": "ddd7329753",
+  "seconds": 4.372375,
+  "model": "gemini-3.8-live",
+  "transcript": " Are you the one who stopped the wind?",
+  "ratio": 1
+ },
+ "ww/en/king_meet_2": {
+  "hash": "fb8d97d9fb",
+  "seconds": 10.550083,
+  "model": "gemini-3.8-live",
+  "transcript": " If it is not stopped, they leave. The song, the voice, that hand... the wind takes them all.",
+  "ratio": 1
+ },
+ "ww/en/king_meet_3": {
+  "hash": "5ee0236b80",
+  "seconds": 5.223542,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "He's crying. All alone, for so, so long.",
+  "ratio": 1
+ },
+ "ww/en/king_meet_4": {
+  "hash": "8b3054a82d",
+  "seconds": 7.657958,
+  "model": "gemini-3.8-live",
+  "transcript": "No one shall leave again. Windwalker. You too be still.",
+  "ratio": 1
+ },
+ "ww/en/king_rise_0": {
+  "hash": "eac01df96c",
+  "seconds": 5.972917,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "...Still you stand. Then not as a king,",
+  "ratio": 0.9
+ },
+ "ww/en/king_rise_1": {
+  "hash": "455a34712c",
+  "seconds": 4.682792,
+  "model": "gemini-3.8-live",
+  "transcript": "As a knight, I will take that sword of yours.",
+  "ratio": 1
+ },
+ "ww/en/king_rise_2": {
+  "hash": "17f35bb50d",
+  "seconds": 3.710917,
+  "model": "gemini-3.8-live",
+  "transcript": "Here he comes, let's reach him together with our wind.",
+  "ratio": 1
+ },
+ "ww/en/end_knight_0": {
+  "hash": "c1996921c7",
+  "seconds": 4.6445,
+  "model": "gemini-3.8-live",
+  "transcript": "Why? Why does the wind still blow?",
+  "ratio": 1
+ },
+ "ww/en/end_knight_1": {
+  "hash": "72fe0850e3",
+  "seconds": 5.530667,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "It never stopped. It was right beside you all this time.",
+  "ratio": 1
+ },
+ "ww/en/end_knight_2": {
+  "hash": "a461c49ec2",
+  "seconds": 4.952375,
+  "model": "gemini-3.8-live",
+  "transcript": "Arya, I let go of your hand.",
+  "ratio": 0.95
+ },
+ "ww/en/end_knight_3": {
+  "hash": "0da5412b18",
+  "seconds": 6.223583,
+  "model": "gemini-3.8-live",
+  "transcript": "No, here, take it again. This time, let's blow together.",
+  "ratio": 1
+ },
+ "ww/en/end_knight_4": {
+  "hash": "40dbed5cf6",
+  "seconds": 7.547375,
+  "model": "gemini-3.8-live",
+  "transcript": " And the first wind in three hundred years carried the two of them into the sky.",
+  "ratio": 1
+ },
+ "ww/en/end_wake_0": {
+  "hash": "25ff7aaf9c",
+  "seconds": 6.201167,
+  "model": "gemini-3.8-live",
+  "transcript": " The Heart of Stillness came undone, and Mina opened her eyes.",
+  "ratio": 1
+ },
+ "ww/en/end_wake_1": {
+  "hash": "3e8388744b",
+  "seconds": 0.760125,
+  "model": "gemini-3.8-live",
+  "transcript": "Nice to meet you.",
+  "ratio": 1
+ },
+ "ww/en/end_wake_2": {
+  "hash": "47853fdd1c",
+  "seconds": 2.724125,
+  "model": "gemini-3.8-live",
+  "transcript": "Who are you?",
+  "ratio": 1
+ },
+ "ww/en/end_wake_3": {
+  "hash": "c43d300a07",
+  "seconds": 6.882375,
+  "model": "gemini-3.8-live",
+  "transcript": "Is this for me? Bread? Huh? It's so burnt.",
+  "ratio": 0.966
+ },
+ "ww/en/end_wake_4": {
+  "hash": "e07bb5110f",
+  "seconds": 2.474583,
+  "model": "gemini-3.8-live",
+  "transcript": "This smell.",
+  "ratio": 1
+ },
+ "ww/en/end_wake_5": {
+  "hash": "ee8718a12e",
+  "seconds": 5.7625,
+  "model": "gemini-3.8-live",
+  "transcript": " Fresh herb bread. Eat it while it's warm... Huh? Why...",
+  "ratio": 1
+ },
+ "ww/en/end_wake_6": {
+  "hash": "f139404bcb",
+  "seconds": 2.526125,
+  "model": "gemini-3.8-live",
+  "transcript": "Why am I crying?",
+  "ratio": 1
+ },
+ "ww/en/end_wake_7": {
+  "hash": "def27d7b9e",
+  "seconds": 4.42775,
+  "model": "gemini-3.8-live",
+  "transcript": " The memories were gone. But the smell had stayed.",
+  "ratio": 1
+ },
+ "ww/en/end_hill_0": {
+  "hash": "9a51920f7b",
+  "seconds": 4.541875,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "\"Look at you, still half asleep.\" ...Did I ever say that to you?",
+  "ratio": 1
+ },
+ "ww/en/end_hill_1": {
+  "hash": "254ad485e2",
+  "seconds": 4.678125,
+  "model": "gemini-3.8-live",
+  "transcript": " My mouth remembers. ...How strange.",
+  "ratio": 0.788
+ },
+ "ww/en/end_hill_2": {
+  "hash": "3577802581",
+  "seconds": 5.924042,
+  "model": "gemini-3.8-live",
+  "transcript": " I can't remember it all yet. But being next to you feels like a place I've always",
+  "ratio": 0.925
+ },
+ "ww/en/end_hill_3": {
+  "hash": "d93387cdd6",
+  "seconds": 1.552042,
+  "model": "gemini-3.8-live",
+  "transcript": "I'm home.",
+  "ratio": 1
+ },
+ "ww/en/end_all_0": {
+  "hash": "20adeeb355",
+  "seconds": 5.988625,
+  "model": "gemini-3.8-live",
+  "transcript": " Are these... all my memories? You gathered every one of them, for me?",
+  "ratio": 1
+ },
+ "ww/en/end_all_1": {
+  "hash": "1a8149f993",
+  "seconds": 14.881958,
+  "model": "gemini-3.8-live",
+  "transcript": "the wind we split the pitch black bread the song in the forest the blue cloth the lie in the snow",
+  "ratio": 1
+ },
+ "ww/en/end_all_2": {
+  "hash": "640aa37571",
+  "seconds": 5.392125,
+  "model": "gemini-3.8-live",
+  "transcript": " It was never \"Nice to meet you.\" ...You waited for me, all this time.",
+  "ratio": 1
+ },
+ "ww/en/king_near": {
+  "hash": "79bfd9cb52",
+  "seconds": 4.091083,
+  "model": "gemini-3.8-live",
+  "transcript": "That stance. You remind me of who I was.",
+  "ratio": 1
+ },
+ "ww/en/king_p1": {
+  "hash": "b1188092d4",
+  "seconds": 4.400583,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "a good wind, but still too light.",
+  "ratio": 1
+ },
+ "ww/en/king_p2": {
+  "hash": "a62b0a8d47",
+  "seconds": 6.729792,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Why won't you fall? Why won't your wind die?",
+  "ratio": 1
+ },
+ "ww/en/king_parry": {
+  "hash": "76d7feaf1f",
+  "seconds": 1.400583,
+  "model": "gemini-3.8-live",
+  "transcript": "Well struck.",
+  "ratio": 1
+ },
+ "ww/en/king_down": {
+  "hash": "afc4c8c732",
+  "seconds": 2.563417,
+  "model": "gemini-3.8-live",
+  "transcript": "Ah, this wind.",
+  "ratio": 1
+ },
+ "ww/en/b_first": {
+  "hash": "e799c4177a",
+  "seconds": 4.919458,
+  "model": "gemini-3.8-live",
+  "transcript": "Hä, I'm right beside you, just a little light, so keep an eye out.",
+  "ratio": 0.94
+ },
+ "ww/en/b_town": {
+  "hash": "d007359040",
+  "seconds": 5.658125,
+  "model": "gemini-3.8-live",
+  "transcript": "Greenfield, I hope everyone is well. It seems only you can hear me.",
+  "ratio": 1
+ },
+ "ww/en/b_tower1": {
+  "hash": "4117f95b52",
+  "seconds": 4.55025,
+  "model": "gemini-3.8-live",
+  "transcript": "Try ringing that tower. The bell unties the knots in the wind.",
+  "ratio": 1
+ },
+ "ww/en/b_camp": {
+  "hash": "141b526f5c",
+  "seconds": 5.198917,
+  "model": "gemini-3.8-live",
+  "transcript": "I love the sound of a campfire. Hey, can we rest here a little?",
+  "ratio": 1
+ },
+ "ww/en/b_camp2": {
+  "hash": "2317d88ad5",
+  "seconds": 5.334167,
+  "model": "gemini-3.8-live",
+  "transcript": " When the fire lights your face, you look... no, nothing!",
+  "ratio": 1
+ },
+ "ww/en/b_forest": {
+  "hash": "b9ed8a1f68",
+  "seconds": 6.134125,
+  "model": "gemini-3.8-live",
+  "transcript": " The light through the leaves... When the wind blows, the trees all laugh at once, you know.",
+  "ratio": 1
+ },
+ "ww/en/b_canyon": {
+  "hash": "7066caed15",
+  "seconds": 5.294292,
+  "model": "gemini-3.8-live",
+  "transcript": " A bright red canyon! The wind hits the rocks and turns into a song.",
+  "ratio": 1
+ },
+ "ww/en/b_peaks": {
+  "hash": "872d0715d2",
+  "seconds": 8.917208,
+  "model": "gemini-3.8-live",
+  "transcript": "Woah, snow! Is it cold? I can't tell like this. It's a bit frustrating.",
+  "ratio": 0.98
+ },
+ "ww/en/b_lake": {
+  "hash": "d32321370f",
+  "seconds": 5.881958,
+  "model": "gemini-3.8-live",
+  "transcript": "Mirror Lake. Something about this place makes my chest ache. Strange.",
+  "ratio": 1
+ },
+ "ww/en/b_coast": {
+  "hash": "1f3ee9271f",
+  "seconds": 3.760125,
+  "model": "gemini-3.8-live",
+  "transcript": "The sea! Hey, race you to the farthest wave!",
+  "ratio": 1
+ },
+ "ww/en/b_dusk": {
+  "hash": "046de992de",
+  "seconds": 4.705958,
+  "model": "gemini-3.8-live",
+  "transcript": "Sunset. We promised to watch it from the hill. I haven't forgotten.",
+  "ratio": 1
+ },
+ "ww/en/b_night": {
+  "hash": "89dc93bc27",
+  "seconds": 6.121958,
+  "model": "gemini-3.8-live",
+  "transcript": " ...I'm not scared. I can hear your footsteps.",
+  "ratio": 0.744
+ },
+ "ww/en/b_dawn": {
+  "hash": "610c5b0f90",
+  "seconds": 5.58525,
+  "model": "gemini-3.8-live",
+  "transcript": "Good morning. Time to bake the bread. Oh, right. I can't.",
+  "ratio": 1
+ },
+ "ww/en/b_rain": {
+  "hash": "f5ca116436",
+  "seconds": 4.261625,
+  "model": "gemini-3.8-live",
+  "transcript": "I like the smell of rain. Here, let me hide behind you.",
+  "ratio": 1
+ },
+ "ww/en/b_fight1": {
+  "hash": "ee56976214",
+  "seconds": 3.673958,
+  "model": "gemini-3.8-live",
+  "transcript": "Careful. When their eyes flash red, block or dodge.",
+  "ratio": 1
+ },
+ "ww/en/b_fight2": {
+  "hash": "086428ba05",
+  "seconds": 5.700292,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Menage, they used to be wind. Please set them free.",
+  "ratio": 0.925
+ },
+ "ww/en/b_win1": {
+  "hash": "bdb8d137a2",
+  "seconds": 5.998417,
+  "model": "gemini-3.8-live",
+  "transcript": "You did it. Oh. Pew. I was holding my breath, too.",
+  "ratio": 0.943
+ },
+ "ww/en/b_win2": {
+  "hash": "2500b65e94",
+  "seconds": 3.630417,
+  "model": "gemini-3.8-live",
+  "transcript": " That was amazing with the sword! ...Did I say that out loud?",
+  "ratio": 1
+ },
+ "ww/en/b_win3": {
+  "hash": "abe2c70e08",
+  "seconds": 3.96375,
+  "model": "gemini-3.8-live",
+  "transcript": "We're perfectly in sync. Haha! I wonder why?",
+  "ratio": 0.939
+ },
+ "ww/en/b_low": {
+  "hash": "d8c7d469fb",
+  "seconds": 4.705958,
+  "model": "gemini-3.8-live",
+  "transcript": "Wait, don't push yourself. Eat something, okay? Please.",
+  "ratio": 1
+ },
+ "ww/en/b_low2": {
+  "hash": "4a57304d49",
+  "seconds": 4.4825,
+  "model": "gemini-3.8-live",
+  "transcript": "I never want to feel that way again. Step back and catch your breath.",
+  "ratio": 1
+ },
+ "ww/en/b_perfect": {
+  "hash": "fd1aad51cc",
+  "seconds": 4.492458,
+  "model": "gemini-3.8-live",
+  "transcript": "You saw that coming? Amazing. Like the minded self,",
+  "ratio": 0.925
+ },
+ "ww/en/b_dead": {
+  "hash": "f6344e778e",
+  "seconds": 4.611792,
+  "model": "gemini-3.8-live",
+  "transcript": "Thank goodness you came back. Don't leave me alone again.",
+  "ratio": 1
+ },
+ "ww/en/b_glide": {
+  "hash": "d0998e6e18",
+  "seconds": 5.174292,
+  "model": "gemini-3.8-live",
+  "transcript": " Wheee, we're flying! Don't worry about falling. My wind will catch you!",
+  "ratio": 1
+ },
+ "ww/en/b_glide2": {
+  "hash": "ef27fe5344",
+  "seconds": 4.431083,
+  "model": "gemini-3.8-live",
+  "transcript": " That blue cloth suits you. ...I feel like I've seen",
+  "ratio": 0.822
+ },
+ "ww/en/b_horse": {
+  "hash": "719c0ad492",
+  "seconds": 3.980917,
+  "model": "gemini-3.8-live",
+  "transcript": "Nice to meet you, horse. Oh, did you see me just now?",
+  "ratio": 1
+ },
+ "ww/en/b_climb": {
+  "hash": "18602ba6d2",
+  "seconds": 3.855167,
+  "model": "gemini-3.8-live",
+  "transcript": "You can do it. Maybe don't look down.",
+  "ratio": 1
+ },
+ "ww/en/b_high": {
+  "hash": "7b83d089df",
+  "seconds": 5.793958,
+  "model": "gemini-3.8-live",
+  "transcript": " You can see the whole island... I wonder what it will sound like when the wind comes back.",
+  "ratio": 1
+ },
+ "ww/en/b_idle1": {
+  "hash": "8eb899dce7",
+  "seconds": 3.980417,
+  "model": "gemini-3.8-live",
+  "transcript": "Hey, hey, bored? I'm very good at word games, you know?",
+  "ratio": 1
+ },
+ "ww/en/b_idle2": {
+  "hash": "329f731dbc",
+  "seconds": 5.121875,
+  "model": "gemini-3.8-live",
+  "transcript": "Oh, a butterfly. It thinks my light is a flower.",
+  "ratio": 0.9
+ },
+ "ww/en/b_idle3": {
+  "hash": "26ab99cb61",
+  "seconds": 4.865708,
+  "model": "gemini-3.8-live",
+  "transcript": "Uh, you're making me shy. Don't look at the see-through parts.",
+  "ratio": 0.957
  }
 }
