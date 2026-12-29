@@ -18415,5 +18415,348 @@
   "model": "gemini-3.8-live",
   "transcript": "Number 4: slowly look behind you.",
   "ratio": 0.862
+ },
+ "yoga/en/q41": {
+  "hash": "b2d808aa0f",
+  "seconds": 6.546125,
+  "model": "gemini-3.8-live",
+  "transcript": "Breathe out. Turn your palms outward and look back over your right shoulder.",
+  "ratio": 1
+ },
+ "yoga/en/q42": {
+  "hash": "fb1552f3f5",
+  "seconds": 4.969958,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Breathe in and come back to the front, next the left.",
+  "ratio": 1
+ },
+ "yoga/en/q43": {
+  "hash": "69cac894c0",
+  "seconds": 5.524,
+  "model": "gemini-3.8-live",
+  "transcript": "No need to force it. Turn only as far as is easy.",
+  "ratio": 1
+ },
+ "yoga/en/q50": {
+  "hash": "811f5001bf",
+  "seconds": 7.465958,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Number five. Sway the body. Step wide, and rest your hands on your thighs.",
+  "ratio": 1
+ },
+ "yoga/en/q51": {
+  "hash": "db72c1a0a2",
+  "seconds": 6.818542,
+  "model": "gemini-3.8-live",
+  "transcript": "breathe out and lean to the right while your hips slide to the left.",
+  "ratio": 1
+ },
+ "yoga/en/q52": {
+  "hash": "fa0ce93d6d",
+  "seconds": 6.889958,
+  "model": "gemini-3.8-live",
+  "transcript": "\nBreathe in, and come to the center. Next, the left.",
+  "ratio": 1
+ },
+ "yoga/en/q53": {
+  "hash": "50deca213e",
+  "seconds": 2.81025,
+  "model": "gemini-3.8-live",
+  "transcript": "A small sway is plenty.",
+  "ratio": 1
+ },
+ "yoga/en/q60": {
+  "hash": "7b8b7529e3",
+  "seconds": 5.690125,
+  "model": "gemini-3.8-live",
+  "transcript": "Number six. Stroke down from your back to your legs.",
+  "ratio": 1
+ },
+ "yoga/en/q61": {
+  "hash": "6c5dbc3c35",
+  "seconds": 5.366458,
+  "model": "gemini-3.8-live",
+  "transcript": "breathe in and raise both hands.",
+  "ratio": 1
+ },
+ "yoga/en/q62": {
+  "hash": "0530a08c46",
+  "seconds": 8.246125,
+  "model": "gemini-3.8-live",
+  "transcript": "Breathe out and slide your hands down your back and behind your legs. Keep your knees soft.",
+  "ratio": 1
+ },
+ "yoga/en/q63": {
+  "hash": "c16c4fe69c",
+  "seconds": 5.969083,
+  "model": "gemini-3.8-live",
+  "transcript": "Breathe in and slowly rise up again.",
+  "ratio": 1
+ },
+ "yoga/en/q70": {
+  "hash": "b186891c85",
+  "seconds": 5.40825,
+  "model": "gemini-3.8-live",
+  "transcript": "Number seven: send your fists slowly forward.",
+  "ratio": 1
+ },
+ "yoga/en/q71": {
+  "hash": "934697e29a",
+  "seconds": 8.049583,
+  "model": "gemini-3.8-live",
+  "transcript": "Breathe out. Right fist forward with your eyes wide open.",
+  "ratio": 1
+ },
+ "yoga/en/q72": {
+  "hash": "37eb7e25cf",
+  "seconds": 7.862625,
+  "model": "gemini-3.8-live",
+  "transcript": "breathe in and bring it back to your waist. Next, the left.",
+  "ratio": 1
+ },
+ "yoga/en/q80": {
+  "hash": "544f6ca5fa",
+  "seconds": 4.720167,
+  "model": "gemini-3.8-live",
+  "transcript": "Number eight. Lift your heels and gently set them down.",
+  "ratio": 1
+ },
+ "yoga/en/q81": {
+  "hash": "f4f3efc014",
+  "seconds": 5.437583,
+  "model": "gemini-3.8-live",
+  "transcript": "Breathe in, lift your heels, and grow tall.",
+  "ratio": 1
+ },
+ "yoga/en/q82": {
+  "hash": "6efb368c27",
+  "seconds": 4.546,
+  "model": "gemini-3.8-live",
+  "transcript": "breathe out and softly come down.",
+  "ratio": 1
+ },
+ "yoga/en/q90": {
+  "hash": "ec8a1cbfb6",
+  "seconds": 6.030958,
+  "model": "gemini-3.8-live",
+  "transcript": "Rest both hands one over the other on your lower belly.",
+  "ratio": 1
+ },
+ "yoga/en/q91": {
+  "hash": "609c77b649",
+  "seconds": 4.154042,
+  "model": "gemini-3.8-live",
+  "transcript": "Feel the warmth that movement leaves behind.",
+  "ratio": 1
+ },
+ "yoga/en/q92": {
+  "hash": "1feb4dbd2f",
+  "seconds": 6.243042,
+  "model": "gemini-3.8-live",
+  "transcript": "well done. Let's share this slow time again soon.",
+  "ratio": 1
+ },
+ "yoga/en/q93": {
+  "hash": "ac4420bf8d",
+  "seconds": 7.441958,
+  "model": "gemini-3.8-live",
+  "transcript": " Stay like this, and stand quietly. If you get tired, just lower your arms.",
+  "ratio": 1
+ },
+ "yoga/en/q94": {
+  "hash": "16083e6ab1",
+  "seconds": 3.546125,
+  "model": "gemini-3.8-live",
+  "transcript": "feel the ground under your feet.",
+  "ratio": 1
+ },
+ "yoga/en/q95": {
+  "hash": "764780ed26",
+  "seconds": 3.324375,
+  "model": "gemini-3.8-live",
+  "transcript": " Watch the clouds drift by.",
+  "ratio": 1
+ },
+ "yoga/en/q96": {
+  "hash": "ee99625b52",
+  "seconds": 13.853792,
+  "model": "gemini-3.8-live",
+  "transcript": " Turn your body slowly from side to side. Let your arms simply follow.",
+  "ratio": 1
+ },
+ "yoga/en/q97": {
+  "hash": "bb8aa10130",
+  "seconds": 4.114083,
+  "model": "gemini-3.8-live",
+  "transcript": "soft knees, nice and easy.",
+  "ratio": 1
+ },
+ "yoga/en/x01": {
+  "hash": "5aa7e72167",
+  "seconds": 7.86425,
+  "model": "gemini-3.8-live",
+  "transcript": "Hello. I'm Haru. Let's slowly try some basic movements from Tai Chi.",
+  "ratio": 1
+ },
+ "yoga/en/x02": {
+  "hash": "9c801e9bf6",
+  "seconds": 3.937958,
+  "model": "gemini-3.8-live",
+  "transcript": "Move slowly as if you were in water.",
+  "ratio": 1
+ },
+ "yoga/en/x10": {
+  "hash": "b80449163b",
+  "seconds": 10.868042,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "The opening movement. Breathe in, and float both arms up to shoulder height.",
+  "ratio": 1
+ },
+ "yoga/en/x11": {
+  "hash": "d5ab5f53ee",
+  "seconds": 9.106125,
+  "model": "gemini-3.8-live",
+  "transcript": "breathe out, soften your knees and lower your palms as if pressing on water.",
+  "ratio": 1
+ },
+ "yoga/en/x20": {
+  "hash": "9589cf5c97",
+  "seconds": 6.839833,
+  "model": "gemini-3.8-live",
+  "transcript": "cloud hands Right hand in front of your face left hand in front of your belly",
+  "ratio": 1
+ },
+ "yoga/en/x21": {
+  "hash": "93c6ad68db",
+  "seconds": 6.357292,
+  "model": "gemini-3.8-live",
+  "transcript": " Turn from your waist, and slowly let the upper and lower hands trade places.",
+  "ratio": 1
+ },
+ "yoga/en/x22": {
+  "hash": "74bd003599",
+  "seconds": 4.351792,
+  "model": "gemini-3.8-live",
+  "transcript": "Move from your waist, not from your arms.",
+  "ratio": 1
+ },
+ "yoga/en/x30": {
+  "hash": "95968213f3",
+  "seconds": 5.694458,
+  "model": "gemini-3.8-live",
+  "transcript": "Part the wild horse's mane. Hold a big ball at your left side.",
+  "ratio": 1
+ },
+ "yoga/en/x31": {
+  "hash": "604263796e",
+  "seconds": 12.403083,
+  "model": "gemini-3.8-live",
+  "transcript": " Breathe out, and step your right foot forward. Right hand rises to eye level, left hand sinks beside your hip.",
+  "ratio": 1
+ },
+ "yoga/en/x32": {
+  "hash": "aff51d7ce8",
+  "seconds": 6.427417,
+  "model": "gemini-3.8-live",
+  "transcript": "Breathe in, step back and hold the ball on the other side.",
+  "ratio": 1
+ },
+ "yoga/en/x40": {
+  "hash": "327c04b1b9",
+  "seconds": 3.527417,
+  "model": "gemini-3.8-live",
+  "transcript": "The white crane spreads its wings.",
+  "ratio": 1
+ },
+ "yoga/en/x41": {
+  "hash": "b3b2827dfc",
+  "seconds": 11.035625,
+  "model": "gemini-3.8-live",
+  "transcript": "Breathe in, right hand beside your head, left hand beside your hip. Touch your left toes lightly in front.",
+  "ratio": 1
+ },
+ "yoga/en/x42": {
+  "hash": "babcfb8ab8",
+  "seconds": 5.580542,
+  "model": "gemini-3.8-live",
+  "transcript": "breathe out and let them down. Next, the other side.",
+  "ratio": 1
+ },
+ "yoga/en/x90": {
+  "hash": "c4d1dbe15a",
+  "seconds": 6.423042,
+  "model": "gemini-3.8-live",
+  "transcript": "One last time, raise both arms and slowly let them down.",
+  "ratio": 1
+ },
+ "yoga/en/p00": {
+  "hash": "901bb51163",
+  "seconds": 6.869583,
+  "model": "gemini-3.8-live",
+  "transcript": " Welcome to the seaside studio. Let's move your belly and back with care.",
+  "ratio": 1
+ },
+ "yoga/en/p01": {
+  "hash": "5429eb143a",
+  "seconds": 7.32475,
+  "model": "gemini-3.8-live",
+  "transcript": "Hello. I'm Haru. Today, let's wake up the center of your body with Pilates.",
+  "ratio": 1
+ },
+ "yoga/en/pf1": {
+  "hash": "4e4b174965",
+  "seconds": 9.53725,
+  "model": "gemini-3.8-live",
+  "transcript": "Hello. I'm Haru. Today, we'll work gently around your belly.",
+  "ratio": 1
+ },
+ "yoga/en/pf2": {
+  "hash": "dac0ed9c53",
+  "seconds": 6.626875,
+  "model": "gemini-3.8-live",
+  "transcript": "Hello, I'm Haru. Today, let's lengthen your back and care for your posture.",
+  "ratio": 1
+ },
+ "yoga/en/pf3": {
+  "hash": "bd9e7ff159",
+  "seconds": 6.021,
+  "model": "gemini-3.8-live",
+  "transcript": "Hello. I'm Haru. Today, we'll slowly work your hips and legs.",
+  "ratio": 1
+ },
+ "yoga/en/p02": {
+  "hash": "c141d61b1b",
+  "seconds": 7.576625,
+  "model": "gemini-3.8-live",
+  "transcript": "Breathe in through your nose and out through your mouth, long and thin.",
+  "ratio": 1
+ },
+ "yoga/en/p03": {
+  "hash": "aa73a26eaf",
+  "seconds": 7.9615,
+  "model": "gemini-3.8-live",
+  "transcript": "As you breathe out, draw your belly button gently toward your spine.",
+  "ratio": 1
+ },
+ "yoga/en/p04": {
+  "hash": "707a8cca69",
+  "seconds": 4.837167,
+  "model": "gemini-3.8-live",
+  "transcript": " If your neck or back hurts, please stop right away.",
+  "ratio": 1
+ },
+ "yoga/en/p06": {
+  "hash": "f6868016aa",
+  "seconds": 5.591042,
+  "model": "gemini-3.8-live",
+  "transcript": " If you are pregnant or injured, please ask your doctor first.",
+  "ratio": 1
+ },
+ "yoga/en/p10": {
+  "hash": "6eda275935",
+  "seconds": 6.281375,
+  "model": "gemini-3.8-live",
+  "transcript": "the bridge Bend your knees with your arms by your sides.",
+  "ratio": 1
  }
 }
