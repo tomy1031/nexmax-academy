@@ -17974,5 +17974,446 @@
   "model": "gemini-3.8-live",
   "transcript": "目は 閉じ て も 星 を 眺め て い て も 大丈夫 です 。",
   "ratio": 0.9
+ },
+ "yoga/ja/z10": {
+  "hash": "0ccc56d28c",
+  "seconds": 5.195417,
+  "model": "gemini-3.8-live",
+  "transcript": "体 の あちこち へ 順番 に 気持ち を 向け て いき ます 。",
+  "ratio": 1
+ },
+ "yoga/ja/z11": {
+  "hash": "eeefbc48e2",
+  "seconds": 10.100125,
+  "model": "gemini-3.8-live",
+  "transcript": "まず足の裏 温かい か 冷たい か ただ 感じ て み ます 。",
+  "ratio": 0.72
+ },
+ "yoga/ja/z12": {
+  "hash": "cc427beb52",
+  "seconds": 9.670083,
+  "model": "gemini-3.8-live",
+  "transcript": "あしくび、ふくらはぎ、ひざへ。ちからが入っていたら、そっと抜きます。",
+  "ratio": 1
+ },
+ "yoga/ja/z13": {
+  "hash": "247e1c612a",
+  "seconds": 4.695875,
+  "model": "gemini-3.8-live",
+  "transcript": "もも と お 尻 預け た 体 の 重 さ を 感じ ます 。",
+  "ratio": 0.789
+ },
+ "yoga/ja/z14": {
+  "hash": "9b9cb03c41",
+  "seconds": 5.186625,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "おなか。 吸う とふくらんで、吐くとしずみます。",
+  "ratio": 1
+ },
+ "yoga/ja/z15": {
+  "hash": "f440985b26",
+  "seconds": 5.310667,
+  "model": "gemini-3.8-live",
+  "transcript": "腰 と 背中 しっかり 預け て しまい ましょう 。",
+  "ratio": 0.842
+ },
+ "yoga/ja/z16": {
+  "hash": "0066768714",
+  "seconds": 4.163125,
+  "model": "gemini-3.8-live",
+  "transcript": "胸 呼吸 の たび に 静か に 動い て い ます 。",
+  "ratio": 1
+ },
+ "yoga/ja/z17": {
+  "hash": "45a62dd337",
+  "seconds": 7.321958,
+  "model": "gemini-3.8-live",
+  "transcript": "手 の 指 、 手のひら 、 腕 だんだん 重く なっ て いき ます 。",
+  "ratio": 0.955
+ },
+ "yoga/ja/z18": {
+  "hash": "2142abadcf",
+  "seconds": 4.545083,
+  "model": "gemini-3.8-live",
+  "transcript": "肩 と 首 。 今日 も よく 頑張り まし た ね 。",
+  "ratio": 0.813
+ },
+ "yoga/ja/z19": {
+  "hash": "e9aad78349",
+  "seconds": 7.665667,
+  "model": "gemini-3.8-live",
+  "transcript": "あご ほほ まぶた おでこ 顔 全部 を 緩め ます 。",
+  "ratio": 0.75
+ },
+ "yoga/ja/z1a": {
+  "hash": "f7c0b5e47d",
+  "seconds": 4.598958,
+  "model": "gemini-3.8-live",
+  "transcript": "体 全部 が 一つ に なっ て 呼吸 し て い ます 。",
+  "ratio": 0.737
+ },
+ "yoga/ja/z20": {
+  "hash": "4bf5a77001",
+  "seconds": 7.60625,
+  "model": "gemini-3.8-live",
+  "transcript": "呼吸 を 数え ます 。 吐く たび に 1 つ 2 つ と 遠 まで",
+  "ratio": 0.739
+ },
+ "yoga/ja/z21": {
+  "hash": "68c5e9dd50",
+  "seconds": 6.503958,
+  "model": "gemini-3.8-live",
+  "transcript": "途中 で 分から なく なっ たら また 1 つ から それ で 大丈夫 。",
+  "ratio": 0.741
+ },
+ "yoga/ja/z22": {
+  "hash": "3aecc39282",
+  "seconds": 3.977042,
+  "model": "gemini-3.8-live",
+  "transcript": "ここからは心の中で数えてみましょう。",
+  "ratio": 1
+ },
+ "yoga/ja/n1": {
+  "hash": "a6b88a38b3",
+  "seconds": 0.757958,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "ひとつ。",
+  "ratio": 1
+ },
+ "yoga/ja/n2": {
+  "hash": "67e08cab65",
+  "seconds": 0.799792,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "ふたつ。",
+  "ratio": 1
+ },
+ "yoga/ja/n3": {
+  "hash": "39345e180e",
+  "seconds": 1.165917,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "みっつ。",
+  "ratio": 1
+ },
+ "yoga/ja/n4": {
+  "hash": "467ce07e7b",
+  "seconds": 1.158583,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "よっつ。",
+  "ratio": 1
+ },
+ "yoga/ja/n5": {
+  "hash": "a63f378440",
+  "seconds": 0.908417,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "いつつ。",
+  "ratio": 1
+ },
+ "yoga/ja/n6": {
+  "hash": "e61da11a3d",
+  "seconds": 1.045833,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "むっつ。",
+  "ratio": 1
+ },
+ "yoga/ja/n7": {
+  "hash": "3fac2d671a",
+  "seconds": 0.770625,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "ななつ。",
+  "ratio": 1
+ },
+ "yoga/ja/n8": {
+  "hash": "ad079e8f4a",
+  "seconds": 0.937958,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "やっつ。",
+  "ratio": 1
+ },
+ "yoga/ja/n9": {
+  "hash": "1ed8c13e53",
+  "seconds": 0.760125,
+  "model": "gemini-3.8-live",
+  "transcript": "ここ の つ",
+  "ratio": 1
+ },
+ "yoga/ja/n10": {
+  "hash": "f54198380d",
+  "seconds": 1.21725,
+  "model": "gemini-3.8-live",
+  "transcript": "とお",
+  "ratio": 1
+ },
+ "yoga/ja/z30": {
+  "hash": "9132300200",
+  "seconds": 8.004667,
+  "model": "gemini-3.8-live",
+  "transcript": "しかくい呼吸です。よっつ吸って、よっつ止めて、よっつ吐いて、よっつ止めます。",
+  "ratio": 1
+ },
+ "yoga/ja/z31": {
+  "hash": "b8a11534bc",
+  "seconds": 4.290375,
+  "model": "gemini-3.8-live",
+  "transcript": "苦しくなったら、止めないで普通に呼吸してください。",
+  "ratio": 0.875
+ },
+ "yoga/ja/z32": {
+  "hash": "dd901a27b1",
+  "seconds": 0.995,
+  "model": "gemini-3.8-live",
+  "transcript": "止め て",
+  "ratio": 0.667
+ },
+ "yoga/ja/z40": {
+  "hash": "29250a6bca",
+  "seconds": 4.712208,
+  "model": "gemini-3.8-live",
+  "transcript": "やさしい言葉を、心の中で、くり返します。",
+  "ratio": 1
+ },
+ "yoga/ja/z41": {
+  "hash": "9bee114f6e",
+  "seconds": 4.545875,
+  "model": "gemini-3.8-live",
+  "transcript": "わたしが、おだやかでありますように。",
+  "ratio": 0.762
+ },
+ "yoga/ja/z42": {
+  "hash": "33067a57a9",
+  "seconds": 3.371,
+  "model": "gemini-3.8-live",
+  "transcript": "私 が 元気 で いら れ ます よう に 。",
+  "ratio": 0.8
+ },
+ "yoga/ja/z43": {
+  "hash": "9a706249c1",
+  "seconds": 4.295583,
+  "model": "gemini-3.8-live",
+  "transcript": "次 に 大切 な 人 を 思い浮かべ ます 。",
+  "ratio": 0.8
+ },
+ "yoga/ja/z44": {
+  "hash": "1b14698b22",
+  "seconds": 2.889667,
+  "model": "gemini-3.8-live",
+  "transcript": "あなたが穏やかでありますように。",
+  "ratio": 0.875
+ },
+ "yoga/ja/z45": {
+  "hash": "247fa298e1",
+  "seconds": 2.383792,
+  "model": "gemini-3.8-live",
+  "transcript": "あなた が 元気 で いら れ ます よう に 。",
+  "ratio": 1
+ },
+ "yoga/ja/z46": {
+  "hash": "198deb7bcd",
+  "seconds": 4.334125,
+  "model": "gemini-3.8-live",
+  "transcript": "最後 に この 空 の 下 の すべて の 人 へ",
+  "ratio": 0.765
+ },
+ "yoga/ja/z47": {
+  "hash": "b4be69afc0",
+  "seconds": 2.271,
+  "model": "gemini-3.8-live",
+  "transcript": "みんな が 穏やか で あり ます よう に 。",
+  "ratio": 0.875
+ },
+ "yoga/ja/z50": {
+  "hash": "8ae3a71bbd",
+  "seconds": 4.677667,
+  "model": "gemini-3.8-live",
+  "transcript": "考え事 が 浮かん だら 流れ星 の よう に 見送り ましょ う 。",
+  "ratio": 0.875
+ },
+ "yoga/ja/z51": {
+  "hash": "e0dc5ad6ea",
+  "seconds": 4.090583,
+  "model": "gemini-3.8-live",
+  "transcript": "気が付いたら、ただ呼吸に戻ります。",
+  "ratio": 0.813
+ },
+ "yoga/ja/z52": {
+  "hash": "ec7081705f",
+  "seconds": 3.668833,
+  "model": "gemini-3.8-live",
+  "transcript": "しばらく 静か な 時間 を 続け ます 。",
+  "ratio": 0.867
+ },
+ "yoga/ja/z90": {
+  "hash": "5324be3a66",
+  "seconds": 6.046333,
+  "model": "gemini-3.8-live",
+  "transcript": " ゆっくり、もどってきます。手と足の指を、動かしてみ",
+  "ratio": 0.846
+ },
+ "yoga/ja/z91": {
+  "hash": "444a4da70d",
+  "seconds": 4.662625,
+  "model": "gemini-3.8-live",
+  "transcript": "大きく吸って長く吐きます。",
+  "ratio": 1
+ },
+ "yoga/ja/z92": {
+  "hash": "9ca6702528",
+  "seconds": 3.78775,
+  "model": "gemini-3.8-live",
+  "transcript": "どうぞ、持って帰ってください。",
+  "ratio": 0.684
+ },
+ "yoga/ja/z93": {
+  "hash": "4b2f331879",
+  "seconds": 4.731708,
+  "model": "gemini-3.8-live",
+  "transcript": "このまま、眠って大丈夫です。おやすみなさい。",
+  "ratio": 1
+ },
+ "yoga/en/q00": {
+  "hash": "1916047c83",
+  "seconds": 6.646542,
+  "model": "gemini-3.8-live",
+  "transcript": "Welcome above the clouds. This is a time for slow, gentle QiGong.",
+  "ratio": 1
+ },
+ "yoga/en/q01": {
+  "hash": "67a99af851",
+  "seconds": 8.7,
+  "model": "gemini-3.8-live",
+  "transcript": "Hello. I'm Haru. Today we'll do the eight brocades, eight slow qigong movements.",
+  "ratio": 1
+ },
+ "yoga/en/q02": {
+  "hash": "665a9792c4",
+  "seconds": 8.505833,
+  "model": "gemini-3.8-live",
+  "transcript": " Hello, I'm Haru. Let's loosen the body with slow,",
+  "ratio": 0.75
+ },
+ "yoga/en/q03": {
+  "hash": "fd5b31ec32",
+  "seconds": 5.300542,
+  "model": "gemini-3.8-live",
+  "transcript": " Stand with your feet shoulder-width apart. Keep your knees a little",
+  "ratio": 0.932
+ },
+ "yoga/en/q04": {
+  "hash": "2a2b8501d6",
+  "seconds": 6.763458,
+  "model": "gemini-3.8-live",
+  "transcript": " Feel the top of your head float toward the sky. Let your shoulders drop.",
+  "ratio": 1
+ },
+ "yoga/en/q05": {
+  "hash": "c287432566",
+  "seconds": 5.913208,
+  "model": "gemini-3.8-live",
+  "transcript": "Round your arms in front of your chest, as if you were hugging a big ball.",
+  "ratio": 1
+ },
+ "yoga/en/q06": {
+  "hash": "05ebf93750",
+  "seconds": 3.690333,
+  "model": "gemini-3.8-live",
+  "transcript": "Breathe naturally through your nose.",
+  "ratio": 1
+ },
+ "yoga/en/q07": {
+  "hash": "0a2ce4d9e7",
+  "seconds": 5.648708,
+  "model": "gemini-3.8-live",
+  "transcript": " If your knees are sore, stay higher. That is just fine.",
+  "ratio": 1
+ },
+ "yoga/en/q08": {
+  "hash": "6a480018f8",
+  "seconds": 4.600875,
+  "model": "gemini-3.8-live",
+  "transcript": "If you wobble, rest a hand on a chair.",
+  "ratio": 0.8
+ },
+ "yoga/en/q09": {
+  "hash": "d707a3a999",
+  "seconds": 3.172583,
+  "model": "gemini-3.8-live",
+  "transcript": "Bring your feet back and stand tall.",
+  "ratio": 1
+ },
+ "yoga/en/q10": {
+  "hash": "ba612d27cc",
+  "seconds": 5.150542,
+  "model": "gemini-3.8-live",
+  "transcript": " Hold up the sky with both hands.",
+  "ratio": 0.735
+ },
+ "yoga/en/q11": {
+  "hash": "376a5a1fac",
+  "seconds": 5.481375,
+  "model": "gemini-3.8-live",
+  "transcript": " Breathe in, turn your palms up, and press them high above your head.",
+  "ratio": 1
+ },
+ "yoga/en/q12": {
+  "hash": "c2d1cb66df",
+  "seconds": 9.2,
+  "model": "gemini-3.8-live",
+  "transcript": "Breathe out. Open your arms to the sides and slowly let them down.",
+  "ratio": 1
+ },
+ "yoga/en/q20": {
+  "hash": "bf44611971",
+  "seconds": 7.478042,
+  "model": "gemini-3.8-live",
+  "transcript": "Number two. Draw the bow. Step your feet wide and sink down a little.",
+  "ratio": 1
+ },
+ "yoga/en/q21": {
+  "hash": "23336932ad",
+  "seconds": 5.929958,
+  "model": "gemini-3.8-live",
+  "transcript": "breathe in and cross your wrists in front of your chest.",
+  "ratio": 1
+ },
+ "yoga/en/q22": {
+  "hash": "bc32e16816",
+  "seconds": 7.694,
+  "model": "gemini-3.8-live",
+  "transcript": "Breathe out, reach your right hand to the side, and draw your left elbow back. Look past your right hand.",
+  "ratio": 1
+ },
+ "yoga/en/q23": {
+  "hash": "19532818c9",
+  "seconds": 5.170125,
+  "model": "gemini-3.8-live",
+  "transcript": "breathe in back to the center, next, the left.",
+  "ratio": 1
+ },
+ "yoga/en/q30": {
+  "hash": "754e36376e",
+  "seconds": 4.7015,
+  "model": "gemini-3.8-live",
+  "transcript": "Number three. Raise one hand to the sky.",
+  "ratio": 1
+ },
+ "yoga/en/q31": {
+  "hash": "a2a4d4cf49",
+  "seconds": 6.189292,
+  "model": "gemini-3.8-live",
+  "transcript": "breathe in, right hand up, and left hand pressing down.",
+  "ratio": 1
+ },
+ "yoga/en/q32": {
+  "hash": "6bb1db72f8",
+  "seconds": 6.874167,
+  "model": "gemini-3.8-live",
+  "transcript": " Breathe out, and let them return. Next, the left hand goes up.",
+  "ratio": 1
+ },
+ "yoga/en/q40": {
+  "hash": "a50c91da7a",
+  "seconds": 3.745958,
+  "model": "gemini-3.8-live",
+  "transcript": "Number 4: slowly look behind you.",
+  "ratio": 0.862
  }
 }
