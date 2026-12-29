@@ -14,7 +14,7 @@ import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
-import { commonLength, normalizeForCompare, synthesizeWithFallback, toWav } from "./lib/live_tts";
+import { commonLength, normalizeForCompare, synthesizeWithFallback, toWav, transcribePcm } from "./lib/live_tts";
 
 interface Line {
   id: string;
@@ -141,6 +141,25 @@ for (const line of todo) {
 save();
 const remaining = manifest.lines.filter((l) => l.id.startsWith(only) && index[l.id]?.hash !== l.hash).length;
 console.log(`できた: ${made} ／ のこり: ${remaining}`);
+// ヨガの 声は、できあがった 音を もう一度 べつの モデルで 聞き取って、文の 頭や 終わりの 抜けを 見つける
+if (only === "yoga/" && remaining === 0) {
+  const checkPath = join(OUT, "yoga_check.json");
+  const check: Record<string, { hash: string; text: string; heard: string; ratio: number }> = existsSync(checkPath) ? JSON.parse(readFileSync(checkPath, "utf8")) : {};
+  for (const l of manifest.lines.filter((x) => x.id.startsWith(only))) {
+    if (check[l.id]?.hash === l.hash) continue;
+    try {
+      const pcm = execFileSync("ffmpeg", ["-v", "error", "-i", join(OUT, "voice", `${l.id}.mp3`), "-f", "s16le", "-ac", "1", "-ar", "24000", "-"], { maxBuffer: 1 << 26 });
+      const heard = await transcribePcm(new Uint8Array(pcm), apiKey, l.id.includes("/en/") ? "en-US" : "ja-JP");
+      const a = normalizeForCompare(l.text), b = normalizeForCompare(heard.text);
+      check[l.id] = { hash: l.hash, text: l.text, heard: heard.text, ratio: Number((commonLength(a, b) / Math.max(a.length, b.length, 1)).toFixed(3)) };
+      console.log(`? ${l.id} ${check[l.id]?.ratio} ${heard.text}`);
+    } catch (error) {
+      console.log(`? ${l.id} 聞き取れません: ${String(error).slice(0, 160)}`);
+    }
+    writeFileSync(checkPath, JSON.stringify(check, null, 1) + "\n");
+    await new Promise((wait) => setTimeout(wait, 1_500));
+  }
+}
 console.log(`MADE=${made}`);
 console.log(`REMAINING=${remaining}`);
 }
