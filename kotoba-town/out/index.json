@@ -16203,5 +16203,390 @@
   "model": "gemini-3.8-live",
   "transcript": "As you breathe out, roll them back and let them drop.",
   "ratio": 1
+ },
+ "yoga/en/a11": {
+  "hash": "ae7e9975b6",
+  "seconds": 8.687083,
+  "model": "gemini-3.8-live",
+  "transcript": "Now the side of your body. Rest your left hand beside your hip and reach your right arm up.",
+  "ratio": 1
+ },
+ "yoga/en/a12": {
+  "hash": "644a59ab73",
+  "seconds": 5.966792,
+  "model": "gemini-3.8-live",
+  "transcript": "Lean gently to the left. Feel your right side open.",
+  "ratio": 1
+ },
+ "yoga/en/a13": {
+  "hash": "dfbe54aeca",
+  "seconds": 8.353958,
+  "model": "gemini-3.8-live",
+  "transcript": " Now the other side. Rest your right hand beside your hip, and reach your left arm up.",
+  "ratio": 1
+ },
+ "yoga/en/a14": {
+  "hash": "ea3e03a515",
+  "seconds": 4.599167,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Lean gently to the right. Don't hold your breath.",
+  "ratio": 1
+ },
+ "yoga/en/a15": {
+  "hash": "a1f9c35cd6",
+  "seconds": 11.666083,
+  "model": "gemini-3.8-live",
+  "transcript": " Now, a gentle twist. Left hand on your right knee. Right hand behind you.",
+  "ratio": 1
+ },
+ "yoga/en/a16": {
+  "hash": "75a7de69d8",
+  "seconds": 8.492875,
+  "model": "gemini-3.8-live",
+  "transcript": "Breathe in and grow tall. Breathe out and look over your right shoulder.",
+  "ratio": 1
+ },
+ "yoga/en/a17": {
+  "hash": "409049f95b",
+  "seconds": 7.716458,
+  "model": "gemini-3.8-live",
+  "transcript": "Now the other side. Right hand on your left knee. Left hand behind you.",
+  "ratio": 1
+ },
+ "yoga/en/a18": {
+  "hash": "bf061e8c29",
+  "seconds": 7.119583,
+  "model": "gemini-3.8-live",
+  "transcript": "Breathe out and look over your left shoulder. There is no need to force it.",
+  "ratio": 1
+ },
+ "yoga/en/a19": {
+  "hash": "766d131438",
+  "seconds": 5.254458,
+  "model": "gemini-3.8-live",
+  "transcript": "Finally, bring your palms together in front of your heart.",
+  "ratio": 1
+ },
+ "yoga/en/a20": {
+  "hash": "6532ed1f2e",
+  "seconds": 3.819083,
+  "model": "gemini-3.8-live",
+  "transcript": "Close your eyes and breathe quietly.",
+  "ratio": 1
+ },
+ "yoga/en/a21": {
+  "hash": "62f7a60397",
+  "seconds": 5.4565,
+  "model": "gemini-3.8-live",
+  "transcript": "Well done. I hope your body feels a little lighter.",
+  "ratio": 1
+ },
+ "yoga/en/b01": {
+  "hash": "5d60c8a490",
+  "seconds": 6.663083,
+  "model": "gemini-3.8-live",
+  "transcript": "Good morning. I'm Haru. Let's gently wake up your body.",
+  "ratio": 1
+ },
+ "yoga/en/b02": {
+  "hash": "545c7d241f",
+  "seconds": 4.274083,
+  "model": "gemini-3.8-live",
+  "transcript": " Stand tall, with your feet hip-width apart.",
+  "ratio": 1
+ },
+ "yoga/en/b03": {
+  "hash": "0372184a79",
+  "seconds": 8.905958,
+  "model": "gemini-3.8-live",
+  "transcript": " Feel the floor under your whole foot. Palms face forward. This is Mountain Pose.",
+  "ratio": 1
+ },
+ "yoga/en/b04": {
+  "hash": "973228570c",
+  "seconds": 6.007417,
+  "model": "gemini-3.8-live",
+  "transcript": "As you breathe in, sweep both arms out and up.",
+  "ratio": 1
+ },
+ "yoga/en/b05": {
+  "hash": "a0d57d6de5",
+  "seconds": 5.0105,
+  "model": "gemini-3.8-live",
+  "transcript": "As you breathe out, float them back down.",
+  "ratio": 1
+ },
+ "yoga/en/b06": {
+  "hash": "f4fb7dfe9d",
+  "seconds": 4.398667,
+  "model": "gemini-3.8-live",
+  "transcript": "slowly as if you were stroking the sky",
+  "ratio": 1
+ },
+ "yoga/en/b07": {
+  "hash": "2c0027bfc4",
+  "seconds": 6.839667,
+  "model": "gemini-3.8-live",
+  "transcript": " Left hand on your hip. Reach your right arm up, and lean to the left.",
+  "ratio": 1
+ },
+ "yoga/en/b08": {
+  "hash": "04a4f6d073",
+  "seconds": 3.716958,
+  "model": "gemini-3.8-live",
+  "transcript": "Press down evenly through both feet.",
+  "ratio": 1
+ },
+ "yoga/en/b09": {
+  "hash": "fb9054267f",
+  "seconds": 8.791167,
+  "model": "gemini-3.8-live",
+  "transcript": "Now the other side. Right hand on your hip. Reach your left arm up and lean to the right.",
+  "ratio": 1
+ },
+ "yoga/en/b10": {
+  "hash": "fd342389e5",
+  "seconds": 6.290167,
+  "model": "gemini-3.8-live",
+  "transcript": "Rest your hands just above your knees and bend your knees a little.",
+  "ratio": 1
+ },
+ "yoga/en/b11": {
+  "hash": "b79e8584ae",
+  "seconds": 14.456375,
+  "model": "gemini-3.8-live",
+  "transcript": " Lengthen your back, and send your hips behind you. Don't let your head drop.",
+  "ratio": 1
+ },
+ "yoga/en/b12": {
+  "hash": "bc6dc3303e",
+  "seconds": 5.740458,
+  "model": "gemini-3.8-live",
+  "transcript": " Look out across the water. Feel your whole back lengthen.",
+  "ratio": 1
+ },
+ "yoga/en/b13": {
+  "hash": "4b78745000",
+  "seconds": 3.403083,
+  "model": "gemini-3.8-live",
+  "transcript": "As you breathe in, slowly come back up.",
+  "ratio": 1
+ },
+ "yoga/en/b14": {
+  "hash": "28f13fb7b8",
+  "seconds": 5.310458,
+  "model": "gemini-3.8-live",
+  "transcript": "Chair pose. Sit back as if there were a chair behind you.",
+  "ratio": 1
+ },
+ "yoga/en/b15": {
+  "hash": "865b458de2",
+  "seconds": 7.465958,
+  "model": "gemini-3.8-live",
+  "transcript": "Reach your arms forward. Just a small bend in the knees is enough.",
+  "ratio": 1
+ },
+ "yoga/en/b16": {
+  "hash": "e23ae01051",
+  "seconds": 2.794292,
+  "model": "gemini-3.8-live",
+  "transcript": "breathe in and stand up",
+  "ratio": 1
+ },
+ "yoga/en/b17": {
+  "hash": "63a4e89ab7",
+  "seconds": 6.208583,
+  "model": "gemini-3.8-live",
+  "transcript": "Step your feet wide apart. Turn your right toes out to the right.",
+  "ratio": 1
+ },
+ "yoga/en/b18": {
+  "hash": "b91c78b5f3",
+  "seconds": 6.607167,
+  "model": "gemini-3.8-live",
+  "transcript": "Open your arms wide and bend your right knee. This is Warrior II.",
+  "ratio": 0.942
+ },
+ "yoga/en/b19": {
+  "hash": "f3442fbd59",
+  "seconds": 6.333583,
+  "model": "gemini-3.8-live",
+  "transcript": " Look far beyond your right fingertips. Soften your shoulders.",
+  "ratio": 1
+ },
+ "yoga/en/b20": {
+  "hash": "d823503427",
+  "seconds": 6.202167,
+  "model": "gemini-3.8-live",
+  "transcript": "Straighten your knee and change sides. Turn your left toes out to the left.",
+  "ratio": 1
+ },
+ "yoga/en/b21": {
+  "hash": "69f90cbb11",
+  "seconds": 5.821625,
+  "model": "gemini-3.8-live",
+  "transcript": "bend your left knee and look far beyond your left fingertips.",
+  "ratio": 1
+ },
+ "yoga/en/b22": {
+  "hash": "eda41085b2",
+  "seconds": 4.993958,
+  "model": "gemini-3.8-live",
+  "transcript": "bring your feet back together and stand tall.",
+  "ratio": 1
+ },
+ "yoga/en/b23": {
+  "hash": "582718d4d2",
+  "seconds": 9.134,
+  "model": "gemini-3.8-live",
+  "transcript": " Shift onto your left foot, and rest your right heel against your left ankle.",
+  "ratio": 0.884
+ },
+ "yoga/en/b24": {
+  "hash": "1373460047",
+  "seconds": 7.188542,
+  "model": "gemini-3.8-live",
+  "transcript": "You can keep your toes on the floor. And it is fine to wobble.",
+  "ratio": 1
+ },
+ "yoga/en/b25": {
+  "hash": "af34e325e0",
+  "seconds": 6.722667,
+  "model": "gemini-3.8-live",
+  "transcript": "Bring your palms together at your heart. Rest your eyes on one still point.",
+  "ratio": 1
+ },
+ "yoga/en/b26": {
+  "hash": "b272df1003",
+  "seconds": 7.993958,
+  "model": "gemini-3.8-live",
+  "transcript": "Now the other side, shift onto your right foot and rest your left heel against your right ankle.",
+  "ratio": 1
+ },
+ "yoga/en/b27": {
+  "hash": "a9bf0b9e57",
+  "seconds": 4.655083,
+  "model": "gemini-3.8-live",
+  "transcript": "Stand on both feet with your palms together.",
+  "ratio": 1
+ },
+ "yoga/en/b28": {
+  "hash": "14c854f555",
+  "seconds": 4.833875,
+  "model": "gemini-3.8-live",
+  "transcript": " Your body is awake now. Have a beautiful day.",
+  "ratio": 1
+ },
+ "yoga/en/c01": {
+  "hash": "a5883bb472",
+  "seconds": 9.369792,
+  "model": "gemini-3.8-live",
+  "transcript": "Good evening. I'm Haru. You made it through another day.",
+  "ratio": 1
+ },
+ "yoga/en/c02": {
+  "hash": "c977843344",
+  "seconds": 6.376875,
+  "model": "gemini-3.8-live",
+  "transcript": "sit down on the floor with your legs loosely crossed.",
+  "ratio": 1
+ },
+ "yoga/en/c03": {
+  "hash": "3dc7e2fde2",
+  "seconds": 7.345958,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Let each breath out be a little longer. Follow the ring of light.",
+  "ratio": 1
+ },
+ "yoga/en/c04": {
+  "hash": "4274e2bc60",
+  "seconds": 7.831292,
+  "model": "gemini-3.8-live",
+  "transcript": " Come onto your hands and knees. Hands under your shoulders, knees under your hips.",
+  "ratio": 1
+ },
+ "yoga/en/c05": {
+  "hash": "ae434e4ef5",
+  "seconds": 7.357208,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "I'll be on the floor just ahead of you. No need to lift her head. No need to lift your head.",
+  "ratio": 0.721
+ },
+ "yoga/en/c06": {
+  "hash": "c646c34861",
+  "seconds": 7.939167,
+  "model": "gemini-3.8-live",
+  "transcript": " As you breathe in, bring your chest forward, and let your back dip softly.",
+  "ratio": 1
+ },
+ "yoga/en/c07": {
+  "hash": "82925a967a",
+  "seconds": 5.617958,
+  "model": "gemini-3.8-live",
+  "transcript": "As you breathe out, round your back, and look toward your belly.",
+  "ratio": 1
+ },
+ "yoga/en/c08": {
+  "hash": "af1dd612e3",
+  "seconds": 4.300042,
+  "model": "gemini-3.8-live",
+  "transcript": " Like a cat, having a good long",
+  "ratio": 0.767
+ },
+ "yoga/en/c09": {
+  "hash": "66c9dfcf3c",
+  "seconds": 5.71425,
+  "model": "gemini-3.8-live",
+  "transcript": "bring your back to neutral and slowly sit down.",
+  "ratio": 1
+ },
+ "yoga/en/c10": {
+  "hash": "ba817c0f3d",
+  "seconds": 7.690125,
+  "model": "gemini-3.8-live",
+  "transcript": "Bring the soles of your feet together, and let your knees fall open. This is butterfly pose.",
+  "ratio": 1
+ },
+ "yoga/en/c11": {
+  "hash": "d5d3db2d7c",
+  "seconds": 7.129958,
+  "model": "gemini-3.8-live",
+  "transcript": "Hold your feet in your hands. As you breathe out, lean forward just a little.",
+  "ratio": 1
+ },
+ "yoga/en/c12": {
+  "hash": "0c224ac96f",
+  "seconds": 6.651958,
+  "model": "gemini-3.8-live",
+  "transcript": "Come back up and stretch both legs forward. Your knees can stay bent.",
+  "ratio": 1
+ },
+ "yoga/en/c13": {
+  "hash": "e583cc7d6e",
+  "seconds": 6.550792,
+  "model": "gemini-3.8-live",
+  "transcript": "As you breathe out, slide your hands down towards your shins.",
+  "ratio": 0.98
+ },
+ "yoga/en/c14": {
+  "hash": "e5ca4be0bc",
+  "seconds": 4.003292,
+  "model": "gemini-3.8-live",
+  "transcript": "It does not matter at all how far you reach.",
+  "ratio": 1
+ },
+ "yoga/en/c15": {
+  "hash": "9bb8574571",
+  "seconds": 8.017958,
+  "model": "gemini-3.8-live",
+  "transcript": "\nSlowly come up, and lie down on your back. Put a pillow or a towel under your head.",
+  "ratio": 1
+ },
+ "yoga/en/c16": {
+  "hash": "92c57266d8",
+  "seconds": 5.749625,
+  "model": "gemini-3.8-live",
+  "transcript": " There is no hurry. When you look up at the sky, I'll be there.",
+  "ratio": 1
  }
 }
