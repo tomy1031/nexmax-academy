@@ -15832,5 +15832,376 @@
   "model": "gemini-3.8-live",
   "transcript": " からだが、目をさましました。今日も、いいいちにち",
   "ratio": 0.955
+ },
+ "yoga/ja/c01": {
+  "hash": "1367d49922",
+  "seconds": 5.048208,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "こんばんは。ハルです。今日もいちにち、おつかれさまでした。",
+  "ratio": 1
+ },
+ "yoga/ja/c02": {
+  "hash": "0a20a00fdf",
+  "seconds": 4.23,
+  "model": "gemini-3.8-live",
+  "transcript": "床に座って 楽に足を組みます",
+  "ratio": 0.733
+ },
+ "yoga/ja/c03": {
+  "hash": "0ecc45655a",
+  "seconds": 5.977958,
+  "model": "gemini-3.8-live",
+  "transcript": "白 息 を 少し 長め に 光 の 輪 に 合わせ ましょう 。",
+  "ratio": 0.81
+ },
+ "yoga/ja/c04": {
+  "hash": "204d5155e3",
+  "seconds": 5.513875,
+  "model": "gemini-3.8-live",
+  "transcript": "四つんばいになります。手は肩の下、膝は腰の下に",
+  "ratio": 0.864
+ },
+ "yoga/ja/c05": {
+  "hash": "edc4d44806",
+  "seconds": 5.877208,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "顔の先の床に、わたしがいます。顔を上げなくて、大丈夫。",
+  "ratio": 1
+ },
+ "yoga/ja/c06": {
+  "hash": "dfb79aa115",
+  "seconds": 7.572625,
+  "model": "gemini-3.8-live",
+  "transcript": "吸い ながら 胸 を 前 へ 背中 を そっと そら せ ます 。",
+  "ratio": 0.857
+ },
+ "yoga/ja/c07": {
+  "hash": "b45b9ef277",
+  "seconds": 5.080625,
+  "model": "gemini-3.8-live",
+  "transcript": "吐き ながら 背中 を 丸め て お へそ を 見 ます 。",
+  "ratio": 1
+ },
+ "yoga/ja/c08": {
+  "hash": "56a09196f1",
+  "seconds": 2.65325,
+  "model": "gemini-3.8-live",
+  "transcript": "猫 が 伸び を する よう に",
+  "ratio": 0.9
+ },
+ "yoga/ja/c09": {
+  "hash": "26259003de",
+  "seconds": 3.871208,
+  "model": "gemini-3.8-live",
+  "transcript": "背中をまっすぐに戻してゆっくり座ります。",
+  "ratio": 0.9
+ },
+ "yoga/ja/c10": {
+  "hash": "f83b71af0a",
+  "seconds": 5.991708,
+  "model": "gemini-3.8-live",
+  "transcript": "足 の 裏 を 合わせ て 膝 を 外 へ 開き ます 。 蝶々 の ポーズ です 。",
+  "ratio": 0.679
+ },
+ "yoga/ja/c11": {
+  "hash": "323aa0be35",
+  "seconds": 5.6185,
+  "model": "gemini-3.8-live",
+  "transcript": "足 を 両手 で 包ん で 吐き ながら 少し だけ 前 へ",
+  "ratio": 0.9
+ },
+ "yoga/ja/c12": {
+  "hash": "9c6e165d49",
+  "seconds": 6.475333,
+  "model": "gemini-3.8-live",
+  "transcript": "起き上がって 両足を前に伸ばします。 膝は曲げたまま で大丈夫。",
+  "ratio": 0.929
+ },
+ "yoga/ja/c13": {
+  "hash": "5182a74679",
+  "seconds": 4.172417,
+  "model": "gemini-3.8-live",
+  "transcript": "吐き ながら 両手 を すね の 方 へ 滑ら せ ます 。",
+  "ratio": 0.8
+ },
+ "yoga/ja/c14": {
+  "hash": "ee3801edf5",
+  "seconds": 3.54225,
+  "model": "gemini-3.8-live",
+  "transcript": "どこ まで 届い て も 届か なく て も 構い ませ ん 。",
+  "ratio": 0.9
+ },
+ "yoga/ja/c15": {
+  "hash": "695e8ceded",
+  "seconds": 6.843292,
+  "model": "gemini-3.8-live",
+  "transcript": "ゆっくり 起き て 仰向け に 寝 ます 。 頭 の 下 に 枕 か タオル を 置い て ください 。",
+  "ratio": 0.824
+ },
+ "yoga/ja/c16": {
+  "hash": "2e2ed13f78",
+  "seconds": 6.162167,
+  "model": "gemini-3.8-live",
+  "transcript": "あわてなくて大丈夫。空を見上げたら、わたしがいます。",
+  "ratio": 1
+ },
+ "yoga/ja/c17": {
+  "hash": "64b7b939ea",
+  "seconds": 5.761958,
+  "model": "gemini-3.8-live",
+  "transcript": "両膝 を 胸 に 引き寄せ て そっと 抱え ます 。",
+  "ratio": 0.65
+ },
+ "yoga/ja/c18": {
+  "hash": "eef9c1bd4a",
+  "seconds": 5.045917,
+  "model": "gemini-3.8-live",
+  "transcript": "腰のうしろが、ゆっくり、ゆるんでいきます。",
+  "ratio": 1
+ },
+ "yoga/ja/c19": {
+  "hash": "4e46c81314",
+  "seconds": 5.524583,
+  "model": "gemini-3.8-live",
+  "transcript": "手と足を、らくに伸ばします。手のひらは、空へ。",
+  "ratio": 1
+ },
+ "yoga/ja/c20": {
+  "hash": "42ec34633e",
+  "seconds": 7.348625,
+  "model": "gemini-3.8-live",
+  "transcript": "足のちからが、抜けていきます。おなか、むね、肩のちからも。",
+  "ratio": 1
+ },
+ "yoga/ja/c21": {
+  "hash": "8b8a461a7c",
+  "seconds": 5.851792,
+  "model": "gemini-3.8-live",
+  "transcript": "あごも、まぶたも、ぜんぶ、床にあずけて。",
+  "ratio": 1
+ },
+ "yoga/ja/c22": {
+  "hash": "e34b701b77",
+  "seconds": 3.208167,
+  "model": "gemini-3.8-live",
+  "transcript": "この まま 星 を 眺め て いま しょ 。",
+  "ratio": 0.8
+ },
+ "yoga/ja/c23": {
+  "hash": "fce9165181",
+  "seconds": 4.050792,
+  "model": "gemini-3.8-live",
+  "transcript": "て と は 足 の 指 を 小さく 動かし ます 。",
+  "ratio": 0.8
+ },
+ "yoga/ja/c24": {
+  "hash": "7102fd6f1f",
+  "seconds": 3.359875,
+  "model": "gemini-3.8-live",
+  "transcript": "眠く なっ たら ヘッド セット を 外し て ください ね 。",
+  "ratio": 0.826
+ },
+ "yoga/ja/c25": {
+  "hash": "96b5b7873d",
+  "seconds": 2.67,
+  "model": "gemini-3.8-live",
+  "transcript": " おやすみなさい。いい夢を。",
+  "ratio": 1
+ },
+ "yoga/ja/d01": {
+  "hash": "4a87d853a8",
+  "seconds": 4.686958,
+  "model": "gemini-3.8-live",
+  "transcript": "さんぷんだけ、いっしょに呼吸しましょう。",
+  "ratio": 0.818
+ },
+ "yoga/ja/d02": {
+  "hash": "2e63bc1b73",
+  "seconds": 4.323167,
+  "model": "gemini-3.8-live",
+  "transcript": "座っ て も 立っ て も 寝 て い て も 大丈夫 です 。",
+  "ratio": 0.895
+ },
+ "yoga/ja/d03": {
+  "hash": "bdc4d8fcb9",
+  "seconds": 6.679,
+  "model": "gemini-3.8-live",
+  "transcript": "わがひろがるときにすって、小さくなるときにはきます。",
+  "ratio": 0.875
+ },
+ "yoga/ja/d04": {
+  "hash": "3862a83287",
+  "seconds": 6.160083,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "ほかのことを考えても、大丈夫。気づいたら、呼吸に",
+  "ratio": 0.84
+ },
+ "yoga/ja/d05": {
+  "hash": "2f6f3a7bef",
+  "seconds": 3.527583,
+  "model": "gemini-3.8-live",
+  "transcript": "最後 に 大きく 一 呼吸 。",
+  "ratio": 0.8
+ },
+ "yoga/ja/d06": {
+  "hash": "e5713f5ee9",
+  "seconds": 4.520625,
+  "model": "gemini-3.8-live",
+  "transcript": "おつかれさまでした。また、いつでも来てくださいね。",
+  "ratio": 1
+ },
+ "yoga/en/welcome": {
+  "hash": "5886bc9a33",
+  "seconds": 4.886917,
+  "model": "gemini-3.8-live",
+  "transcript": "Welcome to Me Namo Yoga. What would you like to do today?",
+  "ratio": 0.977
+ },
+ "yoga/en/prep": {
+  "hash": "502480bd31",
+  "seconds": 6.352042,
+  "model": "gemini-3.8-live",
+  "transcript": "Find a spot where you can stretch out both arms. You can put the controllers",
+  "ratio": 0.938
+ },
+ "yoga/en/nopain": {
+  "hash": "51ce2027bf",
+  "seconds": 5.955333,
+  "model": "gemini-3.8-live",
+  "transcript": "Never stretch into pain. Stop where it feels good.",
+  "ratio": 1
+ },
+ "yoga/en/in1": {
+  "hash": "cc3ac29690",
+  "seconds": 3.73775,
+  "model": "gemini-3.8-live",
+  "transcript": "slowly breathe in",
+  "ratio": 1
+ },
+ "yoga/en/in2": {
+  "hash": "214830b550",
+  "seconds": 2.53975,
+  "model": "gemini-3.8-live",
+  "transcript": "and breathe in",
+  "ratio": 1
+ },
+ "yoga/en/out1": {
+  "hash": "843107b9bd",
+  "seconds": 4.140917,
+  "model": "gemini-3.8-live",
+  "transcript": "And let it all out.",
+  "ratio": 1
+ },
+ "yoga/en/out2": {
+  "hash": "15d41e3ac0",
+  "seconds": 2.719333,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "a long breath out",
+  "ratio": 1
+ },
+ "yoga/en/keep": {
+  "hash": "eca797b261",
+  "seconds": 3.6915,
+  "model": "gemini-3.8-live",
+  "transcript": "Stay here and keep breathing.",
+  "ratio": 1
+ },
+ "yoga/en/last": {
+  "hash": "0e25ffe445",
+  "seconds": 1.914542,
+  "model": "gemini-3.8-live",
+  "transcript": "one more time",
+  "ratio": 1
+ },
+ "yoga/en/center": {
+  "hash": "3b5ddeecb2",
+  "seconds": 4.141792,
+  "model": "gemini-3.8-live",
+  "transcript": "slowly come back to the center.",
+  "ratio": 1
+ },
+ "yoga/en/good": {
+  "hash": "d0e506b836",
+  "seconds": 3.390708,
+  "model": "gemini-3.8-live",
+  "transcript": "Lovely, just like that.",
+  "ratio": 1
+ },
+ "yoga/en/soften": {
+  "hash": "23c6765e59",
+  "seconds": 2.167667,
+  "model": "gemini-3.8-live",
+  "transcript": "Let your shoulders soften.",
+  "ratio": 1
+ },
+ "yoga/en/pause": {
+  "hash": "9f795699ca",
+  "seconds": 4.140417,
+  "model": "gemini-3.8-live",
+  "transcript": "Let's take a break. We can go on whenever you like.",
+  "ratio": 1
+ },
+ "yoga/en/a01": {
+  "hash": "8952663239",
+  "seconds": 9.811542,
+  "model": "gemini-3.8-live",
+  "transcript": " Hello, I'm Haru. Today we'll stay seated, and gently loosen the neck and shoulders.",
+  "ratio": 1
+ },
+ "yoga/en/a02": {
+  "hash": "9240d51884",
+  "seconds": 6.409958,
+  "model": "gemini-3.8-live",
+  "transcript": "Sit cross-legged on the floor or on a chair, whichever feels comfortable.",
+  "ratio": 1
+ },
+ "yoga/en/a03": {
+  "hash": "6566d317fe",
+  "seconds": 6.57025,
+  "model": "gemini-3.8-live",
+  "transcript": "Let the top of your head float up toward the sky, and let your shoulders drop.",
+  "ratio": 1
+ },
+ "yoga/en/a04": {
+  "hash": "87070e8b5b",
+  "seconds": 8.1265,
+  "model": "gemini-3.8-live",
+  "transcript": " Breathe in through your nose, and out slowly through your mouth. Follow the ring of light.",
+  "ratio": 1
+ },
+ "yoga/en/a05": {
+  "hash": "264f618694",
+  "seconds": 5.909792,
+  "model": "gemini-3.8-live",
+  "transcript": "Now, your neck, bring your right ear toward your right shoulder.",
+  "ratio": 1
+ },
+ "yoga/en/a06": {
+  "hash": "e027d22fe4",
+  "seconds": 6.159708,
+  "model": "gemini-3.8-live",
+  "transcript": " Keep your left shoulder low. Feel the side of your neck",
+  "ratio": 0.846
+ },
+ "yoga/en/a08": {
+  "hash": "8ad8f59843",
+  "seconds": 5.874083,
+  "model": "gemini-3.8-live",
+  "transcript": "Now the other side. Bring your left ear toward your left shoulder.",
+  "ratio": 1
+ },
+ "yoga/en/a09": {
+  "hash": "9fdf432758",
+  "seconds": 7.124583,
+  "model": "gemini-3.8-live",
+  "transcript": "Let's roll the shoulders. As you breathe in, lift them up toward your ears.",
+  "ratio": 1
+ },
+ "yoga/en/a10": {
+  "hash": "7102fd8483",
+  "seconds": 5.091917,
+  "model": "gemini-3.8-live",
+  "transcript": "As you breathe out, roll them back and let them drop.",
+  "ratio": 1
  }
 }
