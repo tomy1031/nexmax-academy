@@ -16693,5 +16693,432 @@
   "model": "gemini-3.8-live",
   "transcript": "Well done. Come back anytime you like.",
   "ratio": 1
+ },
+ "yoga/ja/setup": {
+  "hash": "3b206a6842",
+  "seconds": 3.717,
+  "model": "gemini-3.8-live",
+  "transcript": "時間 と ポーズ の 組み合わせ を 選ん で ください 。",
+  "ratio": 1
+ },
+ "yoga/ja/f01": {
+  "hash": "a486a66efd",
+  "seconds": 7.710458,
+  "model": "gemini-3.8-live",
+  "transcript": " こんにちは。 ハルです。 今日は、頭から足まで、ひととおり、ほぐしていきましょう。",
+  "ratio": 1
+ },
+ "yoga/ja/g01": {
+  "hash": "cd4f8b22c7",
+  "seconds": 6.697958,
+  "model": "gemini-3.8-live",
+  "transcript": "こんにちは春です 頑張った首と肩と背中をゆっくりほぐしましょう",
+  "ratio": 0.844
+ },
+ "yoga/ja/h01": {
+  "hash": "a58c27c75b",
+  "seconds": 6.934042,
+  "model": "gemini-3.8-live",
+  "transcript": "こんにちは。ハルです。今日は、腰と足を、ゆっくりゆるめて",
+  "ratio": 0.8
+ },
+ "yoga/ja/d00": {
+  "hash": "b648a84e2b",
+  "seconds": 6.603167,
+  "model": "gemini-3.8-live",
+  "transcript": "こんにちは。ハルです。いっしょに、ゆっくり呼吸しましょう。",
+  "ratio": 1
+ },
+ "yoga/ja/t01": {
+  "hash": "bea8840e97",
+  "seconds": 6.061542,
+  "model": "gemini-3.8-live",
+  "transcript": " ゆっくり、立ち上がりましょう。かたほうのひざに手をついて、あわてずに。",
+  "ratio": 1
+ },
+ "yoga/ja/t02": {
+  "hash": "78fe62b9e6",
+  "seconds": 6.812125,
+  "model": "gemini-3.8-live",
+  "transcript": "ここからは床で行います。手をつきながらゆっくり座りましょう。",
+  "ratio": 0.839
+ },
+ "yoga/ja/t03": {
+  "hash": "48f82d4b87",
+  "seconds": 6.34075,
+  "model": "gemini-3.8-live",
+  "transcript": "仰向け に 寝 ます 。 頭 の 下 に 枕 か タオル を 置い て ください 。",
+  "ratio": 0.778
+ },
+ "yoga/ja/t04": {
+  "hash": "905a654d7b",
+  "seconds": 5.134458,
+  "model": "gemini-3.8-live",
+  "transcript": "両足を、前に伸ばします。ひざは、曲げたままで大丈夫。",
+  "ratio": 1
+ },
+ "yoga/ja/t05": {
+  "hash": "df78114fda",
+  "seconds": 5.449958,
+  "model": "gemini-3.8-live",
+  "transcript": "ゆっくり 横 を 向い て 手 で 床 を 押し ながら 起き上がり ます 。",
+  "ratio": 1
+ },
+ "yoga/ja/t06": {
+  "hash": "d586f1e089",
+  "seconds": 3.613125,
+  "model": "gemini-3.8-live",
+  "transcript": "ここ まで で 大体 半分 です 。 いい ペース です よ 。",
+  "ratio": 0.8
+ },
+ "yoga/ja/t07": {
+  "hash": "edf78506e6",
+  "seconds": 6.412375,
+  "model": "gemini-3.8-live",
+  "transcript": "もういっしゅう、しましょう。今度は、もっとゆっくり、呼吸に合わせて。",
+  "ratio": 1
+ },
+ "yoga/ja/k1": {
+  "hash": "3df0d918d8",
+  "seconds": 4.23425,
+  "model": "gemini-3.8-live",
+  "transcript": "吐くたびに、少しずつ、ほどけて",
+  "ratio": 0.765
+ },
+ "yoga/ja/k2": {
+  "hash": "0e3407899a",
+  "seconds": 3.377333,
+  "model": "gemini-3.8-live",
+  "transcript": "自分の呼吸の音を、聞いてみましょう。",
+  "ratio": 1
+ },
+ "yoga/ja/k3": {
+  "hash": "65daa32036",
+  "seconds": 2.542708,
+  "model": "gemini-3.8-live",
+  "transcript": "顔 の 力 も 抜い て み ましょう 。",
+  "ratio": 0.786
+ },
+ "yoga/ja/k4": {
+  "hash": "94eccbae08",
+  "seconds": 2.369167,
+  "model": "gemini-3.8-live",
+  "transcript": "いそがなくて 大丈夫",
+  "ratio": 0.778
+ },
+ "yoga/ja/k5": {
+  "hash": "ff81a0c5f2",
+  "seconds": 2.693458,
+  "model": "gemini-3.8-live",
+  "transcript": "伸び て いる ところ に 息 を 送る よう に",
+  "ratio": 0.882
+ },
+ "yoga/ja/k6": {
+  "hash": "57d40c6c9a",
+  "seconds": 3.863,
+  "model": "gemini-3.8-live",
+  "transcript": "いま、できているところで、じゅうぶんです。",
+  "ratio": 1
+ },
+ "yoga/ja/l01": {
+  "hash": "97609107c7",
+  "seconds": 6.487208,
+  "model": "gemini-3.8-live",
+  "transcript": "ランジのポーズです。ひざだちから、右足を大きく前へ出します。",
+  "ratio": 1
+ },
+ "yoga/ja/l02": {
+  "hash": "1301296844",
+  "seconds": 11.161958,
+  "model": "gemini-3.8-live",
+  "transcript": "両手 を 右 の 膝 に 置い て 腰 を ゆっくり 前 へ 左足 の つけ根 が 伸び ます 。",
+  "ratio": 0.9
+ },
+ "yoga/ja/l03": {
+  "hash": "c249612a41",
+  "seconds": 4.288958,
+  "model": "gemini-3.8-live",
+  "transcript": "反対 です 。 左足 を 大きく 前 へ 出し ます 。",
+  "ratio": 1
+ },
+ "yoga/ja/l04": {
+  "hash": "248e41a087",
+  "seconds": 4.676583,
+  "model": "gemini-3.8-live",
+  "transcript": "両手を左のひざに置いて、腰をゆっくり前へ。",
+  "ratio": 1
+ },
+ "yoga/ja/l05": {
+  "hash": "a0121b7cb2",
+  "seconds": 3.25325,
+  "model": "gemini-3.8-live",
+  "transcript": "足を戻して膝立ちになります。",
+  "ratio": 0.667
+ },
+ "yoga/ja/l06": {
+  "hash": "89f128e79c",
+  "seconds": 4.025667,
+  "model": "gemini-3.8-live",
+  "transcript": "床 の 膝 が 痛い 時 は タオル を 引い て ください 。",
+  "ratio": 0.762
+ },
+ "yoga/ja/m01": {
+  "hash": "b72d0cd50e",
+  "seconds": 3.551292,
+  "model": "gemini-3.8-live",
+  "transcript": "膝 を 立て て 両手 を 横 に 広げ ます 。",
+  "ratio": 0.867
+ },
+ "yoga/ja/m02": {
+  "hash": "e152a7e439",
+  "seconds": 11.6205,
+  "model": "gemini-3.8-live",
+  "transcript": "吐き ながら 両膝 を 右 へ そっと 倒し ます 。 肩 は 床 に つけ た まま",
+  "ratio": 0.926
+ },
+ "yoga/ja/m03": {
+  "hash": "0a60606510",
+  "seconds": 4.071917,
+  "model": "gemini-3.8-live",
+  "transcript": "吸い ながら 膝 を 真ん中 に 戻し ます 。",
+  "ratio": 0.706
+ },
+ "yoga/ja/m04": {
+  "hash": "ad46191b1a",
+  "seconds": 4.53075,
+  "model": "gemini-3.8-live",
+  "transcript": "反対 です 。 両膝 を 左 へ そっと 倒し ます 。",
+  "ratio": 0.882
+ },
+ "yoga/ja/e01": {
+  "hash": "a7a4994c9d",
+  "seconds": 3.078875,
+  "model": "gemini-3.8-live",
+  "transcript": "このまま、空を、ながめていましょう。",
+  "ratio": 1
+ },
+ "yoga/ja/e02": {
+  "hash": "b51dc618c5",
+  "seconds": 4.313542,
+  "model": "gemini-3.8-live",
+  "transcript": "最後 に 楽 に 座っ て 手 を 合わせ ます 。",
+  "ratio": 0.765
+ },
+ "yoga/ja/e03": {
+  "hash": "02582a24b4",
+  "seconds": 5.237375,
+  "model": "gemini-3.8-live",
+  "transcript": "お疲れ様でした。体にありがとうを伝えて終わりましょう。",
+  "ratio": 0.815
+ },
+ "yoga/en/setup": {
+  "hash": "28716c135d",
+  "seconds": 5.727083,
+  "model": "gemini-3.8-live",
+  "transcript": "Choose how long and which poses you would like.",
+  "ratio": 1
+ },
+ "yoga/en/f01": {
+  "hash": "3da9d864d4",
+  "seconds": 8.185958,
+  "model": "gemini-3.8-live",
+  "transcript": "Hello. I'm Haru. Today, we'll go through the whole body from head to toe.",
+  "ratio": 1
+ },
+ "yoga/en/g01": {
+  "hash": "d66112cffc",
+  "seconds": 8.615417,
+  "model": "gemini-3.8-live",
+  "transcript": "Hello, I'm Haru. Let's give your neck, shoulders, and back some gentle care.",
+  "ratio": 1
+ },
+ "yoga/en/h01": {
+  "hash": "f62615e5f7",
+  "seconds": 6.821542,
+  "model": "gemini-3.8-live",
+  "transcript": "Hello. I'm Haru. Today, let's slowly loosen your hips and legs.",
+  "ratio": 1
+ },
+ "yoga/en/d00": {
+  "hash": "aa89409028",
+  "seconds": 7.561958,
+  "model": "gemini-3.8-live",
+  "transcript": "Hello. I'm Haru. Let's breathe together nice and slowly.",
+  "ratio": 1
+ },
+ "yoga/en/t01": {
+  "hash": "b92f206f30",
+  "seconds": 6.362125,
+  "model": "gemini-3.8-live",
+  "transcript": "Let's come up to standing. Put your hands on one knee and take your time.",
+  "ratio": 1
+ },
+ "yoga/en/t02": {
+  "hash": "ebc9fca135",
+  "seconds": 8.782958,
+  "model": "gemini-3.8-live",
+  "transcript": "The rest is on the floor. Use your hands and slowly sit down.",
+  "ratio": 1
+ },
+ "yoga/en/t03": {
+  "hash": "40b9b6e840",
+  "seconds": 5.0555,
+  "model": "gemini-3.8-live",
+  "transcript": " Now, lie down on your back, with a pillow or a towel under your head.",
+  "ratio": 1
+ },
+ "yoga/en/t04": {
+  "hash": "6e305d84c8",
+  "seconds": 10.346625,
+  "model": "gemini-3.8-live",
+  "transcript": " Stretch both legs out in front of you. Your knees can stay bent.",
+  "ratio": 1
+ },
+ "yoga/en/t05": {
+  "hash": "2e5e7e2d6a",
+  "seconds": 5.582625,
+  "model": "gemini-3.8-live",
+  "transcript": "Roll onto your side and press yourself up with your hands.",
+  "ratio": 1
+ },
+ "yoga/en/t06": {
+  "hash": "73501ceee2",
+  "seconds": 3.7515,
+  "model": "gemini-3.8-live",
+  "transcript": " You are about halfway through. You're doing well.",
+  "ratio": 1
+ },
+ "yoga/en/t07": {
+  "hash": "4ca8bf4f2e",
+  "seconds": 7.03675,
+  "model": "gemini-3.8-live",
+  "transcript": " Let's go around once more. Even slower this time, moving with your breath.",
+  "ratio": 1
+ },
+ "yoga/en/k1": {
+  "hash": "6c39662496",
+  "seconds": 5.096083,
+  "model": "gemini-3.8-live",
+  "transcript": " With every breath out, you soften a little more.",
+  "ratio": 1
+ },
+ "yoga/en/k2": {
+  "hash": "653a83c53c",
+  "seconds": 4.345958,
+  "model": "gemini-3.8-live",
+  "transcript": "listen to the sound of your own breath.",
+  "ratio": 1
+ },
+ "yoga/en/k3": {
+  "hash": "8bf375ac7f",
+  "seconds": 2.504542,
+  "model": "gemini-3.8-live",
+  "transcript": "Let your face soften too.",
+  "ratio": 1
+ },
+ "yoga/en/k4": {
+  "hash": "02af66a7ba",
+  "seconds": 1.81475,
+  "model": "gemini-3.8-live",
+  "transcript": "There is no hurry.",
+  "ratio": 1
+ },
+ "yoga/en/k5": {
+  "hash": "59be84b859",
+  "seconds": 4.067458,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Send your breath to the place that is stretching.",
+  "ratio": 1
+ },
+ "yoga/en/k6": {
+  "hash": "631fe9e626",
+  "seconds": 7.880667,
+  "model": "gemini-3.8-live",
+  "transcript": " Wherever you are right now is enough.",
+  "ratio": 1
+ },
+ "yoga/en/l01": {
+  "hash": "e62ef699b3",
+  "seconds": 5.849375,
+  "model": "gemini-3.8-live",
+  "transcript": "Low lunge. From your knees, step your right foot well forward.",
+  "ratio": 1
+ },
+ "yoga/en/l02": {
+  "hash": "a749a57fbf",
+  "seconds": 7.915542,
+  "model": "gemini-3.8-live",
+  "transcript": "Rest your hands on your right knee and ease your hips forward. Feel the front of your left hip open.",
+  "ratio": 1
+ },
+ "yoga/en/l03": {
+  "hash": "30408733ab",
+  "seconds": 5.971208,
+  "model": "gemini-3.8-live",
+  "transcript": " Now the other side. Step your left foot well forward.",
+  "ratio": 1
+ },
+ "yoga/en/l04": {
+  "hash": "0fcbffedda",
+  "seconds": 5.682458,
+  "model": "gemini-3.8-live",
+  "transcript": "Rest your hands on your left knee and ease your hips forward.",
+  "ratio": 1
+ },
+ "yoga/en/l05": {
+  "hash": "8dede5ce8b",
+  "seconds": 3.64725,
+  "model": "gemini-3.8-live",
+  "transcript": "bring your foot back and kneel tall",
+  "ratio": 1
+ },
+ "yoga/en/l06": {
+  "hash": "4d6b4870f6",
+  "seconds": 6.593333,
+  "model": "gemini-3.8-live",
+  "transcript": " If your knee is sore on the floor, slide a folded towel under it.",
+  "ratio": 1
+ },
+ "yoga/en/m01": {
+  "hash": "0e344cdb1f",
+  "seconds": 5.937292,
+  "model": "gemini-3.8-live",
+  "transcript": "Bend your knees, feet on the floor, and open your arms out to the sides.",
+  "ratio": 1
+ },
+ "yoga/en/m02": {
+  "hash": "618e74e180",
+  "seconds": 6.993625,
+  "model": "gemini-3.8-live",
+  "transcript": "As you breathe out, let both knees fall to the right. Keep your shoulders on the floor.",
+  "ratio": 1
+ },
+ "yoga/en/m03": {
+  "hash": "faa3a64d3c",
+  "seconds": 6.160167,
+  "model": "gemini-3.8-live",
+  "transcript": "As you breathe in, bring your knees back to the center.",
+  "ratio": 1
+ },
+ "yoga/en/m04": {
+  "hash": "4026c82f31",
+  "seconds": 5.665958,
+  "model": "gemini-3.8-live",
+  "transcript": " Now the other side. Let both knees fall gently to the left.",
+  "ratio": 1
+ },
+ "yoga/en/e01": {
+  "hash": "ea1cfb9dca",
+  "seconds": 5.063833,
+  "model": "gemini-3.8-live",
+  "transcript": "Stay here for a while and watch the sky.",
+  "ratio": 1
+ },
+ "yoga/en/e02": {
+  "hash": "c208b153b3",
+  "seconds": 4.297958,
+  "model": "gemini-3.8-live",
+  "transcript": "Finally, sit comfortably and bring your palms together.",
+  "ratio": 1
  }
 }
