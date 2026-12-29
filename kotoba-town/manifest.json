@@ -18605,8 +18605,8 @@
    "voice": "Achernar",
    "text": "もういっしゅう、しましょう。今度は、もっとゆっくり、呼吸に合わせて。",
    "displayText": "もう一周しましょう。今度は、もっとゆっくり、呼吸に合わせて。",
-   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
-   "hash": "edf78506e6"
+   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。とくにこの行は、いつもより低めの声で、息をまぜて、ささやくように落ち着いて。",
+   "hash": "f356924b82"
   },
   {
    "id": "yoga/ja/k1",
@@ -18668,8 +18668,8 @@
    "voice": "Achernar",
    "text": "ランジのポーズです。ひざだちから、右足を大きく前へ出します。",
    "displayText": "ランジのポーズです。ひざ立ちから、右足を大きく前へ出します。",
-   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
-   "hash": "97609107c7"
+   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。とくにこの行は、いつもより低めの声で、息をまぜて、ささやくように落ち着いて。",
+   "hash": "03d7cc77c9"
   },
   {
    "id": "yoga/ja/l02",
@@ -18686,8 +18686,8 @@
    "voice": "Achernar",
    "text": "反対です。左足を、大きく前へ出します。",
    "displayText": "反対です。左足を、大きく前へ出します。",
-   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
-   "hash": "c249612a41"
+   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。とくにこの行は、いつもより低めの声で、息をまぜて、ささやくように落ち着いて。",
+   "hash": "6c5bafcb14"
   },
   {
    "id": "yoga/ja/l04",
@@ -18704,8 +18704,8 @@
    "voice": "Achernar",
    "text": "足をもどして、ひざだちになります。",
    "displayText": "足をもどして、ひざ立ちになります。",
-   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
-   "hash": "a0121b7cb2"
+   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。とくにこの行は、いつもより低めの声で、息をまぜて、ささやくように落ち着いて。",
+   "hash": "0b8bcb9fcc"
   },
   {
    "id": "yoga/ja/l06",
@@ -19683,10 +19683,10 @@
    "id": "yoga/en/t04",
    "who": "haru",
    "voice": "Achernar",
-   "text": "Stretch both legs out in front of you. Your knees can stay bent.",
-   "displayText": "Stretch both legs out in front of you. Your knees can stay bent.",
+   "text": "Stretch both legs forward. Your knees can stay bent.",
+   "displayText": "Stretch both legs forward. Your knees can stay bent.",
    "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
-   "hash": "6e305d84c8"
+   "hash": "65167ea4ec"
   },
   {
    "id": "yoga/en/t05",
@@ -19764,10 +19764,10 @@
    "id": "yoga/en/k6",
    "who": "haru",
    "voice": "Achernar",
-   "text": "Wherever you are right now is enough.",
-   "displayText": "Wherever you are right now is enough.",
+   "text": "Where you are right now is enough.",
+   "displayText": "Where you are right now is enough.",
    "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
-   "hash": "631fe9e626"
+   "hash": "2c55510e69"
   },
   {
    "id": "yoga/en/l01",
@@ -19856,8 +19856,8 @@
    "voice": "Achernar",
    "text": "Now the other side. Let both knees fall gently to the left.",
    "displayText": "Now the other side. Let both knees fall gently to the left.",
-   "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
-   "hash": "4026c82f31"
+   "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.For this line, keep the pitch low and even, almost a whisper.",
+   "hash": "b920db97cb"
   },
   {
    "id": "yoga/en/e01",
