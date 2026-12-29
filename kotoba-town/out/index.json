@@ -16352,11 +16352,11 @@
   "ratio": 1
  },
  "yoga/en/b11": {
-  "hash": "b79e8584ae",
-  "seconds": 14.456375,
+  "hash": "6b5840a749",
+  "seconds": 7.6705,
   "model": "gemini-3.8-live",
-  "transcript": " Lengthen your back, and send your hips behind you. Don't let your head drop.",
-  "ratio": 1
+  "transcript": " Make your back long, and send your hips behind you. Try not to let your head",
+  "ratio": 0.937
  },
  "yoga/en/b12": {
   "hash": "bc6dc3303e",
@@ -16436,11 +16436,11 @@
   "ratio": 1
  },
  "yoga/en/b23": {
-  "hash": "582718d4d2",
-  "seconds": 9.134,
+  "hash": "095f25e35b",
+  "seconds": 8.524542,
   "model": "gemini-3.8-live",
-  "transcript": " Shift onto your left foot, and rest your right heel against your left ankle.",
-  "ratio": 0.884
+  "transcript": "Next is tree pose. Shift onto your left foot, and rest your right heel against your left ankle.",
+  "ratio": 1
  },
  "yoga/en/b24": {
   "hash": "1373460047",
@@ -16506,11 +16506,11 @@
   "ratio": 1
  },
  "yoga/en/c05": {
-  "hash": "ae434e4ef5",
-  "seconds": 7.357208,
-  "model": "gemini-3.1-flash-live-preview",
-  "transcript": "I'll be on the floor just ahead of you. No need to lift her head. No need to lift your head.",
-  "ratio": 0.721
+  "hash": "8f6cd508e3",
+  "seconds": 6.584625,
+  "model": "gemini-3.8-live",
+  "transcript": "I'll be on the floor just ahead of you. You don't need to lift your head.",
+  "ratio": 1
  },
  "yoga/en/c06": {
   "hash": "c646c34861",

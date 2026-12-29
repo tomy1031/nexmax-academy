@@ -810,10 +810,10 @@
   "ratio": 1
  },
  "yoga/en/b11": {
-  "hash": "b79e8584ae",
-  "text": "Lengthen your back, and send your hips behind you. Don't let your head drop.",
-  "heard": "lengthen your back and send your hips behind you. Don't let your head drop. Lengthen your back and send your hips behind you. Don't let your head drop.",
-  "ratio": 0.5
+  "hash": "6b5840a749",
+  "text": "Make your back long, and send your hips behind you. Try not to let your head drop.",
+  "heard": "Make your back long and send your hips behind you. Try not to let your head drop.",
+  "ratio": 1
  },
  "yoga/en/b12": {
   "hash": "bc6dc3303e",
@@ -882,9 +882,9 @@
   "ratio": 1
  },
  "yoga/en/b23": {
-  "hash": "582718d4d2",
-  "text": "Tree Pose. Shift onto your left foot, and rest your right heel against your left ankle.",
-  "heard": "tree pose. Shift onto your left foot and rest your right heel against your left ankle.",
+  "hash": "095f25e35b",
+  "text": "Next is Tree Pose. Shift onto your left foot, and rest your right heel against your left ankle.",
+  "heard": "Next is tree pose. Shift onto your left foot and rest your right heel against your left ankle.",
   "ratio": 1
  },
  "yoga/en/b24": {
@@ -942,10 +942,10 @@
   "ratio": 1
  },
  "yoga/en/c05": {
-  "hash": "ae434e4ef5",
-  "text": "I'll be on the floor, just ahead of you. No need to lift your head.",
-  "heard": "I'll be on the floor just ahead of you. No need to lift your head. No need to lift your head.",
-  "ratio": 0.71
+  "hash": "8f6cd508e3",
+  "text": "I'll be on the floor, just ahead of you. You don't need to lift your head.",
+  "heard": "I'll be on the floor just ahead of you. You don't need to lift your head",
+  "ratio": 1
  },
  "yoga/en/c06": {
   "hash": "c646c34861",
