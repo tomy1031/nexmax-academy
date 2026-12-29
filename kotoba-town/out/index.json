@@ -18758,5 +18758,299 @@
   "model": "gemini-3.8-live",
   "transcript": "the bridge Bend your knees with your arms by your sides.",
   "ratio": 1
+ },
+ "yoga/en/p11": {
+  "hash": "8d39bde11b",
+  "seconds": 6.379083,
+  "model": "gemini-3.8-live",
+  "transcript": "Breathe out, peel your spine off the floor from the bottom and lift your hips.",
+  "ratio": 1
+ },
+ "yoga/en/p12": {
+  "hash": "8359ad1789",
+  "seconds": 8.706208,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Breathe in, and stay. Breathe out, and roll your spine back down from the top.",
+  "ratio": 1
+ },
+ "yoga/en/p20": {
+  "hash": "c8319a93a3",
+  "seconds": 4.625542,
+  "model": "gemini-3.8-live",
+  "transcript": "The chest lift. Clasp your hands behind your head.",
+  "ratio": 1
+ },
+ "yoga/en/p21": {
+  "hash": "2286d66e46",
+  "seconds": 8.246792,
+  "model": "gemini-3.8-live",
+  "transcript": "breathe out and lift your head and shoulders a little looking toward your belly.",
+  "ratio": 1
+ },
+ "yoga/en/p22": {
+  "hash": "d3eff9bb22",
+  "seconds": 6.676958,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Breathe in and slowly lower. Let your hands carry the weight of your head.",
+  "ratio": 1
+ },
+ "yoga/en/p30": {
+  "hash": "f46b899075",
+  "seconds": 4.252667,
+  "model": "gemini-3.8-live",
+  "transcript": "The 100. Lift both legs with your knees bent.",
+  "ratio": 0.821
+ },
+ "yoga/en/p31": {
+  "hash": "d475fba061",
+  "seconds": 7.119125,
+  "model": "gemini-3.8-live",
+  "transcript": " Lift your head a little, and pump your arms up and down, nice and small.",
+  "ratio": 1
+ },
+ "yoga/en/p32": {
+  "hash": "ff574849b9",
+  "seconds": 5.399792,
+  "model": "gemini-3.8-live",
+  "transcript": "Breathe in for five and out for five.",
+  "ratio": 1
+ },
+ "yoga/en/p33": {
+  "hash": "5a5eb19f09",
+  "seconds": 3.795,
+  "model": "gemini-3.8-live",
+  "transcript": "If your neck gets tired, keep your head on the floor.",
+  "ratio": 1
+ },
+ "yoga/en/p34": {
+  "hash": "e9268e1a49",
+  "seconds": 3.776792,
+  "model": "gemini-3.8-live",
+  "transcript": "Lower your feet and take a rest.",
+  "ratio": 1
+ },
+ "yoga/en/p40": {
+  "hash": "0304104e7b",
+  "seconds": 6.494542,
+  "model": "gemini-3.8-live",
+  "transcript": "the single leg stretch. Lift both legs with your knees bent.",
+  "ratio": 1
+ },
+ "yoga/en/p41": {
+  "hash": "78790127af",
+  "seconds": 8.242583,
+  "model": "gemini-3.8-live",
+  "transcript": "Breathe out, hold your right knee and stretch your left leg far away.",
+  "ratio": 1
+ },
+ "yoga/en/p42": {
+  "hash": "8888e6eacb",
+  "seconds": 6.04275,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "breathe in to switch and breathe out as you stretch the other leg.",
+  "ratio": 1
+ },
+ "yoga/en/p50": {
+  "hash": "d8bf21cd3f",
+  "seconds": 6.411917,
+  "model": "gemini-3.8-live",
+  "transcript": "Draw circles in the air. Stretch your right leg up to the ceiling.",
+  "ratio": 1
+ },
+ "yoga/en/p51": {
+  "hash": "14a5710b8a",
+  "seconds": 6.133208,
+  "model": "gemini-3.8-live",
+  "transcript": "keep your hips still and slowly draw small circles.",
+  "ratio": 1
+ },
+ "yoga/en/p52": {
+  "hash": "ae08c75442",
+  "seconds": 4.537958,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Now the other side. Stretch your left leg up to the ceiling.",
+  "ratio": 1
+ },
+ "yoga/en/p60": {
+  "hash": "bfe2e074ca",
+  "seconds": 4.489958,
+  "model": "gemini-3.8-live",
+  "transcript": "Sit with your knees bent, and reach both arms forward.",
+  "ratio": 1
+ },
+ "yoga/en/p61": {
+  "hash": "7d194760ac",
+  "seconds": 6.040417,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Breathe out, round your back, and lean back only as far as you can.",
+  "ratio": 1
+ },
+ "yoga/en/p62": {
+  "hash": "75f4eeafa8",
+  "seconds": 6.698542,
+  "model": "gemini-3.8-live",
+  "transcript": "Breathe in and stay. Breathe out and come back up.",
+  "ratio": 1
+ },
+ "yoga/en/p70": {
+  "hash": "5e12037d15",
+  "seconds": 6.940042,
+  "model": "gemini-3.8-live",
+  "transcript": " and open your arms wide. Keep your spine long.",
+  "ratio": 0.783
+ },
+ "yoga/en/p71": {
+  "hash": "e53f470b52",
+  "seconds": 6.535542,
+  "model": "gemini-3.8-live",
+  "transcript": " Breathe out, and turn to the right, from your chest.",
+  "ratio": 1
+ },
+ "yoga/en/p72": {
+  "hash": "e1148e7b9d",
+  "seconds": 5.7445,
+  "model": "gemini-3.8-live",
+  "transcript": "breathe in to the center. Next to the left.",
+  "ratio": 1
+ },
+ "yoga/en/p80": {
+  "hash": "d50d12e97e",
+  "seconds": 5.4575,
+  "model": "gemini-3.8-live",
+  "transcript": "Lie on your right side with your head resting on your long arm.",
+  "ratio": 1
+ },
+ "yoga/en/p81": {
+  "hash": "51f6e808f8",
+  "seconds": 4.163917,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "breathe out and slowly lift your top leg.",
+  "ratio": 1
+ },
+ "yoga/en/p82": {
+  "hash": "733c1c465b",
+  "seconds": 8.525833,
+  "model": "gemini-3.8-live",
+  "transcript": "Breathe in and slowly lower it. Keep your body in one long line.",
+  "ratio": 1
+ },
+ "yoga/en/p84": {
+  "hash": "7e10f3a8b6",
+  "seconds": 3.923292,
+  "model": "gemini-3.8-live",
+  "transcript": "roll onto your back and turn to the other side.",
+  "ratio": 1
+ },
+ "yoga/en/p85": {
+  "hash": "9268d12c3a",
+  "seconds": 2.26575,
+  "model": "gemini-3.8-live",
+  "transcript": "Lie on your left side.",
+  "ratio": 1
+ },
+ "yoga/en/p91": {
+  "hash": "553cf2e72c",
+  "seconds": 8.497958,
+  "model": "gemini-3.8-live",
+  "transcript": "Breathe out. Reach your right hand forward and your left leg back. Nice and long.",
+  "ratio": 1
+ },
+ "yoga/en/p92": {
+  "hash": "14f732beac",
+  "seconds": 8.543917,
+  "model": "gemini-3.8-live",
+  "transcript": "breathe in and return. Next, your left hand and right leg.",
+  "ratio": 1
+ },
+ "yoga/en/p93": {
+  "hash": "466fd5d8e7",
+  "seconds": 5.18175,
+  "model": "gemini-3.8-live",
+  "transcript": "Keep your lower back from sagging by lifting your belly lightly.",
+  "ratio": 1
+ },
+ "yoga/en/pa0": {
+  "hash": "7f6dabc7aa",
+  "seconds": 7.658958,
+  "model": "gemini-3.8-live",
+  "transcript": " Make one straight line, from your head to your knees.",
+  "ratio": 0.75
+ },
+ "yoga/en/pa1": {
+  "hash": "d8a6310470",
+  "seconds": 6.87925,
+  "model": "gemini-3.8-live",
+  "transcript": "Stay here and keep breathing. Rest whenever you need to.",
+  "ratio": 1
+ },
+ "yoga/en/pa2": {
+  "hash": "d4f1192a21",
+  "seconds": 3.977083,
+  "model": "gemini-3.8-live",
+  "transcript": " Come back to your hands and knees.",
+  "ratio": 1
+ },
+ "yoga/en/pb0": {
+  "hash": "fd1753c79a",
+  "seconds": 6.249875,
+  "model": "gemini-3.8-live",
+  "transcript": " Bend your elbows, and slowly lie down on your belly.",
+  "ratio": 1
+ },
+ "yoga/en/pb1": {
+  "hash": "3abf23f579",
+  "seconds": 3.399167,
+  "model": "gemini-3.8-live",
+  "transcript": "Place your hands beside your chest.",
+  "ratio": 1
+ },
+ "yoga/en/pb2": {
+  "hash": "a10f8e907d",
+  "seconds": 6.8675,
+  "model": "gemini-3.8-live",
+  "transcript": " Breathe in, and lift your chest, just a little, reaching forward.",
+  "ratio": 1
+ },
+ "yoga/en/pb3": {
+  "hash": "07d12d6ff2",
+  "seconds": 6.481958,
+  "model": "gemini-3.8-live",
+  "transcript": "breathe out and slowly lower. Go easy on your lower back.",
+  "ratio": 1
+ },
+ "yoga/en/pc0": {
+  "hash": "03276265dc",
+  "seconds": 5.229792,
+  "model": "gemini-3.8-live",
+  "transcript": "Stay on your belly and stretch both arms forward.",
+  "ratio": 1
+ },
+ "yoga/en/pc1": {
+  "hash": "8f5644111e",
+  "seconds": 7.059583,
+  "model": "gemini-3.8-live",
+  "transcript": "breathe out and float your right hand and left leg just a little.",
+  "ratio": 1
+ },
+ "yoga/en/pc2": {
+  "hash": "57c9e26bb3",
+  "seconds": 9.183667,
+  "model": "gemini-3.8-live",
+  "transcript": " Breathe in, and lower. Next, the other side. Think long, not high.",
+  "ratio": 1
+ },
+ "yoga/en/pd0": {
+  "hash": "9bdd7d4a68",
+  "seconds": 5.596417,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Press the floor and sit your hips back to your heels. Let's rest.",
+  "ratio": 1
+ },
+ "yoga/en/pd1": {
+  "hash": "b877e40d37",
+  "seconds": 3.309917,
+  "model": "gemini-3.8-live",
+  "transcript": "Send a slow breath into your back.",
+  "ratio": 1
  }
 }
