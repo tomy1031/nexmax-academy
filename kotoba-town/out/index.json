@@ -15498,11 +15498,11 @@
   "ratio": 0.9
  },
  "yoga/ja/a01": {
-  "hash": "f33539801e",
-  "seconds": 8.995417,
+  "hash": "7f451f3388",
+  "seconds": 8.190958,
   "model": "gemini-3.8-live",
-  "transcript": "こんにちは。 はる です。 今日 は 座っ た まま 首 と 肩 を ほぐし て いき ましょう。",
-  "ratio": 0.875
+  "transcript": "こんにちは。ハルです。今日はすわったまま、首と肩をほぐしていきましょう。",
+  "ratio": 1
  },
  "yoga/ja/a02": {
   "hash": "045e9ab6f3",
@@ -15603,18 +15603,18 @@
   "ratio": 0.852
  },
  "yoga/ja/a17": {
-  "hash": "1a8b715b45",
-  "seconds": 6.524583,
+  "hash": "3c7b1c9af9",
+  "seconds": 5.850833,
   "model": "gemini-3.8-live",
   "transcript": "反対 です 。 右手 を 左 の 膝 に 左手 は 後ろ へ 。",
   "ratio": 0.789
  },
  "yoga/ja/a18": {
-  "hash": "074a77e127",
-  "seconds": 5.897708,
+  "hash": "3cf43ca0f2",
+  "seconds": 7.523417,
   "model": "gemini-3.8-live",
-  "transcript": "吐き ながら 左 の 後ろ を 見 ます 。 無理 に ねじら なく て 大丈夫 。",
-  "ratio": 0.846
+  "transcript": " 吐きながら、 左のうしろを見ます。 むりに、ねじらなくて大丈夫。",
+  "ratio": 1
  },
  "yoga/ja/a19": {
   "hash": "e9554b71f0",
@@ -15645,10 +15645,10 @@
   "ratio": 1
  },
  "yoga/ja/b02": {
-  "hash": "8e7fda5c88",
-  "seconds": 4.587542,
+  "hash": "30b39674c5",
+  "seconds": 4.433792,
   "model": "gemini-3.8-live",
-  "transcript": "足を腰の幅に開いて、まっすぐ立ちます。",
+  "transcript": "足 を 腰 の 幅 に 開い て まっすぐ 立ち ます 。",
   "ratio": 0.889
  },
  "yoga/ja/b03": {
@@ -15729,10 +15729,10 @@
   "ratio": 1
  },
  "yoga/ja/b14": {
-  "hash": "05b2d77efb",
-  "seconds": 4.247083,
+  "hash": "6e53b6c73c",
+  "seconds": 4.646958,
   "model": "gemini-3.8-live",
-  "transcript": "椅子のポーズ です 。 見え ない 椅子 に 座る よう に 。",
+  "transcript": "椅子のポーズ です 。 見え ない 椅子 に 座る よう に",
   "ratio": 0.7
  },
  "yoga/ja/b15": {
@@ -15932,11 +15932,11 @@
   "ratio": 0.9
  },
  "yoga/ja/c15": {
-  "hash": "695e8ceded",
-  "seconds": 6.843292,
+  "hash": "130ebb7ec9",
+  "seconds": 8.420583,
   "model": "gemini-3.8-live",
-  "transcript": "ゆっくり 起き て 仰向け に 寝 ます 。 頭 の 下 に 枕 か タオル を 置い て ください 。",
-  "ratio": 0.824
+  "transcript": "あおむけに寝ます。頭の下に、まくらかタオルを置いてください。",
+  "ratio": 0.794
  },
  "yoga/ja/c16": {
   "hash": "2e2ed13f78",
@@ -16310,8 +16310,8 @@
   "ratio": 1
  },
  "yoga/en/b05": {
-  "hash": "a0d57d6de5",
-  "seconds": 5.0105,
+  "hash": "73f374d5d1",
+  "seconds": 3.855667,
   "model": "gemini-3.8-live",
   "transcript": "As you breathe out, float them back down.",
   "ratio": 1
