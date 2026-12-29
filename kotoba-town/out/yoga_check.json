@@ -1170,10 +1170,10 @@
   "ratio": 0.8
  },
  "yoga/ja/t07": {
-  "hash": "edf78506e6",
+  "hash": "f356924b82",
   "text": "もういっしゅう、しましょう。今度は、もっとゆっくり、呼吸に合わせて。",
-  "heard": "もう 1 周 し ましょう 。 今度 は もっと ゆっくり 呼吸 に 合わせ て 。",
-  "ratio": 0.828
+  "heard": "も 一 首 し ま し ょ う こ ん ど は も っ と ゆ っ く り 呼 吸 に 合 わ せ て",
+  "ratio": 0.724
  },
  "yoga/ja/k1": {
   "hash": "3df0d918d8",
@@ -1212,10 +1212,10 @@
   "ratio": 0.611
  },
  "yoga/ja/l01": {
-  "hash": "97609107c7",
+  "hash": "03d7cc77c9",
   "text": "ランジのポーズです。ひざだちから、右足を大きく前へ出します。",
-  "heard": "ダンジ の ポーズ です 。 膝立ち から 右足 を 大きく 前 へ 出し ます 。",
-  "ratio": 0.846
+  "heard": "ランジ の ポーズ です 。 膝立ち から 右足 を 大きく 前 へ 出し ます 。",
+  "ratio": 0.885
  },
  "yoga/ja/l02": {
   "hash": "1301296844",
@@ -1224,7 +1224,7 @@
   "ratio": 0.9
  },
  "yoga/ja/l03": {
-  "hash": "c249612a41",
+  "hash": "6c5bafcb14",
   "text": "反対です。左足を、大きく前へ出します。",
   "heard": "反対 です 。 左足 を 大きく 前 へ 出し ます 。",
   "ratio": 1
@@ -1236,7 +1236,7 @@
   "ratio": 0.895
  },
  "yoga/ja/l05": {
-  "hash": "a0121b7cb2",
+  "hash": "0b8bcb9fcc",
   "text": "足をもどして、ひざだちになります。",
   "heard": "足 を 戻し て 膝立ち に なり ます 。",
   "ratio": 0.667
@@ -1338,10 +1338,10 @@
   "ratio": 1
  },
  "yoga/en/t04": {
-  "hash": "6e305d84c8",
-  "text": "Stretch both legs out in front of you. Your knees can stay bent.",
-  "heard": "Stretch both legs out in front of you. Your knees can stay bent. Stretch both legs out in front of you. Your knees can stay bent.",
-  "ratio": 0.5
+  "hash": "65167ea4ec",
+  "text": "Stretch both legs forward. Your knees can stay bent.",
+  "heard": "Stretch both legs forward, your knees can stay bent.",
+  "ratio": 1
  },
  "yoga/en/t05": {
   "hash": "2e5e7e2d6a",
@@ -1392,10 +1392,10 @@
   "ratio": 1
  },
  "yoga/en/k6": {
-  "hash": "631fe9e626",
-  "text": "Wherever you are right now is enough.",
-  "heard": "wherever you are right now is enough. Wherever you are right now is enough.",
-  "ratio": 0.5
+  "hash": "2c55510e69",
+  "text": "Where you are right now is enough.",
+  "heard": "Where you are right now is enough.",
+  "ratio": 1
  },
  "yoga/en/l01": {
   "hash": "e62ef699b3",
@@ -1452,9 +1452,9 @@
   "ratio": 1
  },
  "yoga/en/m04": {
-  "hash": "4026c82f31",
+  "hash": "b920db97cb",
   "text": "Now the other side. Let both knees fall gently to the left.",
-  "heard": "Now the other side, let both knees fall gently to the left.",
+  "heard": "Now, the other side. Let both knees fall gently to the left.",
   "ratio": 1
  },
  "yoga/en/e01": {

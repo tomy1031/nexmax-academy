@@ -16772,8 +16772,8 @@
   "ratio": 0.8
  },
  "yoga/ja/t07": {
-  "hash": "edf78506e6",
-  "seconds": 6.412375,
+  "hash": "f356924b82",
+  "seconds": 6.106292,
   "model": "gemini-3.8-live",
   "transcript": "もういっしゅう、しましょう。今度は、もっとゆっくり、呼吸に合わせて。",
   "ratio": 1
@@ -16821,11 +16821,11 @@
   "ratio": 1
  },
  "yoga/ja/l01": {
-  "hash": "97609107c7",
-  "seconds": 6.487208,
+  "hash": "03d7cc77c9",
+  "seconds": 6.5605,
   "model": "gemini-3.8-live",
-  "transcript": "ランジのポーズです。ひざだちから、右足を大きく前へ出します。",
-  "ratio": 1
+  "transcript": "ランジ の ポーズ です 。 膝立ち から 右足 を 大きく 前 へ 出し ます 。",
+  "ratio": 0.885
  },
  "yoga/ja/l02": {
   "hash": "1301296844",
@@ -16835,10 +16835,10 @@
   "ratio": 0.9
  },
  "yoga/ja/l03": {
-  "hash": "c249612a41",
-  "seconds": 4.288958,
+  "hash": "6c5bafcb14",
+  "seconds": 4.691042,
   "model": "gemini-3.8-live",
-  "transcript": "反対 です 。 左足 を 大きく 前 へ 出し ます 。",
+  "transcript": "反対 です 左足 を 大きく 前 へ 出し ます",
   "ratio": 1
  },
  "yoga/ja/l04": {
@@ -16849,10 +16849,10 @@
   "ratio": 1
  },
  "yoga/ja/l05": {
-  "hash": "a0121b7cb2",
-  "seconds": 3.25325,
+  "hash": "0b8bcb9fcc",
+  "seconds": 3.244625,
   "model": "gemini-3.8-live",
-  "transcript": "足を戻して膝立ちになります。",
+  "transcript": "足を戻して膝立ち に なり ます 。",
   "ratio": 0.667
  },
  "yoga/ja/l06": {
@@ -16968,10 +16968,10 @@
   "ratio": 1
  },
  "yoga/en/t04": {
-  "hash": "6e305d84c8",
-  "seconds": 10.346625,
+  "hash": "65167ea4ec",
+  "seconds": 4.142375,
   "model": "gemini-3.8-live",
-  "transcript": " Stretch both legs out in front of you. Your knees can stay bent.",
+  "transcript": " Stretch both legs forward. Your knees can stay bent.",
   "ratio": 1
  },
  "yoga/en/t05": {
@@ -17031,10 +17031,10 @@
   "ratio": 1
  },
  "yoga/en/k6": {
-  "hash": "631fe9e626",
-  "seconds": 7.880667,
+  "hash": "2c55510e69",
+  "seconds": 3.18275,
   "model": "gemini-3.8-live",
-  "transcript": " Wherever you are right now is enough.",
+  "transcript": "where you are right now is enough.",
   "ratio": 1
  },
  "yoga/en/l01": {
@@ -17101,10 +17101,10 @@
   "ratio": 1
  },
  "yoga/en/m04": {
-  "hash": "4026c82f31",
-  "seconds": 5.665958,
+  "hash": "b920db97cb",
+  "seconds": 6.626792,
   "model": "gemini-3.8-live",
-  "transcript": " Now the other side. Let both knees fall gently to the left.",
+  "transcript": "Now, the other side. Let both knees fall gently to the left.",
   "ratio": 1
  },
  "yoga/en/e01": {
