@@ -17874,10 +17874,10 @@
    "id": "yoga/ja/a11",
    "who": "haru",
    "voice": "Achernar",
-   "text": "体の横を伸ばします。左手をおしりの横に置いて、右手を上へ。",
-   "displayText": "体の横を伸ばします。左手をおしりの横に置いて、右手を上へ。",
+   "text": "体の横を伸ばします。左手をおしりの横に置いて、右手を、上へ伸ばします。",
+   "displayText": "体の横を伸ばします。左手をおしりの横に置いて、右手を、上へ伸ばします。",
    "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
-   "hash": "8079ef0753"
+   "hash": "f72ef8d452"
   },
   {
    "id": "yoga/ja/a12",
@@ -18261,10 +18261,10 @@
    "id": "yoga/ja/c05",
    "who": "haru",
    "voice": "Achernar",
-   "text": "顔の先の床に、わたしがいます。顔を上げなくて、大丈夫。",
-   "displayText": "顔の先の床に、わたしがいます。顔を上げなくて、大丈夫。",
+   "text": "顔の先の床に、わたしがいます。顔は、上げなくて大丈夫ですよ。",
+   "displayText": "顔の先の床に、わたしがいます。顔は、上げなくて大丈夫ですよ。",
    "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
-   "hash": "edc4d44806"
+   "hash": "6b27d74f71"
   },
   {
    "id": "yoga/ja/c06",
@@ -18477,10 +18477,10 @@
    "id": "yoga/ja/d04",
    "who": "haru",
    "voice": "Achernar",
-   "text": "ほかのことを考えても、大丈夫。気づいたら、呼吸に戻ります。",
-   "displayText": "ほかのことを考えても、大丈夫。気づいたら、呼吸に戻ります。",
+   "text": "ほかのことを考えても、大丈夫。気づいたら、また呼吸に戻りましょう。",
+   "displayText": "ほかのことを考えても、大丈夫。気づいたら、また呼吸に戻りましょう。",
    "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
-   "hash": "3862a83287"
+   "hash": "59ae538f4f"
   },
   {
    "id": "yoga/ja/d05",
@@ -18585,10 +18585,10 @@
    "id": "yoga/en/center",
    "who": "haru",
    "voice": "Achernar",
-   "text": "And slowly, come back to the center.",
-   "displayText": "And slowly, come back to the center.",
+   "text": "Now, slowly return to the center.",
+   "displayText": "Now, slowly return to the center.",
    "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
-   "hash": "9dd3548a4a"
+   "hash": "0cd05817f7"
   },
   {
    "id": "yoga/en/good",
@@ -18738,10 +18738,10 @@
    "id": "yoga/en/a15",
    "who": "haru",
    "voice": "Achernar",
-   "text": "Now, a gentle twist. Left hand on your right knee. Right hand behind you.",
-   "displayText": "Now, a gentle twist. Left hand on your right knee. Right hand behind you.",
+   "text": "Now, a gentle twist. Rest your left hand on your right knee, and place your right hand behind you.",
+   "displayText": "Now, a gentle twist. Rest your left hand on your right knee, and place your right hand behind you.",
    "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
-   "hash": "a1f9c35cd6"
+   "hash": "e6c2d3f0f5"
   },
   {
    "id": "yoga/en/a16",
@@ -19008,10 +19008,10 @@
    "id": "yoga/en/b24",
    "who": "haru",
    "voice": "Achernar",
-   "text": "You can keep your toes on the floor. And it is fine to wobble.",
-   "displayText": "You can keep your toes on the floor. And it is fine to wobble.",
+   "text": "You can keep your toes on the floor, and it is fine to wobble.",
+   "displayText": "You can keep your toes on the floor, and it is fine to wobble.",
    "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
-   "hash": "1373460047"
+   "hash": "2c60ffeb05"
   },
   {
    "id": "yoga/en/b25",
