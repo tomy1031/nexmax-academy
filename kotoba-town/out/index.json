@@ -19110,10 +19110,10 @@
   "ratio": 1
  },
  "yoga/en/z03": {
-  "hash": "0b164b6f2c",
-  "seconds": 9.579042,
-  "model": "gemini-3.8-live",
-  "transcript": " You can close your eyes, or keep watching the stars.",
+  "hash": "777c5458e5",
+  "seconds": 6.420167,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "You can close your eyes, or keep watching the stars.",
   "ratio": 1
  },
  "yoga/en/z10": {
@@ -19390,17 +19390,17 @@
   "ratio": 1
  },
  "yoga/en/z91": {
-  "hash": "0d9fd31629",
-  "seconds": 10.825958,
+  "hash": "88ec7482fe",
+  "seconds": 5.235375,
   "model": "gemini-3.8-live",
   "transcript": " Take a big breath in, and a long breath out.",
   "ratio": 1
  },
  "yoga/en/z92": {
-  "hash": "e3cf4f9cfc",
-  "seconds": 7.28975,
-  "model": "gemini-3.8-live",
-  "transcript": " Please take this quiet home with you.",
+  "hash": "521d2ca1f2",
+  "seconds": 3.643833,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Please take this quiet home with you.",
   "ratio": 1
  },
  "yoga/en/z93": {
@@ -19639,6 +19639,153 @@
   "seconds": 10.727667,
   "model": "gemini-2.5-flash-native-audio-preview-12-2025",
   "transcript": "Breathe in, left hand up beside your ear, right hand in front of your chest.",
+  "ratio": 1
+ },
+ "yoga/en/x52": {
+  "hash": "7a42c9fecb",
+  "seconds": 9.459125,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Breathe out, and step your right foot forward. Your right hand brushes past your knee, and your left palm pushes ahead.",
+  "ratio": 1
+ },
+ "yoga/en/x53": {
+  "hash": "6eb6f558a5",
+  "seconds": 5.4575,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Breathe in and step back. Next, the other side.",
+  "ratio": 1
+ },
+ "yoga/en/x60": {
+  "hash": "66e9d6431a",
+  "seconds": 6.278042,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "Rolling the Your feet stay where they are.",
+  "ratio": 0.895
+ },
+ "yoga/en/x61": {
+  "hash": "dbe124c605",
+  "seconds": 9.30775,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Breathe in, and open your right arm behind you, left arm in front. Both palms face the sky.",
+  "ratio": 1
+ },
+ "yoga/en/x62": {
+  "hash": "b3e2912d77",
+  "seconds": 10.814792,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "Breathe out, right hand past your ear and forward, while your left hand draws back to your waist.",
+  "ratio": 1
+ },
+ "yoga/en/x63": {
+  "hash": "f40637ca91",
+  "seconds": 4.184,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Next, the left arm opens behind you.",
+  "ratio": 1
+ },
+ "yoga/en/x70": {
+  "hash": "f3dec31dbd",
+  "seconds": 5.342333,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Grasp the Bird's Tail. Four movements, flowing into one.",
+  "ratio": 1
+ },
+ "yoga/en/x71": {
+  "hash": "66f6a4625b",
+  "seconds": 14.395125,
+  "model": "gemini-3.8-live",
+  "transcript": " Step your right foot forward. Breathe out, and round your right arm out in front of you.",
+  "ratio": 1
+ },
+ "yoga/en/x72": {
+  "hash": "cb19ca3704",
+  "seconds": 9.449,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "Breathe in, sit back onto your back foot, and draw both hands toward you.",
+  "ratio": 1
+ },
+ "yoga/en/x73": {
+  "hash": "36851cb58c",
+  "seconds": 7.687042,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "Breathe out, rest your left hand on your right wrist, and press forward.",
+  "ratio": 1
+ },
+ "yoga/en/x74": {
+  "hash": "5f00067fc7",
+  "seconds": 7.808042,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "Breathe in, and sit back once more, both hands in front of your chest.",
+  "ratio": 1
+ },
+ "yoga/en/x75": {
+  "hash": "b482548a6e",
+  "seconds": 8.30075,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "Breathe out, and slowly push forward with both palms.",
+  "ratio": 1
+ },
+ "yoga/en/y00": {
+  "hash": "4577bdc358",
+  "seconds": 9.977625,
+  "model": "gemini-3.8-live",
+  "transcript": " Hello, I'm Haru. Today, let's flow through it all, without stopping. Just follow along.",
+  "ratio": 1
+ },
+ "yoga/en/y01": {
+  "hash": "372f664cc3",
+  "seconds": 1.073833,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "The opening.",
+  "ratio": 1
+ },
+ "yoga/en/y02": {
+  "hash": "cec00493e1",
+  "seconds": 3.007292,
+  "model": "gemini-3.8-live",
+  "transcript": "\nWild Horse's Mane.",
+  "ratio": 1
+ },
+ "yoga/en/y03": {
+  "hash": "c9bfee58a8",
+  "seconds": 1.47925,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "White Crane.",
+  "ratio": 1
+ },
+ "yoga/en/y04": {
+  "hash": "d06a21b91b",
+  "seconds": 3.498833,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Brush the knee, and push.",
+  "ratio": 1
+ },
+ "yoga/en/y05": {
+  "hash": "719e79686a",
+  "seconds": 2.056958,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Roll the arms.",
+  "ratio": 1
+ },
+ "yoga/en/y06": {
+  "hash": "067e4d7022",
+  "seconds": 2.036833,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Grasp the Bird's Tail.",
+  "ratio": 1
+ },
+ "yoga/en/y07": {
+  "hash": "9b136c7094",
+  "seconds": 1.648125,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Cloud Hands.",
+  "ratio": 1
+ },
+ "yoga/en/y08": {
+  "hash": "669d53dc46",
+  "seconds": 5.2075,
+  "model": "gemini-3.8-live",
+  "transcript": " If you fall behind, that is all right. Just rejoin the flow.",
   "ratio": 1
  }
 }
