@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-25T18:42:53.643Z",
- "count": 2708,
+ "count": 2744,
  "lines": [
   {
    "id": "l01a/n1_0",
@@ -18813,7 +18813,7 @@
    "text": "足を肩のはばに開いて立ちます。ひざは、少しゆるめて。",
    "displayText": "足を肩の幅に開いて立ちます。ひざは、少しゆるめて。",
    "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
-   "hash": "7d9f17284d"
+   "hash": "539070d553"
   },
   {
    "id": "yoga/ja/q04",
@@ -18930,7 +18930,7 @@
    "text": "吸って、まんなかへ。つぎは、左です。",
    "displayText": "吸って、まんなかへ。つぎは、左です。",
    "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
-   "hash": "3b07539a3f"
+   "hash": "d997a92b56"
   },
   {
    "id": "yoga/ja/q30",
@@ -19037,8 +19037,8 @@
    "voice": "Achernar",
    "text": "むっつめ。背中から足まで、手でなでおろします。",
    "displayText": "六つめ。背中から足まで、手でなでおろします。",
-   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
-   "hash": "7e41327a10"
+   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。とくにこの行は、いつもより低めの声で、息をまぜて、ささやくように落ち着いて。",
+   "hash": "b057f61d9c"
   },
   {
    "id": "yoga/ja/q61",
@@ -19110,7 +19110,7 @@
    "text": "吸いながら、かかとを上げて、背のびをします。",
    "displayText": "吸いながら、かかとを上げて、背のびをします。",
    "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
-   "hash": "7a7be07130"
+   "hash": "3b5d0500ae"
   },
   {
    "id": "yoga/ja/q82",
@@ -19128,7 +19128,7 @@
    "text": "両手を、おなかの下のほうに重ねます。",
    "displayText": "両手を、おなかの下のほうに重ねます。",
    "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
-   "hash": "72de5fb8bc"
+   "hash": "a8e3926339"
   },
   {
    "id": "yoga/ja/q91",
@@ -19191,7 +19191,16 @@
    "text": "ひざをゆるめて、らくに、らくに。",
    "displayText": "ひざをゆるめて、楽に、楽に。",
    "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
-   "hash": "032e0a53e3"
+   "hash": "a4b526995c"
+  },
+  {
+   "id": "yoga/ja/x00",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "ちくりんへ、ようこそ。ゆっくり流れるように動く、たいきょくけんの時間です。",
+   "displayText": "竹林へ、ようこそ。ゆっくり流れるように動く、太極拳の時間です。",
+   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
+   "hash": "037a6e92e5"
   },
   {
    "id": "yoga/ja/x01",
@@ -19210,6 +19219,33 @@
    "displayText": "水の中を動くように、ゆっくりと。",
    "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
    "hash": "a66ac587ca"
+  },
+  {
+   "id": "yoga/ja/x03",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "ちからを抜いて、まるく、まるく。",
+   "displayText": "力を抜いて、まるく、まるく。",
+   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
+   "hash": "88cb7f8a5a"
+  },
+  {
+   "id": "yoga/ja/x04",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "たけの葉のおとを、聞いてみましょう。",
+   "displayText": "竹の葉の音を、聞いてみましょう。",
+   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
+   "hash": "1ba4a47c25"
+  },
+  {
+   "id": "yoga/ja/x05",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "おやすみしたくなったら、いつでも、ただ立っていて大丈夫です。",
+   "displayText": "お休みしたくなったら、いつでも、ただ立っていて大丈夫です。",
+   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
+   "hash": "ba95d28871"
   },
   {
    "id": "yoga/ja/x10",
@@ -19309,6 +19345,132 @@
    "displayText": "吐きながら、下ろします。つぎは、反対です。",
    "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
    "hash": "c2d7394f0e"
+  },
+  {
+   "id": "yoga/ja/x50",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "ひざの前をはらって、てのひらを押しだす動きです。",
+   "displayText": "ひざの前をはらって、手のひらを押し出す動きです。",
+   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
+   "hash": "fd04021d5e"
+  },
+  {
+   "id": "yoga/ja/x51",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "吸いながら、左手を耳の横へ。右手は、胸の前に。",
+   "displayText": "吸いながら、左手を耳の横へ。右手は、胸の前に。",
+   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
+   "hash": "ac93527382"
+  },
+  {
+   "id": "yoga/ja/x52",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "吐きながら、右足をいっぽ前へ。右手でひざの前をはらい、左のてのひらを、前へ押します。",
+   "displayText": "吐きながら、右足を一歩前へ。右手でひざの前をはらい、左の手のひらを、前へ押します。",
+   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
+   "hash": "46363a90db"
+  },
+  {
+   "id": "yoga/ja/x53",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "吸いながら、足をもどします。つぎは、反対です。",
+   "displayText": "吸いながら、足をもどします。つぎは、反対です。",
+   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
+   "hash": "6c17c6fcae"
+  },
+  {
+   "id": "yoga/ja/x60",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "腕を、うしろから前へ、まわす動きです。足は、そのままで。",
+   "displayText": "腕を、うしろから前へ、まわす動きです。足は、そのままで。",
+   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
+   "hash": "6c53a59f54"
+  },
+  {
+   "id": "yoga/ja/x61",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "吸いながら、右手をうしろへ開きます。左手は前。てのひらは、どちらも空へ。",
+   "displayText": "吸いながら、右手をうしろへ開きます。左手は前。手のひらは、どちらも空へ。",
+   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
+   "hash": "0833991e10"
+  },
+  {
+   "id": "yoga/ja/x62",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "吐きながら、右手を耳の横から、前へ押します。左手は、腰へ引きます。",
+   "displayText": "吐きながら、右手を耳の横から、前へ押します。左手は、腰へ引きます。",
+   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
+   "hash": "81e4096269"
+  },
+  {
+   "id": "yoga/ja/x63",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "つぎは、左手をうしろへ。",
+   "displayText": "つぎは、左手をうしろへ。",
+   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
+   "hash": "9317ad5fe5"
+  },
+  {
+   "id": "yoga/ja/x70",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "とりのおを、なでる動きです。よっつの動きを、つなげます。",
+   "displayText": "鳥の尾を、なでる動きです。四つの動きを、つなげます。",
+   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
+   "hash": "f924a47c9a"
+  },
+  {
+   "id": "yoga/ja/x71",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "右足をいっぽ前へ。吐きながら、まるくした右腕を、前へ出します。",
+   "displayText": "右足を一歩前へ。吐きながら、まるくした右腕を、前へ出します。",
+   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
+   "hash": "224d3a6d24"
+  },
+  {
+   "id": "yoga/ja/x72",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "吸いながら、うしろの足に体重をのせて、両手を引きます。",
+   "displayText": "吸いながら、うしろの足に体重をのせて、両手を引きます。",
+   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
+   "hash": "a470d7464f"
+  },
+  {
+   "id": "yoga/ja/x73",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "吐きながら、左手を右の手首にそえて、前へ押します。",
+   "displayText": "吐きながら、左手を右の手首にそえて、前へ押します。",
+   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
+   "hash": "0450257f29"
+  },
+  {
+   "id": "yoga/ja/x74",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "吸いながら、もういちど、うしろへ。両手を胸の前に。",
+   "displayText": "吸いながら、もう一度、うしろへ。両手を胸の前に。",
+   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
+   "hash": "e32a4dbbb8"
+  },
+  {
+   "id": "yoga/ja/x75",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "吐きながら、両方のてのひらで、ゆっくり前へ押します。",
+   "displayText": "吐きながら、両方の手のひらで、ゆっくり前へ押します。",
+   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
+   "hash": "4dbdb8beef"
   },
   {
    "id": "yoga/ja/x90",
@@ -19434,7 +19596,7 @@
    "text": "頭を持ち上げる動きです。両手を、頭のうしろで組みます。",
    "displayText": "頭を持ち上げる動きです。両手を、頭のうしろで組みます。",
    "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
-   "hash": "289bee5760"
+   "hash": "c75147e539"
   },
   {
    "id": "yoga/ja/p21",
@@ -19586,8 +19748,8 @@
    "voice": "Achernar",
    "text": "すわったまま、両腕を横に広げます。背すじを、長く。",
    "displayText": "すわったまま、両腕を横に広げます。背すじを、長く。",
-   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
-   "hash": "ce7b4af18b"
+   "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。とくにこの行は、いつもより低めの声で、息をまぜて、ささやくように落ち着いて。",
+   "hash": "fec4d16a10"
   },
   {
    "id": "yoga/ja/p71",
@@ -19731,7 +19893,7 @@
    "text": "吸いながら、胸を少しだけ、前へ持ち上げます。",
    "displayText": "吸いながら、胸を少しだけ、前へ持ち上げます。",
    "style": "ヨガの先生ハルとして、大人の女性の、やわらかく澄んだ声で、眠る前に話しかけるように静かに、ゆっくり、おだやかに話してください。",
-   "hash": "ede36a3864"
+   "hash": "a712c0c52d"
   },
   {
    "id": "yoga/ja/pb3",
@@ -21432,7 +21594,7 @@
    "text": "If you wobble, rest a hand on a chair or a wall.",
    "displayText": "If you wobble, rest a hand on a chair or a wall.",
    "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
-   "hash": "6a480018f8"
+   "hash": "2ef84a33f1"
   },
   {
    "id": "yoga/en/q09",
@@ -21756,7 +21918,7 @@
    "text": "Turn your body slowly from side to side. Let your arms simply follow.",
    "displayText": "Turn your body slowly from side to side. Let your arms simply follow.",
    "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
-   "hash": "ee99625b52"
+   "hash": "841c40c837"
   },
   {
    "id": "yoga/en/q97",
@@ -21766,6 +21928,15 @@
    "displayText": "Soft knees, nice and easy.",
    "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
    "hash": "bb8aa10130"
+  },
+  {
+   "id": "yoga/en/x00",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "Welcome to the bamboo grove. This is a time for tai chi, slow and flowing.",
+   "displayText": "Welcome to the bamboo grove. This is a time for tai chi, slow and flowing.",
+   "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
+   "hash": "cb2de9ba47"
   },
   {
    "id": "yoga/en/x01",
@@ -21784,6 +21955,33 @@
    "displayText": "Move slowly, as if you were in water.",
    "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
    "hash": "9c801e9bf6"
+  },
+  {
+   "id": "yoga/en/x03",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "Soft and round. Nothing is forced.",
+   "displayText": "Soft and round. Nothing is forced.",
+   "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
+   "hash": "054d58d73f"
+  },
+  {
+   "id": "yoga/en/x04",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "Listen to the bamboo leaves.",
+   "displayText": "Listen to the bamboo leaves.",
+   "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
+   "hash": "161fd68938"
+  },
+  {
+   "id": "yoga/en/x05",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "Whenever you want to rest, just stand still. That is part of it, too.",
+   "displayText": "Whenever you want to rest, just stand still. That is part of it, too.",
+   "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
+   "hash": "60c5bff1dc"
   },
   {
    "id": "yoga/en/x10",
@@ -21883,6 +22081,132 @@
    "displayText": "Breathe out, and let them down. Next, the other side.",
    "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
    "hash": "babcfb8ab8"
+  },
+  {
+   "id": "yoga/en/x50",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "Brush Knee and Push.",
+   "displayText": "Brush Knee and Push.",
+   "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
+   "hash": "aef3457944"
+  },
+  {
+   "id": "yoga/en/x51",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "Breathe in, left hand up beside your ear, right hand in front of your chest.",
+   "displayText": "Breathe in, left hand up beside your ear, right hand in front of your chest.",
+   "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
+   "hash": "bdd9a46500"
+  },
+  {
+   "id": "yoga/en/x52",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "Breathe out, and step your right foot forward. Your right hand brushes past your knee, and your left palm pushes ahead.",
+   "displayText": "Breathe out, and step your right foot forward. Your right hand brushes past your knee, and your left palm pushes ahead.",
+   "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
+   "hash": "7a42c9fecb"
+  },
+  {
+   "id": "yoga/en/x53",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "Breathe in, and step back. Next, the other side.",
+   "displayText": "Breathe in, and step back. Next, the other side.",
+   "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
+   "hash": "6eb6f558a5"
+  },
+  {
+   "id": "yoga/en/x60",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "Rolling the Arms. Your feet stay where they are.",
+   "displayText": "Rolling the Arms. Your feet stay where they are.",
+   "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
+   "hash": "66e9d6431a"
+  },
+  {
+   "id": "yoga/en/x61",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "Breathe in, and open your right arm behind you, left arm in front. Both palms face the sky.",
+   "displayText": "Breathe in, and open your right arm behind you, left arm in front. Both palms face the sky.",
+   "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
+   "hash": "dbe124c605"
+  },
+  {
+   "id": "yoga/en/x62",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "Breathe out, right hand past your ear and forward, while your left hand draws back to your waist.",
+   "displayText": "Breathe out, right hand past your ear and forward, while your left hand draws back to your waist.",
+   "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
+   "hash": "b3e2912d77"
+  },
+  {
+   "id": "yoga/en/x63",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "Next, the left arm opens behind you.",
+   "displayText": "Next, the left arm opens behind you.",
+   "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
+   "hash": "f40637ca91"
+  },
+  {
+   "id": "yoga/en/x70",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "Grasp the Bird's Tail. Four movements, flowing into one.",
+   "displayText": "Grasp the Bird's Tail. Four movements, flowing into one.",
+   "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
+   "hash": "f3dec31dbd"
+  },
+  {
+   "id": "yoga/en/x71",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "Step your right foot forward. Breathe out, and round your right arm out in front of you.",
+   "displayText": "Step your right foot forward. Breathe out, and round your right arm out in front of you.",
+   "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
+   "hash": "66f6a4625b"
+  },
+  {
+   "id": "yoga/en/x72",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "Breathe in, sit back onto your back foot, and draw both hands toward you.",
+   "displayText": "Breathe in, sit back onto your back foot, and draw both hands toward you.",
+   "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
+   "hash": "cb19ca3704"
+  },
+  {
+   "id": "yoga/en/x73",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "Breathe out, rest your left hand on your right wrist, and press forward.",
+   "displayText": "Breathe out, rest your left hand on your right wrist, and press forward.",
+   "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
+   "hash": "36851cb58c"
+  },
+  {
+   "id": "yoga/en/x74",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "Breathe in, and sit back once more, both hands in front of your chest.",
+   "displayText": "Breathe in, and sit back once more, both hands in front of your chest.",
+   "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
+   "hash": "5f00067fc7"
+  },
+  {
+   "id": "yoga/en/x75",
+   "who": "haru",
+   "voice": "Achernar",
+   "text": "Breathe out, and slowly push forward with both palms.",
+   "displayText": "Breathe out, and slowly push forward with both palms.",
+   "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
+   "hash": "b482548a6e"
   },
   {
    "id": "yoga/en/x90",
@@ -22440,7 +22764,7 @@
    "text": "You can close your eyes, or keep watching the stars.",
    "displayText": "You can close your eyes, or keep watching the stars.",
    "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
-   "hash": "0b164b6f2c"
+   "hash": "777c5458e5"
   },
   {
    "id": "yoga/en/z10",
@@ -22800,7 +23124,7 @@
    "text": "Take a big breath in, and a long breath out.",
    "displayText": "Take a big breath in, and a long breath out.",
    "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
-   "hash": "0d9fd31629"
+   "hash": "88ec7482fe"
   },
   {
    "id": "yoga/en/z92",
@@ -22809,7 +23133,7 @@
    "text": "Please take this quiet home with you.",
    "displayText": "Please take this quiet home with you.",
    "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
-   "hash": "e3cf4f9cfc"
+   "hash": "521d2ca1f2"
   },
   {
    "id": "yoga/en/z93",
