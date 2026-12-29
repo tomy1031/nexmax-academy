@@ -18326,11 +18326,11 @@
   "ratio": 1
  },
  "yoga/en/q08": {
-  "hash": "6a480018f8",
-  "seconds": 4.600875,
-  "model": "gemini-3.8-live",
-  "transcript": "If you wobble, rest a hand on a chair.",
-  "ratio": 0.8
+  "hash": "2ef84a33f1",
+  "seconds": 4.353083,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "If you wobble, rest a hand on a chair or a wall.",
+  "ratio": 1
  },
  "yoga/en/q09": {
   "hash": "d707a3a999",
@@ -18578,10 +18578,10 @@
   "ratio": 1
  },
  "yoga/en/q96": {
-  "hash": "ee99625b52",
-  "seconds": 13.853792,
-  "model": "gemini-3.8-live",
-  "transcript": " Turn your body slowly from side to side. Let your arms simply follow.",
+  "hash": "841c40c837",
+  "seconds": 7.064125,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Turn your body slowly from side to side. Let your arms simply follow.",
   "ratio": 1
  },
  "yoga/en/q97": {
@@ -19534,6 +19534,111 @@
   "seconds": 5.545958,
   "model": "gemini-3.1-flash-live-preview",
   "transcript": "吐きながら、両方のてのひらで、ゆっくり前へ押します。",
+  "ratio": 1
+ },
+ "yoga/ja/y00": {
+  "hash": "ea72df2412",
+  "seconds": 8.10175,
+  "model": "gemini-3.8-live",
+  "transcript": " こんにちは。ハルです。今日は、とまらずに、ひととおり、つづけてみましょう。まねをするだけで、大丈夫です。",
+  "ratio": 1
+ },
+ "yoga/ja/y01": {
+  "hash": "8c857be1ab",
+  "seconds": 2.5305,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "はじまりの動き。",
+  "ratio": 1
+ },
+ "yoga/ja/y02": {
+  "hash": "ec61c0a4eb",
+  "seconds": 1.565292,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "うまのたてがみ。",
+  "ratio": 1
+ },
+ "yoga/ja/y03": {
+  "hash": "7ad2059a23",
+  "seconds": 2.764917,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "しろい つる。",
+  "ratio": 1
+ },
+ "yoga/ja/y04": {
+  "hash": "006f96320f",
+  "seconds": 2.999167,
+  "model": "gemini-3.8-live",
+  "transcript": "膝の前を払って押します。",
+  "ratio": 0.692
+ },
+ "yoga/ja/y05": {
+  "hash": "88c1c5d5e8",
+  "seconds": 2.715125,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "腕を、うしろから前へ。",
+  "ratio": 1
+ },
+ "yoga/ja/y06": {
+  "hash": "d6bfd85769",
+  "seconds": 3.256583,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "とりの尾を、なでるように。",
+  "ratio": 0.909
+ },
+ "yoga/ja/y07": {
+  "hash": "f50b987b03",
+  "seconds": 1.498833,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "くもの手。",
+  "ratio": 1
+ },
+ "yoga/ja/y08": {
+  "hash": "63175da3c6",
+  "seconds": 5.604458,
+  "model": "gemini-3.8-live",
+  "transcript": " おくれても、 大丈夫。 とちゅうから、流れにもどりましょう。",
+  "ratio": 1
+ },
+ "yoga/en/x00": {
+  "hash": "cb2de9ba47",
+  "seconds": 14.594542,
+  "model": "gemini-3.8-live",
+  "transcript": " Welcome to the bamboo grove. This is a time for tai chi, slow and flowing.",
+  "ratio": 1
+ },
+ "yoga/en/x03": {
+  "hash": "054d58d73f",
+  "seconds": 5.216292,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "Soft and round. Nothing is forced.",
+  "ratio": 1
+ },
+ "yoga/en/x04": {
+  "hash": "161fd68938",
+  "seconds": 3.002625,
+  "model": "gemini-3.8-live",
+  "transcript": "Listen to the bamboo leaves",
+  "ratio": 1
+ },
+ "yoga/en/x05": {
+  "hash": "60c5bff1dc",
+  "seconds": 6.688042,
+  "model": "gemini-3.8-live",
+  "transcript": " Whenever you want to rest, just stand still. That is part of it, too.",
+  "ratio": 1
+ },
+ "yoga/en/x50": {
+  "hash": "aef3457944",
+  "seconds": 4.321958,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "Brush Knee and Push.",
+  "ratio": 1
+ },
+ "yoga/en/x51": {
+  "hash": "bdd9a46500",
+  "seconds": 10.727667,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "Breathe in, left hand up beside your ear, right hand in front of your chest.",
   "ratio": 1
  }
 }
