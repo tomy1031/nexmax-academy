@@ -19201,11 +19201,11 @@
   "ratio": 1
  },
  "yoga/en/z21": {
-  "hash": "d367c25e24",
-  "seconds": 12.193958,
+  "hash": "e58ecf55c0",
+  "seconds": 6.109042,
   "model": "gemini-3.8-live",
-  "transcript": " If you lose count, just begin again from one. That is all right.",
-  "ratio": 1
+  "transcript": " If you lose count, just begin again from one. That",
+  "ratio": 0.796
  },
  "yoga/en/z22": {
   "hash": "c43a005af5",
@@ -19600,10 +19600,10 @@
   "ratio": 1
  },
  "yoga/en/x00": {
-  "hash": "cb2de9ba47",
-  "seconds": 14.594542,
-  "model": "gemini-3.8-live",
-  "transcript": " Welcome to the bamboo grove. This is a time for tai chi, slow and flowing.",
+  "hash": "63b7c0c804",
+  "seconds": 8.360792,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "Welcome to the bamboo grove. This is a time for tai chi, slow and flowing.",
   "ratio": 1
  },
  "yoga/en/x03": {
@@ -19628,9 +19628,9 @@
   "ratio": 1
  },
  "yoga/en/x50": {
-  "hash": "aef3457944",
-  "seconds": 4.321958,
-  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "hash": "1a4a194905",
+  "seconds": 2.590625,
+  "model": "gemini-3.1-flash-live-preview",
   "transcript": "Brush Knee and Push.",
   "ratio": 1
  },
