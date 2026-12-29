@@ -1,9 +1,9 @@
 {
-  "note": "WINDWALKER: 書き直した物語のせりふ（日本語 → 英語の順）",
+  "note": "MINAMO YOGA（lab/minamo-yoga）: 先生ハルの 声（日本語 → 英語の 順）",
   "selfcheck": false,
   "generate": true,
-  "only": "ww/",
+  "only": "yoga/",
   "rounds": 8,
-  "roundMinutes": 19,
+  "roundMinutes": 14,
   "interviewCheck": []
 }

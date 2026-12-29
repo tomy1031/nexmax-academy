@@ -81,12 +81,15 @@ for (const line of todo) {
     break;
   }
   const isEn = line.id.includes("/en/");
-  const isWw = line.id.startsWith("ww/");
+  // lab の ヨガアプリ（minamo-yoga）は、ゆっくり 話すので 長さの 上限を ゆるく して、台本との 照合は 同じように 行う
+  const isYoga = line.id.startsWith("yoga/");
+  const isWw = line.id.startsWith("ww/") || isYoga;
   try {
     // 長すぎる 音は 捨てる（途中で 10 秒 以上 だまった 例が あった・l03b/n8_tea_0）
-    const maxSeconds = isEn
-      ? Math.max(4, line.text.trim().split(/\s+/).length * 0.65 + 2.5)
-      : Math.max(3, [...line.text].length * 0.28 + 1.2);
+    const maxSeconds =
+      (isEn
+        ? Math.max(4, line.text.trim().split(/\s+/).length * 0.65 + 2.5)
+        : Math.max(3, [...line.text].length * 0.28 + 1.2)) * (isYoga ? 1.35 : 1);
     const spoken = await synthesizeWithFallback(
       line.text,
       {
