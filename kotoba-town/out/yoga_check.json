@@ -1102,5 +1102,377 @@
   "text": "Well done. Come back any time you like.",
   "heard": "Well done. Come back any time you like.",
   "ratio": 1
+ },
+ "yoga/ja/setup": {
+  "hash": "3b206a6842",
+  "text": "時間と、ポーズの組み合わせを、選んでください。",
+  "heard": "時間 と ポーズ の 組み合わせ を 選ん で ください 。",
+  "ratio": 1
+ },
+ "yoga/ja/f01": {
+  "hash": "a486a66efd",
+  "text": "こんにちは。ハルです。今日は、頭から足まで、ひととおり、ほぐしていきましょう。",
+  "heard": "こんにちは 。 はる です 。 今日 は 頭 から 足 まで 一通り ほぐし て いき ましょう 。",
+  "ratio": 0.818
+ },
+ "yoga/ja/g01": {
+  "hash": "cd4f8b22c7",
+  "text": "こんにちは。ハルです。がんばった首と肩と背中を、ゆっくりほぐしましょう。",
+  "heard": "こんにちは、春です。 頑張った首と肩と背中をゆっくりほぐしましょう。",
+  "ratio": 0.844
+ },
+ "yoga/ja/h01": {
+  "hash": "a58c27c75b",
+  "text": "こんにちは。ハルです。今日は、腰と足を、ゆっくりゆるめていきましょう。",
+  "heard": "こんにちは 。 はる です 。 今日 は 腰 と 足 を ゆっくり 緩め て いき ましょう 。",
+  "ratio": 0.867
+ },
+ "yoga/ja/d00": {
+  "hash": "b648a84e2b",
+  "text": "こんにちは。ハルです。いっしょに、ゆっくり呼吸しましょう。",
+  "heard": "こんにちは 。 はる です 。 一緒 に ゆっくり 呼吸 し ましょう 。",
+  "ratio": 0.76
+ },
+ "yoga/ja/t01": {
+  "hash": "bea8840e97",
+  "text": "ゆっくり、立ち上がりましょう。かたほうのひざに手をついて、あわてずに。",
+  "heard": "ゆっくり 立ち上がり ましょう 。 片方 の 膝 に 手 を つい て 慌て ず に 。",
+  "ratio": 0.742
+ },
+ "yoga/ja/t02": {
+  "hash": "78fe62b9e6",
+  "text": "ここからは、床でおこないます。手をつきながら、ゆっくりすわりましょう。",
+  "heard": "ここからは床で行います。手をつきながらゆっくり座りましょう。",
+  "ratio": 0.839
+ },
+ "yoga/ja/t03": {
+  "hash": "48f82d4b87",
+  "text": "あおむけに寝ます。頭の下に、まくらかタオルを置いてください。",
+  "heard": "仰向け に 寝 ます 。 頭 の 下 に 枕 か タオル を 置い て ください 。",
+  "ratio": 0.778
+ },
+ "yoga/ja/t04": {
+  "hash": "905a654d7b",
+  "text": "両足を、前に伸ばします。ひざは、曲げたままで大丈夫。",
+  "heard": "両足 を 前 に 伸ばし ます 。 膝 は 曲げ た まま で 大丈夫 。",
+  "ratio": 0.909
+ },
+ "yoga/ja/t05": {
+  "hash": "df78114fda",
+  "text": "ゆっくり横を向いて、手で床を押しながら、起き上がります。",
+  "heard": "ゆっくり 横 を 向い て 手 で 床 を 押し ながら 起き上がり ます 。",
+  "ratio": 1
+ },
+ "yoga/ja/t06": {
+  "hash": "d586f1e089",
+  "text": "ここまでで、だいたい半分です。いいペースですよ。",
+  "heard": "ここ まで で 大体 半分 です 。 いい ペース です よ 。",
+  "ratio": 0.8
+ },
+ "yoga/ja/t07": {
+  "hash": "edf78506e6",
+  "text": "もういっしゅう、しましょう。今度は、もっとゆっくり、呼吸に合わせて。",
+  "heard": "もう 1 周 し ましょう 。 今度 は もっと ゆっくり 呼吸 に 合わせ て 。",
+  "ratio": 0.828
+ },
+ "yoga/ja/k1": {
+  "hash": "3df0d918d8",
+  "text": "吐くたびに、少しずつ、ほどけていきます。",
+  "heard": "白たびに少しずつほごけていきます。",
+  "ratio": 0.824
+ },
+ "yoga/ja/k2": {
+  "hash": "0e3407899a",
+  "text": "自分の呼吸の音を、聞いてみましょう。",
+  "heard": "自分 の 呼吸 の 音 を 聞い て み ましょう 。",
+  "ratio": 1
+ },
+ "yoga/ja/k3": {
+  "hash": "65daa32036",
+  "text": "顔のちからも、抜いてみましょう。",
+  "heard": "顔 の 力 も 抜い て み ましょ 。",
+  "ratio": 0.714
+ },
+ "yoga/ja/k4": {
+  "hash": "94eccbae08",
+  "text": "急がなくて、大丈夫。",
+  "heard": "急が なく て 大丈夫 。",
+  "ratio": 1
+ },
+ "yoga/ja/k5": {
+  "hash": "ff81a0c5f2",
+  "text": "伸びているところに、いきを送るように。",
+  "heard": "のび て いる ところ に 息 を 送る よう に",
+  "ratio": 0.824
+ },
+ "yoga/ja/k6": {
+  "hash": "57d40c6c9a",
+  "text": "いま、できているところで、じゅうぶんです。",
+  "heard": "今 でき て いる ところ で 十分 です 。",
+  "ratio": 0.611
+ },
+ "yoga/ja/l01": {
+  "hash": "97609107c7",
+  "text": "ランジのポーズです。ひざだちから、右足を大きく前へ出します。",
+  "heard": "ダンジ の ポーズ です 。 膝立ち から 右足 を 大きく 前 へ 出し ます 。",
+  "ratio": 0.846
+ },
+ "yoga/ja/l02": {
+  "hash": "1301296844",
+  "text": "両手を右のひざに置いて、腰をゆっくり前へ。左足のつけねが、伸びます。",
+  "heard": "両手 を 右 の 膝 に 置い て 腰 を ゆっくり 前 へ 左足 の つけ根 が 伸び ます 。",
+  "ratio": 0.9
+ },
+ "yoga/ja/l03": {
+  "hash": "c249612a41",
+  "text": "反対です。左足を、大きく前へ出します。",
+  "heard": "反対 です 。 左足 を 大きく 前 へ 出し ます 。",
+  "ratio": 1
+ },
+ "yoga/ja/l04": {
+  "hash": "248e41a087",
+  "text": "両手を左のひざに置いて、腰をゆっくり前へ。",
+  "heard": "両手 を 左 の 膝 に 置い て 腰 を ゆっくり 前 へ",
+  "ratio": 0.895
+ },
+ "yoga/ja/l05": {
+  "hash": "a0121b7cb2",
+  "text": "足をもどして、ひざだちになります。",
+  "heard": "足 を 戻し て 膝立ち に なり ます 。",
+  "ratio": 0.667
+ },
+ "yoga/ja/l06": {
+  "hash": "89f128e79c",
+  "text": "床のひざが痛いときは、タオルを敷いてください。",
+  "heard": "床 の 膝 が 痛い 時 は タオル を 敷い て ください 。",
+  "ratio": 0.81
+ },
+ "yoga/ja/m01": {
+  "hash": "b72d0cd50e",
+  "text": "ひざを立てて、両手を横に広げます。",
+  "heard": "膝 を 立て て 両手 を 横 に 広げ ます 。",
+  "ratio": 0.867
+ },
+ "yoga/ja/m02": {
+  "hash": "e152a7e439",
+  "text": "吐きながら、両ひざを右へ、そっと倒します。肩は、床につけたまま。",
+  "heard": "吐きながら 両膝 を 右 へ そっと 倒し ます 。 肩 は 床 に つけ た まま",
+  "ratio": 0.926
+ },
+ "yoga/ja/m03": {
+  "hash": "0a60606510",
+  "text": "吸いながら、ひざをまんなかに戻します。",
+  "heard": "吸いながら 膝を 真ん中 に 戻し ます 。",
+  "ratio": 0.706
+ },
+ "yoga/ja/m04": {
+  "hash": "ad46191b1a",
+  "text": "反対です。両ひざを左へ、そっと倒します。",
+  "heard": "反対 です 。 両 膝 を 左 へ そっと 倒し ます 。",
+  "ratio": 0.882
+ },
+ "yoga/ja/e01": {
+  "hash": "a7a4994c9d",
+  "text": "このまま、空を、ながめていましょう。",
+  "heard": "このまま 空 を 眺め て いま しょ 。",
+  "ratio": 0.8
+ },
+ "yoga/ja/e02": {
+  "hash": "b51dc618c5",
+  "text": "最後に、らくにすわって、手を合わせます。",
+  "heard": "最後 に 楽 に 座っ て 手 を 合わせ ます 。",
+  "ratio": 0.765
+ },
+ "yoga/ja/e03": {
+  "hash": "02582a24b4",
+  "text": "おつかれさまでした。体に、ありがとうを伝えて、おわりましょう。",
+  "heard": "お疲れ様 でし た 。 体 に ありがとう を 伝え て 終わり ましょ 。",
+  "ratio": 0.778
+ },
+ "yoga/en/setup": {
+  "hash": "28716c135d",
+  "text": "Choose how long, and which poses you would like.",
+  "heard": "Choose how long and which poses you would like.",
+  "ratio": 1
+ },
+ "yoga/en/f01": {
+  "hash": "3da9d864d4",
+  "text": "Hello, I'm Haru. Today we'll go through the whole body, from head to toe.",
+  "heard": "Hello, I'm Haru. Today we'll go through the whole body from head to toe.",
+  "ratio": 1
+ },
+ "yoga/en/g01": {
+  "hash": "d66112cffc",
+  "text": "Hello, I'm Haru. Let's give your neck, shoulders and back some gentle care.",
+  "heard": "Hello, I'm Haru. Let's give your neck, shoulders and back some gentle care.",
+  "ratio": 1
+ },
+ "yoga/en/h01": {
+  "hash": "f62615e5f7",
+  "text": "Hello, I'm Haru. Today, let's slowly loosen your hips and legs.",
+  "heard": "Hello. I'm Haru. Today, let's slowly loosen your hips and legs.",
+  "ratio": 1
+ },
+ "yoga/en/d00": {
+  "hash": "aa89409028",
+  "text": "Hello, I'm Haru. Let's breathe together, nice and slowly.",
+  "heard": "Hello, I'm Haru. Let's breathe together, nice and slowly.",
+  "ratio": 1
+ },
+ "yoga/en/t01": {
+  "hash": "b92f206f30",
+  "text": "Let's come up to standing. Put your hands on one knee, and take your time.",
+  "heard": "Let's come up to standing. Put your hands on one knee, and take your time.",
+  "ratio": 1
+ },
+ "yoga/en/t02": {
+  "hash": "ebc9fca135",
+  "text": "The rest is on the floor. Use your hands, and slowly sit down.",
+  "heard": "The rest is on the floor. Use your hands and slowly sit down.",
+  "ratio": 1
+ },
+ "yoga/en/t03": {
+  "hash": "40b9b6e840",
+  "text": "Now, lie down on your back, with a pillow or a towel under your head.",
+  "heard": "Now lie down on your back with a pillow or a towel under your head.",
+  "ratio": 1
+ },
+ "yoga/en/t04": {
+  "hash": "6e305d84c8",
+  "text": "Stretch both legs out in front of you. Your knees can stay bent.",
+  "heard": "Stretch both legs out in front of you. Your knees can stay bent. Stretch both legs out in front of you. Your knees can stay bent.",
+  "ratio": 0.5
+ },
+ "yoga/en/t05": {
+  "hash": "2e5e7e2d6a",
+  "text": "Roll onto your side, and press yourself up with your hands.",
+  "heard": "Roll onto your side and press yourself up with your hands.",
+  "ratio": 1
+ },
+ "yoga/en/t06": {
+  "hash": "73501ceee2",
+  "text": "You are about halfway through. You're doing well.",
+  "heard": "You are about halfway through. You're doing well.",
+  "ratio": 1
+ },
+ "yoga/en/t07": {
+  "hash": "4ca8bf4f2e",
+  "text": "Let's go around once more. Even slower this time, moving with your breath.",
+  "heard": "Let's go around once more. Even slower this time. Moving with your breath.",
+  "ratio": 1
+ },
+ "yoga/en/k1": {
+  "hash": "6c39662496",
+  "text": "With every breath out, you soften a little more.",
+  "heard": "with every breath out you soften a little more.",
+  "ratio": 1
+ },
+ "yoga/en/k2": {
+  "hash": "653a83c53c",
+  "text": "Listen to the sound of your own breath.",
+  "heard": "listen to the sound of your own breath.",
+  "ratio": 1
+ },
+ "yoga/en/k3": {
+  "hash": "8bf375ac7f",
+  "text": "Let your face soften, too.",
+  "heard": "Let your face soften, too.",
+  "ratio": 1
+ },
+ "yoga/en/k4": {
+  "hash": "02af66a7ba",
+  "text": "There is no hurry.",
+  "heard": "There is no hurry.",
+  "ratio": 1
+ },
+ "yoga/en/k5": {
+  "hash": "59be84b859",
+  "text": "Send your breath to the place that is stretching.",
+  "heard": "Send your breath to the place that is stretching.",
+  "ratio": 1
+ },
+ "yoga/en/k6": {
+  "hash": "631fe9e626",
+  "text": "Wherever you are right now is enough.",
+  "heard": "wherever you are right now is enough. Wherever you are right now is enough.",
+  "ratio": 0.5
+ },
+ "yoga/en/l01": {
+  "hash": "e62ef699b3",
+  "text": "Low Lunge. From your knees, step your right foot well forward.",
+  "heard": "low lunge. From your knees, step your right foot well forward.",
+  "ratio": 1
+ },
+ "yoga/en/l02": {
+  "hash": "a749a57fbf",
+  "text": "Rest your hands on your right knee, and ease your hips forward. Feel the front of your left hip open.",
+  "heard": "Rest your hands on your right knee and ease your hips forward. Feel the front of your left hip open.",
+  "ratio": 1
+ },
+ "yoga/en/l03": {
+  "hash": "30408733ab",
+  "text": "Now the other side. Step your left foot well forward.",
+  "heard": "Now the other side. Step your left foot well forward.",
+  "ratio": 1
+ },
+ "yoga/en/l04": {
+  "hash": "0fcbffedda",
+  "text": "Rest your hands on your left knee, and ease your hips forward.",
+  "heard": "Rest your hands on your left knee and ease your hips forward.",
+  "ratio": 1
+ },
+ "yoga/en/l05": {
+  "hash": "8dede5ce8b",
+  "text": "Bring your foot back, and kneel tall.",
+  "heard": "Bring your foot back and kneel tall.",
+  "ratio": 1
+ },
+ "yoga/en/l06": {
+  "hash": "4d6b4870f6",
+  "text": "If your knee is sore on the floor, slide a folded towel under it.",
+  "heard": "If your knee is sore on the floor, slide a folded towel under it.",
+  "ratio": 1
+ },
+ "yoga/en/m01": {
+  "hash": "0e344cdb1f",
+  "text": "Bend your knees, feet on the floor, and open your arms out to the sides.",
+  "heard": "bend your knees, feet on the floor, and open your arms out to the sides.",
+  "ratio": 1
+ },
+ "yoga/en/m02": {
+  "hash": "618e74e180",
+  "text": "As you breathe out, let both knees fall to the right. Keep your shoulders on the floor.",
+  "heard": "As you breathe out, let both knees fall to the right. Keep your shoulders on the floor.",
+  "ratio": 1
+ },
+ "yoga/en/m03": {
+  "hash": "faa3a64d3c",
+  "text": "As you breathe in, bring your knees back to the center.",
+  "heard": "As you breathe in, bring your knees back to the center.",
+  "ratio": 1
+ },
+ "yoga/en/m04": {
+  "hash": "4026c82f31",
+  "text": "Now the other side. Let both knees fall gently to the left.",
+  "heard": "Now the other side, let both knees fall gently to the left.",
+  "ratio": 1
+ },
+ "yoga/en/e01": {
+  "hash": "ea1cfb9dca",
+  "text": "Stay here for a while, and watch the sky.",
+  "heard": "Stay here for a while and watch the sky.",
+  "ratio": 1
+ },
+ "yoga/en/e02": {
+  "hash": "c208b153b3",
+  "text": "Finally, sit comfortably, and bring your palms together.",
+  "heard": "Finally, sit comfortably and bring your palms together.",
+  "ratio": 1
+ },
+ "yoga/en/e03": {
+  "hash": "7e00bb7b57",
+  "text": "Well done. Thank your body, and we will finish here.",
+  "heard": "Well done. Thank your body and we will finish here.",
+  "ratio": 1
  }
 }

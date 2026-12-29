@@ -17120,5 +17120,12 @@
   "model": "gemini-3.8-live",
   "transcript": "Finally, sit comfortably and bring your palms together.",
   "ratio": 1
+ },
+ "yoga/en/e03": {
+  "hash": "7e00bb7b57",
+  "seconds": 5.346958,
+  "model": "gemini-3.8-live",
+  "transcript": "Well done, thank your body, and we will finish here.",
+  "ratio": 1
  }
 }
