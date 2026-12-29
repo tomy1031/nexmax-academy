@@ -19854,10 +19854,10 @@
    "id": "yoga/en/m04",
    "who": "haru",
    "voice": "Achernar",
-   "text": "Now the other side. Let both knees fall gently to the left.",
-   "displayText": "Now the other side. Let both knees fall gently to the left.",
-   "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.For this line, keep the pitch low and even, almost a whisper.",
-   "hash": "b920db97cb"
+   "text": "And the other side. Let both knees fall gently to the left.",
+   "displayText": "And the other side. Let both knees fall gently to the left.",
+   "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
+   "hash": "8d0664387a"
   },
   {
    "id": "yoga/en/e01",
