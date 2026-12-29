@@ -17547,5 +17547,432 @@
   "model": "gemini-3.8-live",
   "transcript": "最後 に もう 一度 両腕 を 上げ て ゆっくり 下ろし ます 。",
   "ratio": 0.87
+ },
+ "yoga/ja/p00": {
+  "hash": "e344e0d2fc",
+  "seconds": 6.862417,
+  "model": "gemini-3.8-live",
+  "transcript": "しおかぜのスタジオへ、ようこそ。おなかと背中を、ていねいに動かしましょう。",
+  "ratio": 1
+ },
+ "yoga/ja/p01": {
+  "hash": "3074722aee",
+  "seconds": 7.038583,
+  "model": "gemini-3.8-live",
+  "transcript": "こんにちは。ハルです。今日はピラティスで、体の中心をめざめさせましょう。",
+  "ratio": 0.969
+ },
+ "yoga/ja/pf1": {
+  "hash": "0ec9ac2050",
+  "seconds": 6.405375,
+  "model": "gemini-3.8-live",
+  "transcript": " こんにちは。ハルです。今日は、おなかのまわりを、ていねいに使いましょう。",
+  "ratio": 1
+ },
+ "yoga/ja/pf2": {
+  "hash": "5b4918dbaa",
+  "seconds": 5.779583,
+  "model": "gemini-3.8-live",
+  "transcript": "こんにちは。はるです。今日は背中を長くして姿勢を整えましょう。",
+  "ratio": 0.833
+ },
+ "yoga/ja/pf3": {
+  "hash": "8272c51c2b",
+  "seconds": 6.27625,
+  "model": "gemini-3.8-live",
+  "transcript": "こんにちは。ハルです。今日はおしりと足をゆっくり使いましょう。",
+  "ratio": 1
+ },
+ "yoga/ja/p02": {
+  "hash": "890954bcab",
+  "seconds": 6.311583,
+  "model": "gemini-3.8-live",
+  "transcript": "息 は 鼻 から 吸っ て 口 から 細く 長く 吐き ます 。",
+  "ratio": 0.81
+ },
+ "yoga/ja/p03": {
+  "hash": "c7a8dcfe12",
+  "seconds": 5.364917,
+  "model": "gemini-3.8-live",
+  "transcript": "吐く 時 に お へそ 背中 へ そっと 近づけ ます 。",
+  "ratio": 0.85
+ },
+ "yoga/ja/p04": {
+  "hash": "e3d58f7fc5",
+  "seconds": 4.027875,
+  "model": "gemini-3.8-live",
+  "transcript": "首や腰が痛いときは、すぐに止めてください。",
+  "ratio": 1
+ },
+ "yoga/ja/p06": {
+  "hash": "1573dd79a8",
+  "seconds": 6.001958,
+  "model": "gemini-3.8-live",
+  "transcript": "妊娠中の方や怪我のある方は先に お 医者 さん に 聞い て ください 。",
+  "ratio": 0.636
+ },
+ "yoga/ja/p10": {
+  "hash": "1a0b770fa1",
+  "seconds": 6.447375,
+  "model": "gemini-3.8-live",
+  "transcript": "おしりを持ち上げる、ブリッジです。ひざを立てて、腕は体の横に。",
+  "ratio": 1
+ },
+ "yoga/ja/p11": {
+  "hash": "1526978778",
+  "seconds": 6.58625,
+  "model": "gemini-3.8-live",
+  "transcript": "吐きながら背中を 下 から 順 に 剥がし て お 尻 を 持ち上げ ます 。",
+  "ratio": 0.889
+ },
+ "yoga/ja/p12": {
+  "hash": "f5ad5c2bad",
+  "seconds": 10.322375,
+  "model": "gemini-3.8-live",
+  "transcript": "吸っ て その まま 吐き ながら 背中 を 上 から 順 に 床 へ 戻し ます 。",
+  "ratio": 0.926
+ },
+ "yoga/ja/p20": {
+  "hash": "289bee5760",
+  "seconds": 6.760083,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "頭を持ち上げる動きです。両手を、頭のう",
+  "ratio": 0.708
+ },
+ "yoga/ja/p21": {
+  "hash": "a8027cd193",
+  "seconds": 5.510792,
+  "model": "gemini-3.8-live",
+  "transcript": "\n吐きながら、頭と肩を、少し持ち上げます。おへそを見るように。",
+  "ratio": 1
+ },
+ "yoga/ja/p22": {
+  "hash": "d28b5c4717",
+  "seconds": 7.22,
+  "model": "gemini-3.8-live",
+  "transcript": "吸いながら ゆっくり 下ろし ます 。 頭 の 重 さ は 手 に 預け て",
+  "ratio": 0.92
+ },
+ "yoga/ja/p30": {
+  "hash": "7f4bee151f",
+  "seconds": 4.535833,
+  "model": "gemini-3.8-live",
+  "transcript": "ハンドレッド です 。 膝 を 曲げ た まま 両足 を 持ち上げ ます 。",
+  "ratio": 0.92
+ },
+ "yoga/ja/p31": {
+  "hash": "ee8db4669e",
+  "seconds": 5.11175,
+  "model": "gemini-3.8-live",
+  "transcript": "頭 を 少し 上げ て 腕 を 小さく 上下 に 動かし ます 。",
+  "ratio": 0.818
+ },
+ "yoga/ja/p32": {
+  "hash": "82f3636f74",
+  "seconds": 4.267542,
+  "model": "gemini-3.8-live",
+  "transcript": "5 つ 数え てっ て 5 つ 数え て 吐き ます 。",
+  "ratio": 0.737
+ },
+ "yoga/ja/p33": {
+  "hash": "d0bfccd0f6",
+  "seconds": 3.851208,
+  "model": "gemini-3.8-live",
+  "transcript": "首 が つらい とき は 頭 を 床 に 置い た まま で",
+  "ratio": 1
+ },
+ "yoga/ja/p34": {
+  "hash": "7e9c122b56",
+  "seconds": 3.511167,
+  "model": "gemini-3.8-live",
+  "transcript": "足を 下ろし て 一休み し ます 。",
+  "ratio": 0.846
+ },
+ "yoga/ja/p40": {
+  "hash": "24954a245c",
+  "seconds": 6.416208,
+  "model": "gemini-3.8-live",
+  "transcript": "片足 ずつ 伸ばす 動き です 。 膝 を 曲げ た まま 両足 を 持ち上げ ます 。",
+  "ratio": 0.767
+ },
+ "yoga/ja/p41": {
+  "hash": "632cc86376",
+  "seconds": 6.736208,
+  "model": "gemini-3.8-live",
+  "transcript": "吐きながら 右 の 膝 を 抱え て 左足 を 遠く へ 伸ばし ます 。",
+  "ratio": 0.8
+ },
+ "yoga/ja/p42": {
+  "hash": "e3541f0cb4",
+  "seconds": 5.585958,
+  "model": "gemini-3.8-live",
+  "transcript": "裾 を 入れ替え て 吐き ながら 反対 の 足 を 伸ばし ます 。",
+  "ratio": 0.783
+ },
+ "yoga/ja/p50": {
+  "hash": "9c11d0861b",
+  "seconds": 6.427625,
+  "model": "gemini-3.8-live",
+  "transcript": "足 で 空 に 円 を 描き ます 。 右足 を 天井 へ 伸ばし ます 。",
+  "ratio": 0.818
+ },
+ "yoga/ja/p51": {
+  "hash": "9e83a7b853",
+  "seconds": 4.879958,
+  "model": "gemini-3.8-live",
+  "transcript": "腰は動かさずに小さな円をゆっくり書きます。",
+  "ratio": 0.857
+ },
+ "yoga/ja/p52": {
+  "hash": "552a574f14",
+  "seconds": 3.490542,
+  "model": "gemini-3.8-live",
+  "transcript": "反対 です 。 左足 を 天井 へ 伸ばし ます 。",
+  "ratio": 0.933
+ },
+ "yoga/ja/p60": {
+  "hash": "93b3f75978",
+  "seconds": 4.288208,
+  "model": "gemini-3.8-live",
+  "transcript": "膝 を 立て て 座っ て 両腕 を 前 へ 伸ばし ます 。",
+  "ratio": 0.75
+ },
+ "yoga/ja/p61": {
+  "hash": "585e874d1f",
+  "seconds": 6.416708,
+  "model": "gemini-3.8-live",
+  "transcript": "吐き ながら 背中 を 丸め て 後ろ へ 倒れ ます 。 できる ところ まで 。",
+  "ratio": 0.857
+ },
+ "yoga/ja/p62": {
+  "hash": "a5e216c5c4",
+  "seconds": 5.521958,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "吸って、そのまま。吐きながら、もどります。",
+  "ratio": 1
+ },
+ "yoga/ja/p70": {
+  "hash": "ce7b4af18b",
+  "seconds": 6.659583,
+  "model": "gemini-3.8-live",
+  "transcript": "座っ た まま 両腕 を 横 に 広げ ます 。 背筋 を 長く 。",
+  "ratio": 0.81
+ },
+ "yoga/ja/p71": {
+  "hash": "4996efce6f",
+  "seconds": 3.86325,
+  "model": "gemini-3.8-live",
+  "transcript": "吐きながら 胸から右へ回ります。",
+  "ratio": 0.867
+ },
+ "yoga/ja/p72": {
+  "hash": "f6dfc47beb",
+  "seconds": 6.807917,
+  "model": "gemini-3.8-live",
+  "transcript": "吸っ て まん中 へ 次 は 左 へ",
+  "ratio": 0.692
+ },
+ "yoga/ja/p80": {
+  "hash": "0e3b903bae",
+  "seconds": 8.069583,
+  "model": "gemini-3.8-live",
+  "transcript": "体 の 握り を 下 に し て 、 横 に なり ます 。 頭 は 伸ばし た 腕 に 乗せ ます 。",
+  "ratio": 0.852
+ },
+ "yoga/ja/p81": {
+  "hash": "8ed6b72db4",
+  "seconds": 4.418167,
+  "model": "gemini-3.8-live",
+  "transcript": "吐き ながら 上 の 足 を ゆっくり 持ち上げ ます 。",
+  "ratio": 1
+ },
+ "yoga/ja/p82": {
+  "hash": "8ac5ad22c1",
+  "seconds": 6.319958,
+  "model": "gemini-3.8-live",
+  "transcript": "吸いながらゆっくりおろします 。体は一本の線のように",
+  "ratio": 0.808
+ },
+ "yoga/ja/p84": {
+  "hash": "731e71b222",
+  "seconds": 3.832333,
+  "model": "gemini-3.8-live",
+  "transcript": " あおむけにもどって、反対を向きます。",
+  "ratio": 1
+ },
+ "yoga/ja/p85": {
+  "hash": "ade2dd1f4a",
+  "seconds": 4.0545,
+  "model": "gemini-3.8-live",
+  "transcript": "体 の 左 を 下 に し て 横 に なり ます 。",
+  "ratio": 1
+ },
+ "yoga/ja/p91": {
+  "hash": "d7a1ebc159",
+  "seconds": 6.589958,
+  "model": "gemini-3.8-live",
+  "transcript": "吐き ながら 右手 を 前 へ 左足 を 後ろ へ 長く 伸ばし ます 。",
+  "ratio": 0.875
+ },
+ "yoga/ja/p92": {
+  "hash": "f3347ba5a9",
+  "seconds": 7.058125,
+  "model": "gemini-3.8-live",
+  "transcript": "吸いながら戻します。 次は左手と右足です。",
+  "ratio": 0.8
+ },
+ "yoga/ja/p93": {
+  "hash": "b74a163c65",
+  "seconds": 4.405917,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "腰がそらないように、おなかを軽く引き上げます。",
+  "ratio": 1
+ },
+ "yoga/ja/pa0": {
+  "hash": "c58cdc6f72",
+  "seconds": 5.697625,
+  "model": "gemini-3.8-live",
+  "transcript": "膝 を つい た プランク です 。 頭 から 膝 まで まっすぐ に",
+  "ratio": 0.833
+ },
+ "yoga/ja/pa1": {
+  "hash": "a279cd81ef",
+  "seconds": 6.438542,
+  "model": "gemini-3.8-live",
+  "transcript": "このまま、呼吸をつづけます。つらいときは、いつでも休んで。",
+  "ratio": 1
+ },
+ "yoga/ja/pa2": {
+  "hash": "318f472da3",
+  "seconds": 1.787417,
+  "model": "gemini-3.8-live",
+  "transcript": "四つんばい に 戻り ます 。",
+  "ratio": 0.727
+ },
+ "yoga/ja/pb0": {
+  "hash": "da53d71772",
+  "seconds": 4.168625,
+  "model": "gemini-3.8-live",
+  "transcript": "肘 を 曲げ て ゆっくり うつぶせ に なり ます 。",
+  "ratio": 0.895
+ },
+ "yoga/ja/pb1": {
+  "hash": "e291ded8c5",
+  "seconds": 2.931042,
+  "model": "gemini-3.8-live",
+  "transcript": "両手 を 胸 の 横 に 置き ます 。",
+  "ratio": 1
+ },
+ "yoga/ja/pb2": {
+  "hash": "ede36a3864",
+  "seconds": 9.850417,
+  "model": "gemini-3.8-live",
+  "transcript": "吸いながら、胸を少しだけ、前へ持ち上げます。",
+  "ratio": 1
+ },
+ "yoga/ja/pb3": {
+  "hash": "100459e3c1",
+  "seconds": 6.400083,
+  "model": "gemini-3.8-live",
+  "transcript": "吐き ながら ゆっくり おろし ます 。 腰 に 力 を 入れ すぎ ない で 。",
+  "ratio": 0.96
+ },
+ "yoga/ja/pc0": {
+  "hash": "b73b25f3b1",
+  "seconds": 4.002583,
+  "model": "gemini-3.8-live",
+  "transcript": " うつぶせのまま、両腕を前へのばします。",
+  "ratio": 1
+ },
+ "yoga/ja/pc1": {
+  "hash": "48bf9b76d6",
+  "seconds": 5.028375,
+  "model": "gemini-3.8-live",
+  "transcript": "吐き ながら 右手 と 左足 を 少し だけ 浮かせ ます 。",
+  "ratio": 1
+ },
+ "yoga/ja/pc2": {
+  "hash": "b68c015997",
+  "seconds": 5.875792,
+  "model": "gemini-3.8-live",
+  "transcript": "吸って下ろして次は反対です。高さより長さを",
+  "ratio": 0.905
+ },
+ "yoga/ja/pd0": {
+  "hash": "3934896273",
+  "seconds": 5.438667,
+  "model": "gemini-3.8-live",
+  "transcript": "手で床を押して、おしりをかかとへ。ひと休み",
+  "ratio": 0.792
+ },
+ "yoga/ja/pd1": {
+  "hash": "23c932fb71",
+  "seconds": 3.291833,
+  "model": "gemini-3.8-live",
+  "transcript": "ゆっくり息を入れます。",
+  "ratio": 0.643
+ },
+ "yoga/ja/pg1": {
+  "hash": "257c1ecef1",
+  "seconds": 1.635708,
+  "model": "gemini-3.8-live",
+  "transcript": "呼吸 を 止め ない で 。",
+  "ratio": 1
+ },
+ "yoga/ja/pg2": {
+  "hash": "9bf08080e0",
+  "seconds": 2.98275,
+  "model": "gemini-3.8-live",
+  "transcript": "肩 を 耳 から 遠く へ",
+  "ratio": 1
+ },
+ "yoga/ja/pg3": {
+  "hash": "b61d5937b6",
+  "seconds": 2.471708,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "ゆっくり、ていねいに。",
+  "ratio": 1
+ },
+ "yoga/ja/pe0": {
+  "hash": "3b5e79717a",
+  "seconds": 5.307,
+  "model": "gemini-3.8-live",
+  "transcript": "ラ ク ニ ス わ っ て 背筋 が 長 く な っ た の を 感 じ て み ま し ょ う 。",
+  "ratio": 0.769
+ },
+ "yoga/ja/pe1": {
+  "hash": "94eef08e05",
+  "seconds": 5.2475,
+  "model": "gemini-3.8-live",
+  "transcript": "お疲れ様でした。体の中心が目を覚ましましたね。",
+  "ratio": 0.783
+ },
+ "yoga/ja/z00": {
+  "hash": "435be69ab7",
+  "seconds": 5.629208,
+  "model": "gemini-3.8-live",
+  "transcript": "ほしのみなもへ、ようこそ。ここでは、なにもしなくて大丈夫です。",
+  "ratio": 1
+ },
+ "yoga/ja/z01": {
+  "hash": "1f2c0eec89",
+  "seconds": 5.626167,
+  "model": "gemini-3.8-live",
+  "transcript": "春です 一緒に 静か な 時間 を 過ごし ましょう",
+  "ratio": 0.682
+ },
+ "yoga/ja/z02": {
+  "hash": "0192519b1d",
+  "seconds": 6.014708,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "すわっても、寝てもかまいません。いちばんらくなかたちになりましょう。",
+  "ratio": 1
+ },
+ "yoga/ja/z03": {
+  "hash": "3efa127ecd",
+  "seconds": 3.906292,
+  "model": "gemini-3.8-live",
+  "transcript": "目は 閉じ て も 星 を 眺め て い て も 大丈夫 です 。",
+  "ratio": 0.9
  }
 }
