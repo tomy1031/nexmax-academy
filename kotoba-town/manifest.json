@@ -18891,10 +18891,10 @@
    "id": "yoga/en/b11",
    "who": "haru",
    "voice": "Achernar",
-   "text": "Lengthen your back, and send your hips behind you. Don't let your head drop.",
-   "displayText": "Lengthen your back, and send your hips behind you. Don't let your head drop.",
+   "text": "Make your back long, and send your hips behind you. Try not to let your head drop.",
+   "displayText": "Make your back long, and send your hips behind you. Try not to let your head drop.",
    "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
-   "hash": "b79e8584ae"
+   "hash": "6b5840a749"
   },
   {
    "id": "yoga/en/b12",
@@ -18999,10 +18999,10 @@
    "id": "yoga/en/b23",
    "who": "haru",
    "voice": "Achernar",
-   "text": "Tree Pose. Shift onto your left foot, and rest your right heel against your left ankle.",
-   "displayText": "Tree Pose. Shift onto your left foot, and rest your right heel against your left ankle.",
+   "text": "Next is Tree Pose. Shift onto your left foot, and rest your right heel against your left ankle.",
+   "displayText": "Next is Tree Pose. Shift onto your left foot, and rest your right heel against your left ankle.",
    "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
-   "hash": "582718d4d2"
+   "hash": "095f25e35b"
   },
   {
    "id": "yoga/en/b24",
@@ -19089,10 +19089,10 @@
    "id": "yoga/en/c05",
    "who": "haru",
    "voice": "Achernar",
-   "text": "I'll be on the floor, just ahead of you. No need to lift your head.",
-   "displayText": "I'll be on the floor, just ahead of you. No need to lift your head.",
+   "text": "I'll be on the floor, just ahead of you. You don't need to lift your head.",
+   "displayText": "I'll be on the floor, just ahead of you. You don't need to lift your head.",
    "style": "Speak as Haru, a yoga teacher: an adult woman with a soft, clear, warm voice. Quiet, slow and soothing, as if speaking to someone about to fall asleep.",
-   "hash": "ae434e4ef5"
+   "hash": "8f6cd508e3"
   },
   {
    "id": "yoga/en/c06",
