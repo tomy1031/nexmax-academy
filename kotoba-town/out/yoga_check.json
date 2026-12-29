@@ -1474,5 +1474,1175 @@
   "text": "Well done. Thank your body, and we will finish here.",
   "heard": "Well done. Thank your body and we will finish here.",
   "ratio": 1
+ },
+ "yoga/ja/q00": {
+  "hash": "320b1938d2",
+  "text": "くもの上へ、ようこそ。ゆっくり動く、きこうの時間です。",
+  "heard": "雲の上へ ようこそ。ゆっくり動く気候の時間です。",
+  "ratio": 0.783
+ },
+ "yoga/ja/q01": {
+  "hash": "770aa71663",
+  "text": "こんにちは。ハルです。今日は、やっつのゆっくりした動き、はちだんきんをしましょう。",
+  "heard": "こんにちは 、 はる です 。 今日 は 8 つ の ゆっくり し た 動き 、 8 だん 金 を し ましょう 。",
+  "ratio": 0.778
+ },
+ "yoga/ja/q02": {
+  "hash": "06058ac123",
+  "text": "こんにちは。ハルです。ゆっくり動いて、体をほぐしましょう。",
+  "heard": "こんにちは春です。ゆっくり動いて体をほぐしましょう。",
+  "ratio": 0.92
+ },
+ "yoga/ja/q03": {
+  "hash": "7d9f17284d",
+  "text": "足を肩のはばに開いて立ちます。ひざは、少しゆるめて。",
+  "heard": "足 を 肩 の 幅 に 開い て 立ち ます 。 膝 は 少し 緩め て 足 を 肩 の 幅 に 開い て 立ち ます 。 膝 は 少し 緩め て",
+  "ratio": 0.45
+ },
+ "yoga/ja/q04": {
+  "hash": "77598fb005",
+  "text": "頭のてっぺんが、そらへひかれるように。肩のちからは、抜きます。",
+  "heard": "頭 の てっぺん が 空 へ 引か れる よう に 肩 の 力 は 抜き ます 。",
+  "ratio": 0.778
+ },
+ "yoga/ja/q05": {
+  "hash": "4fe09de842",
+  "text": "胸の前で、大きな玉をだくように、腕をまるくします。",
+  "heard": "胸の前 で 大きな 球 を 抱く よう に 腕 を 丸く し ます 。",
+  "ratio": 0.818
+ },
+ "yoga/ja/q06": {
+  "hash": "3d47bd57ab",
+  "text": "呼吸は、鼻から、しぜんに。",
+  "heard": "呼吸 は 鼻 から 自然 に",
+  "ratio": 0.7
+ },
+ "yoga/ja/q07": {
+  "hash": "5b278de272",
+  "text": "ひざが痛いときは、浅く立ったままで大丈夫です。",
+  "heard": "膝 が 痛い 時 は 浅く 立っ た まま で 大丈夫 です 。",
+  "ratio": 0.81
+ },
+ "yoga/ja/q08": {
+  "hash": "4f49ab91a7",
+  "text": "体がゆれたら、いすの背や壁に、手をそえてください。",
+  "heard": "体 が 揺れ たら 椅子 の 背 や 壁 に 手 を 添え て ください 。",
+  "ratio": 0.818
+ },
+ "yoga/ja/q09": {
+  "hash": "c4f9ceffe2",
+  "text": "足をもどして、まっすぐ立ちます。",
+  "heard": "足を戻して真っ直ぐ立ちます。",
+  "ratio": 0.714
+ },
+ "yoga/ja/q10": {
+  "hash": "53ad82ef1f",
+  "text": "ひとつめ。両手で、空をささえます。",
+  "heard": "一つ目 両手で 空 を 支え ます 。",
+  "ratio": 0.643
+ },
+ "yoga/ja/q11": {
+  "hash": "df2c69b197",
+  "text": "吸いながら、手のひらを上に向けて、頭の上まで押し上げます。",
+  "heard": "吸い ながら 手 の ひら を 上 に 向け て 頭 の 上 まで 押し上げ ます 。",
+  "ratio": 1
+ },
+ "yoga/ja/q12": {
+  "hash": "01596ee285",
+  "text": "吐きながら、腕を横に開いて、ゆっくり下ろします。",
+  "heard": "吐きながら 腕を横に開いて ゆっくり 下ろし ます 。",
+  "ratio": 1
+ },
+ "yoga/ja/q20": {
+  "hash": "4c46e482be",
+  "text": "ふたつめ。ゆみを引きます。足を広く開いて、腰を少し落とします。",
+  "heard": "2 つ 目 弓 を 引き ます 。 足 を 広く 開い て 腰 を 少し 落とし ます 。",
+  "ratio": 0.815
+ },
+ "yoga/ja/q21": {
+  "hash": "745c6a3e04",
+  "text": "吸いながら、胸の前で、手首を重ねます。",
+  "heard": "吸いながら 胸 の 前 で 手首 を 重ね ます 。",
+  "ratio": 1
+ },
+ "yoga/ja/q22": {
+  "hash": "caa3eb77c1",
+  "text": "吐きながら、右手を横へのばして、左のひじを引きます。目は、右手の先へ。",
+  "heard": "吐きながら右手を手を横へ伸ばして、左の肘を引きます。目は右手のエ",
+  "ratio": 0.833
+ },
+ "yoga/ja/q23": {
+  "hash": "3b07539a3f",
+  "text": "吸って、まんなかへ。つぎは、左です。",
+  "heard": "設定 真ん中 へ 。 次 は 左 です 。",
+  "ratio": 0.429
+ },
+ "yoga/ja/q30": {
+  "hash": "6e6525504a",
+  "text": "みっつめ。かたほうの手を、空へ上げます。",
+  "heard": "3 つ 目 片方 の 手 を 空 へ 上げ ます 。",
+  "ratio": 0.588
+ },
+ "yoga/ja/q31": {
+  "hash": "3a8c374c3f",
+  "text": "吸いながら、右手を上へ。左手は、下へ押します。",
+  "heard": "吸いながら 右手 を 上 へ 左手 は 下 へ お し ます 。",
+  "ratio": 0.947
+ },
+ "yoga/ja/q32": {
+  "hash": "eb5f5e9764",
+  "text": "吐きながら、もどします。つぎは、左手を上へ。",
+  "heard": "吐き ながら 戻し ます 。 次 は 左手 を 上 へ 。",
+  "ratio": 0.778
+ },
+ "yoga/ja/q40": {
+  "hash": "c05a69e987",
+  "text": "よっつめ。ゆっくり、うしろをふり返ります。",
+  "heard": "4 つ 目 ゆっくり 後ろ を 振り返り ます 。",
+  "ratio": 0.667
+ },
+ "yoga/ja/q41": {
+  "hash": "a2c5a6e9c9",
+  "text": "吐きながら、手のひらを外へ向けて、右のうしろを見ます。",
+  "heard": "吐き ながら 手のひら を 外 へ 向け て 右 の 後ろ を 見 ます 。",
+  "ratio": 0.917
+ },
+ "yoga/ja/q42": {
+  "hash": "4ad60d02bf",
+  "text": "吸いながら、前へもどります。つぎは、左です。",
+  "heard": "吸いながら 前 へ 戻り ます 。 次 は 左 です 。",
+  "ratio": 0.778
+ },
+ "yoga/ja/q43": {
+  "hash": "7b551f6c32",
+  "text": "無理にまわさないで。見えるところまでで、大丈夫。",
+  "heard": "無理 に 回さ ない で 見える ところ まで で 大丈夫",
+  "ratio": 0.905
+ },
+ "yoga/ja/q50": {
+  "hash": "d318dba3d0",
+  "text": "いつつめ。体をゆらします。足を開いて、両手をももに置きます。",
+  "heard": "1 つ 目 体 を 揺らし ます 。 足 を 開い て 両手 を 腿 に 置き ます 。",
+  "ratio": 0.769
+ },
+ "yoga/ja/q51": {
+  "hash": "648de548ed",
+  "text": "吐きながら、体を右へたおします。おしりは、左へ。",
+  "heard": "吐き ながら 体 を 右 へ 倒し ます 。 お 尻 は 左 へ 。",
+  "ratio": 0.8
+ },
+ "yoga/ja/q52": {
+  "hash": "5d34a0a224",
+  "text": "吸いながら、まんなかへ。つぎは、左です。",
+  "heard": "吸いながら 真ん中 へ 。 次 は 左 です 。",
+  "ratio": 0.688
+ },
+ "yoga/ja/q53": {
+  "hash": "c6003b8cae",
+  "text": "小さなゆれで、じゅうぶんです。",
+  "heard": "小さな揺れで十分です。",
+  "ratio": 0.538
+ },
+ "yoga/ja/q60": {
+  "hash": "7e41327a10",
+  "text": "むっつめ。背中から足まで、手でなでおろします。",
+  "heard": "6 つ 目 背中 から 足 まで 手 で なで下ろし ます 。",
+  "ratio": 0.8
+ },
+ "yoga/ja/q61": {
+  "hash": "5320681525",
+  "text": "吸いながら、両手を上へ。",
+  "heard": "吸い ながら 両手 を 上え",
+  "ratio": 0.9
+ },
+ "yoga/ja/q62": {
+  "hash": "3ae63d575b",
+  "text": "吐きながら、手を背中から、足のうしろへすべらせます。ひざは、ゆるめたままで。",
+  "heard": "吐き ながら 手 を 背中 から 足 の 後ろ へ 滑ら せ ます 。 膝 は 緩め た まま で",
+  "ratio": 0.758
+ },
+ "yoga/ja/q63": {
+  "hash": "a4f2a65a7a",
+  "text": "吸いながら、ゆっくり起き上がります。",
+  "heard": "吸い ながら ゆっくり 起き上がり ます 。",
+  "ratio": 1
+ },
+ "yoga/ja/q70": {
+  "hash": "1a3ea352ef",
+  "text": "ななつめ。こぶしを、ゆっくり前へ出します。",
+  "heard": "7 つ め 、 拳 を ゆっくり 前 へ 出し ます 。",
+  "ratio": 0.722
+ },
+ "yoga/ja/q71": {
+  "hash": "084e693bcf",
+  "text": "吐きながら、右のこぶしを前へ。目は、しっかり開いて。",
+  "heard": "吐き ながら 右 の 拳 を 前 。 目 は しっかり 開け て 。",
+  "ratio": 0.773
+ },
+ "yoga/ja/q72": {
+  "hash": "d78ad2abd2",
+  "text": "吸いながら、腰へもどします。つぎは、左です。",
+  "heard": "吸いながら 腰 へ 戻し ます 。 次 は 左 です 。",
+  "ratio": 0.778
+ },
+ "yoga/ja/q80": {
+  "hash": "1378de24b0",
+  "text": "やっつめ。かかとを上げて、そっと下ろします。",
+  "heard": "8つ 目 、 かかと を 上げ て 、 そっと 下ろし ます 。",
+  "ratio": 0.842
+ },
+ "yoga/ja/q81": {
+  "hash": "7a7be07130",
+  "text": "吸いながら、かかとを上げて、背のびをします。",
+  "heard": "せい に ながら かかと を あげ て 背伸び を し ます 。",
+  "ratio": 0.8
+ },
+ "yoga/ja/q82": {
+  "hash": "fe83245d12",
+  "text": "吐きながら、ゆっくり下ろします。",
+  "heard": "吐き ながら ゆっくり 下ろし ます 。",
+  "ratio": 1
+ },
+ "yoga/ja/q90": {
+  "hash": "72de5fb8bc",
+  "text": "両手を、おなかの下のほうに重ねます。",
+  "heard": "両手 を お腹 の 下 の 方 に 重ね ます 。 両手 を お腹 の 下 の 方 に 重ね ます 。",
+  "ratio": 0.429
+ },
+ "yoga/ja/q91": {
+  "hash": "2145344364",
+  "text": "動いたあとの、あたたかさを、感じてみましょう。",
+  "heard": "動い た 後 の 暖かさ を 感じ て み ましょう 。",
+  "ratio": 0.75
+ },
+ "yoga/ja/q92": {
+  "hash": "944535b309",
+  "text": "おつかれさまでした。ゆっくりした時間を、また、いっしょに。",
+  "heard": "お疲れさまでした。ゆっくりした時間をまた一緒に",
+  "ratio": 0.76
+ },
+ "yoga/ja/q93": {
+  "hash": "6ccba399ca",
+  "text": "この形のまま、静かに立ちます。疲れたら、腕を下げて大丈夫。",
+  "heard": "この形のまま静かに立ちます。疲れたら腕を下げて大丈夫。",
+  "ratio": 1
+ },
+ "yoga/ja/q94": {
+  "hash": "f2d5dc3051",
+  "text": "足のうらで、じめんを感じてみましょう。",
+  "heard": "足 の 裏 で 地面 を 感じ て み ましょう 。",
+  "ratio": 0.706
+ },
+ "yoga/ja/q95": {
+  "hash": "dbd92ad128",
+  "text": "くもが流れるのを、ながめましょう。",
+  "heard": "雲が流れるのを 眺めましょう。",
+  "ratio": 0.733
+ },
+ "yoga/ja/q96": {
+  "hash": "67ffd57979",
+  "text": "体を、さゆうにゆっくりまわします。腕は、体についてくるだけ。",
+  "heard": "体 を 左右 に ゆっくり 回し ます 。 腕 は 体 に つい て くる だけ 。",
+  "ratio": 0.808
+ },
+ "yoga/ja/q97": {
+  "hash": "032e0a53e3",
+  "text": "ひざをゆるめて、らくに、らくに。",
+  "heard": "ヒード を 緩め て 楽 に 楽 に",
+  "ratio": 0.385
+ },
+ "yoga/ja/x01": {
+  "hash": "a9e33b6bdc",
+  "text": "こんにちは。ハルです。たいきょくけんの、きほんの動きを、ゆっくりしてみましょう。",
+  "heard": "こんにちは 。 はるです 。 対極 権 の 基本 の 動き を ゆっくり し て み ましょう 。",
+  "ratio": 0.657
+ },
+ "yoga/ja/x02": {
+  "hash": "a66ac587ca",
+  "text": "水の中を動くように、ゆっくりと。",
+  "heard": "水 の 中 を 動く よう に ゆっくり と",
+  "ratio": 1
+ },
+ "yoga/ja/x10": {
+  "hash": "947c6fad6a",
+  "text": "はじまりの動きです。吸いながら、両腕を、肩の高さまで上げます。",
+  "heard": "始まりの動きです。 吸いながら 両腕を 肩の高さまで上げます。",
+  "ratio": 0.926
+ },
+ "yoga/ja/x11": {
+  "hash": "77221d2984",
+  "text": "吐きながら、ひざをゆるめて、手のひらで、みなもをおさえるように下ろします。",
+  "heard": "吐きながら、膝を緩めて、手のひらで、水面を抑えるように下ろします。",
+  "ratio": 0.727
+ },
+ "yoga/ja/x20": {
+  "hash": "3743fb83f3",
+  "text": "くもの手です。右手は顔の前、左手はおなかの前に。",
+  "heard": "雲 の 手 です 。 右手 は 顔 の 前 、 左手 は お腹 の 前 に 。",
+  "ratio": 0.81
+ },
+ "yoga/ja/x21": {
+  "hash": "a33cf814a4",
+  "text": "腰をまわしながら、上の手と下の手を、ゆっくり入れかえます。",
+  "heard": "腰 を 回し ながら 上 の 手 と 下 の 手 を ゆっくり 入れ替え ます 。",
+  "ratio": 0.885
+ },
+ "yoga/ja/x22": {
+  "hash": "07839b033d",
+  "text": "腕ではなく、腰から動きます。",
+  "heard": "腕 で は なく 腰 から 動き ます 。",
+  "ratio": 1
+ },
+ "yoga/ja/x30": {
+  "hash": "33eafc0f46",
+  "text": "うまのたてがみを、分ける動きです。体の左で、大きな玉をだきます。",
+  "heard": "馬 の 縦髪 を 分ける 動き です 。 体 の 左 で 大きな 球 を 抱き ます 。",
+  "ratio": 0.714
+ },
+ "yoga/ja/x31": {
+  "hash": "cf6f4f8806",
+  "text": "吐きながら、右足をいっぽ前へ。右手は目の高さへ、左手は腰の横へ。",
+  "heard": "吐きながら 右足 を 1 歩 前 へ 右手 は 目 の 高 さ へ 左手 は 腰 の 横 へ",
+  "ratio": 0.893
+ },
+ "yoga/ja/x32": {
+  "hash": "7106b55184",
+  "text": "吸いながら、足をもどして、反対側で玉をだきます。",
+  "heard": "吸いながら足を戻して反対側で球を抱きます。",
+  "ratio": 0.81
+ },
+ "yoga/ja/x40": {
+  "hash": "3a3d837419",
+  "text": "しろいつるが、はねを広げる動きです。",
+  "heard": "白い鶴 が 羽 を 広げる 動き です 。",
+  "ratio": 0.625
+ },
+ "yoga/ja/x41": {
+  "hash": "aa6f496011",
+  "text": "吸いながら、右手を頭の横へ、左手を腰の横へ。左のつま先を、軽く前につきます。",
+  "heard": "吸いながら 右手 を 頭 の 横 へ 左手 を 腰 の 横 へ 左 の つま先 を 軽く 前 に つき ます 。",
+  "ratio": 1
+ },
+ "yoga/ja/x42": {
+  "hash": "c2d7394f0e",
+  "text": "吐きながら、下ろします。つぎは、反対です。",
+  "heard": "吐き ながら 下ろし ます 。 次 は 反対 です 。",
+  "ratio": 0.882
+ },
+ "yoga/ja/x90": {
+  "hash": "b071a60526",
+  "text": "最後に、もういちど、両腕を上げて、ゆっくり下ろします。",
+  "heard": "最後 に もう 一度 両腕 を 上げ て ゆっくり 下ろし ます 。",
+  "ratio": 0.87
+ },
+ "yoga/ja/p00": {
+  "hash": "e344e0d2fc",
+  "text": "しおかぜのスタジオへ、ようこそ。おなかと背中を、ていねいに動かしましょう。",
+  "heard": "潮風のスタジオへ ようこそ お腹 と 背中 を 丁寧 に 動かし ましょう 。",
+  "ratio": 0.697
+ },
+ "yoga/ja/p01": {
+  "hash": "3074722aee",
+  "text": "こんにちは。ハルです。今日はピラティスで、体の中心を目ざめさせましょう。",
+  "heard": "こんにちは 。 はる です 。 今日 は ピラティス で 体 の 中心 を 目覚め させ ましょう 。",
+  "ratio": 0.906
+ },
+ "yoga/ja/pf1": {
+  "hash": "0ec9ac2050",
+  "text": "こんにちは。ハルです。今日は、おなかのまわりを、ていねいに使いましょう。",
+  "heard": "こんにちは はるです 今日 は お腹 の まわり を 丁寧 に 使い ましょう",
+  "ratio": 0.742
+ },
+ "yoga/ja/pf2": {
+  "hash": "5b4918dbaa",
+  "text": "こんにちは。ハルです。今日は、背中を長くして、姿勢をととのえましょう。",
+  "heard": "こんにちは 。 春 です 。 今日 は 背中 を 長く し て 姿勢 を 整え ましょう 。",
+  "ratio": 0.833
+ },
+ "yoga/ja/pf3": {
+  "hash": "8272c51c2b",
+  "text": "こんにちは。ハルです。今日は、おしりと足を、ゆっくり使いましょう。",
+  "heard": "こんにちは。はるです。今日は、おしりと足をゆっくり使いましょう。",
+  "ratio": 0.929
+ },
+ "yoga/ja/p02": {
+  "hash": "890954bcab",
+  "text": "いきは、鼻から吸って、口から、ほそく長く吐きます。",
+  "heard": "息 は 鼻 から 吸っ て 口 から 細く 長く 吐き ます 。",
+  "ratio": 0.81
+ },
+ "yoga/ja/p03": {
+  "hash": "c7a8dcfe12",
+  "text": "吐くときに、おへそを背中へ、そっと近づけます。",
+  "heard": "吐く とき に お へそ 背中 へ そっと 近づけ ます 。",
+  "ratio": 0.95
+ },
+ "yoga/ja/p04": {
+  "hash": "e3d58f7fc5",
+  "text": "首や腰が痛いときは、すぐに止めてください。",
+  "heard": "くびや腰が痛いときはすぐに止めてください。",
+  "ratio": 0.9
+ },
+ "yoga/ja/p06": {
+  "hash": "1573dd79a8",
+  "text": "にんしんちゅうの方や、けがのある方は、先においしゃさんに聞いてください。",
+  "heard": "妊娠 中 の 方 や 怪我 の ある 方 は 先 に お 医者 さん に 聞い て ください 。",
+  "ratio": 0.636
+ },
+ "yoga/ja/p10": {
+  "hash": "1a0b770fa1",
+  "text": "おしりを持ち上げる、ブリッジです。ひざを立てて、腕は体の横に。",
+  "heard": "お尻を持ち上げるブリッジです。膝を立てて腕は体の横に",
+  "ratio": 0.852
+ },
+ "yoga/ja/p11": {
+  "hash": "1526978778",
+  "text": "吐きながら、背中を下から順にはがして、おしりを持ち上げます。",
+  "heard": "吐きながら背中を下から順に剥がしてお尻を持ち上げます",
+  "ratio": 0.889
+ },
+ "yoga/ja/p12": {
+  "hash": "f5ad5c2bad",
+  "text": "吸って、そのまま。吐きながら、背中を上から順に、床へもどします。",
+  "heard": "吸って その まま 吐き ながら 背中 を 上 から 順 に 床 へ 戻し ます 。",
+  "ratio": 0.926
+ },
+ "yoga/ja/p20": {
+  "hash": "289bee5760",
+  "text": "頭を持ち上げる動きです。両手を、頭のうしろで組みます。",
+  "heard": "頭 を 持ち上げる 動き です 。 両手 を 頭 の",
+  "ratio": 0.667
+ },
+ "yoga/ja/p21": {
+  "hash": "a8027cd193",
+  "text": "吐きながら、頭と肩を、少し持ち上げます。おへそを見るように。",
+  "heard": "吐き ながら 頭 と 肩 を 少し 持ち上げ ます お へそ を 見る よう に",
+  "ratio": 1
+ },
+ "yoga/ja/p22": {
+  "hash": "d28b5c4717",
+  "text": "吸いながら、ゆっくり下ろします。頭の重さは、手にあずけて。",
+  "heard": "吸いながらゆっくり下ろします 。頭の重さは手に預けて",
+  "ratio": 0.92
+ },
+ "yoga/ja/p30": {
+  "hash": "7f4bee151f",
+  "text": "ハンドレッドです。ひざを曲げたまま、両足を持ち上げます。",
+  "heard": "ハンドレッド です 。 膝 を 曲げ た まま 両足 を 持ち上げ ます 。",
+  "ratio": 0.92
+ },
+ "yoga/ja/p31": {
+  "hash": "ee8db4669e",
+  "text": "頭を少し上げて、腕を小さく、じょうげに動かします。",
+  "heard": "頭 を 少し 上げ て 腕 を 小さく 上下 に 動かし ます 。",
+  "ratio": 0.818
+ },
+ "yoga/ja/p32": {
+  "hash": "82f3636f74",
+  "text": "いつつ数えて吸って、いつつ数えて吐きます。",
+  "heard": "5 つ 数え て すっ て 5 つ 数え て 吐き ます 。",
+  "ratio": 0.737
+ },
+ "yoga/ja/p33": {
+  "hash": "d0bfccd0f6",
+  "text": "首がつらいときは、頭を床に置いたままで。",
+  "heard": "首 が つらい 時 は 頭 を 床 に 置い た まま で",
+  "ratio": 0.889
+ },
+ "yoga/ja/p34": {
+  "hash": "7e9c122b56",
+  "text": "足を下ろして、ひと休みします。",
+  "heard": "足を 下ろし て 人休み し ます 。",
+  "ratio": 0.846
+ },
+ "yoga/ja/p40": {
+  "hash": "24954a245c",
+  "text": "かたあしずつのばす動きです。ひざを曲げたまま、両足を持ち上げます。",
+  "heard": "片足 ずつ 伸ばす 動き です 。 膝 を 曲げ た まま 両足 を 持ち上げ ます 。",
+  "ratio": 0.767
+ },
+ "yoga/ja/p41": {
+  "hash": "632cc86376",
+  "text": "吐きながら、右のひざをかかえて、左足を遠くへのばします。",
+  "heard": "吐きながら 右 の 膝 を 抱え て 左足 を 遠く へ 伸ばし ます 。",
+  "ratio": 0.8
+ },
+ "yoga/ja/p42": {
+  "hash": "e3541f0cb4",
+  "text": "吸って入れかえて、吐きながら、反対の足をのばします。",
+  "heard": "吸って入れ替え て 吐き ながら 反対 の 足 を 伸ばし ます 。",
+  "ratio": 0.913
+ },
+ "yoga/ja/p50": {
+  "hash": "9c11d0861b",
+  "text": "足で、空にえんをかきます。右足を、天井へのばします。",
+  "heard": "足で空 に 円 を 描き ます 。 右足 を 天井 へ 伸ばし ます 。",
+  "ratio": 0.818
+ },
+ "yoga/ja/p51": {
+  "hash": "9e83a7b853",
+  "text": "腰は動かさずに、小さなえんを、ゆっくりかきます。",
+  "heard": "腰 は 動かさずに 小さな 円 を ゆっくり 書き ます 。",
+  "ratio": 0.857
+ },
+ "yoga/ja/p52": {
+  "hash": "552a574f14",
+  "text": "反対です。左足を、天井へのばします。",
+  "heard": "反対 です 。 左足 を 天井 へ 伸ばし ます 。",
+  "ratio": 0.933
+ },
+ "yoga/ja/p60": {
+  "hash": "93b3f75978",
+  "text": "ひざを立ててすわって、両腕を前へのばします。",
+  "heard": "膝を立てて座って 両腕を前へ伸ばします",
+  "ratio": 0.75
+ },
+ "yoga/ja/p61": {
+  "hash": "585e874d1f",
+  "text": "吐きながら、背中を丸めて、うしろへたおれます。できるところまで。",
+  "heard": "吐き ながら 背中 を 丸め て 後ろ へ 倒れ ます 。 できる ところ まで 。",
+  "ratio": 0.857
+ },
+ "yoga/ja/p62": {
+  "hash": "a5e216c5c4",
+  "text": "吸って、そのまま。吐きながら、もどります。",
+  "heard": "吸って。そのまま。吐きながら戻ります。",
+  "ratio": 0.882
+ },
+ "yoga/ja/p70": {
+  "hash": "ce7b4af18b",
+  "text": "すわったまま、両腕を横に広げます。背すじを、長く。",
+  "heard": "座っ た まま 両腕 を 横 に 広げ ます 。 背筋 を 長く",
+  "ratio": 0.81
+ },
+ "yoga/ja/p71": {
+  "hash": "4996efce6f",
+  "text": "吐きながら、胸から、右へまわります。",
+  "heard": "吐き ながら 胸 から 右 へ 回り ます 。",
+  "ratio": 0.867
+ },
+ "yoga/ja/p72": {
+  "hash": "f6dfc47beb",
+  "text": "吸って、まんなかへ。つぎは、左へ。",
+  "heard": "吸っ て 真ん中 へ 次 は 左 へ",
+  "ratio": 0.615
+ },
+ "yoga/ja/p80": {
+  "hash": "0e3b903bae",
+  "text": "体の右を下にして、横になります。頭は、のばした腕にのせます。",
+  "heard": "体 の 握り を 下 に し て 横 に なり ます 。 頭 は 伸ばし た 腕 に 乗せ ます 。",
+  "ratio": 0.852
+ },
+ "yoga/ja/p81": {
+  "hash": "8ed6b72db4",
+  "text": "吐きながら、上の足を、ゆっくり持ち上げます。",
+  "heard": "吐き ながら 上 の 足 を ゆっくり 持ち上げ ます 。",
+  "ratio": 1
+ },
+ "yoga/ja/p82": {
+  "hash": "8ac5ad22c1",
+  "text": "吸いながら、ゆっくり下ろします。体は、いっぽんの線のように。",
+  "heard": "吸いながらゆっくり下ろします。体は一本の線のように",
+  "ratio": 0.846
+ },
+ "yoga/ja/p84": {
+  "hash": "731e71b222",
+  "text": "あおむけにもどって、反対を向きます。",
+  "heard": "仰向け に 戻っ て 反対 を 向き ます 。",
+  "ratio": 0.688
+ },
+ "yoga/ja/p85": {
+  "hash": "ade2dd1f4a",
+  "text": "体の左を下にして、横になります。",
+  "heard": "体 の 左 を 下 に し て 横 に なり ます 。",
+  "ratio": 1
+ },
+ "yoga/ja/p91": {
+  "hash": "d7a1ebc159",
+  "text": "吐きながら、右手を前へ、左足をうしろへ、長くのばします。",
+  "heard": "吐き ながら 右手 を 前 へ 左足 を 後ろ へ 長く 伸ばし ます 。",
+  "ratio": 0.875
+ },
+ "yoga/ja/p92": {
+  "hash": "f3347ba5a9",
+  "text": "吸いながら、もどします。つぎは、左手と右足です。",
+  "heard": "吸いながら戻します。 次は左手と右足です。",
+  "ratio": 0.8
+ },
+ "yoga/ja/p93": {
+  "hash": "b74a163c65",
+  "text": "腰がそらないように、おなかを軽く引き上げます。",
+  "heard": "腰 が そら ない よう に 、 おなか を 軽く 引き上げ ます 。",
+  "ratio": 1
+ },
+ "yoga/ja/pa0": {
+  "hash": "c58cdc6f72",
+  "text": "ひざをついた、プランクです。頭からひざまで、まっすぐに。",
+  "heard": "膝 を つい た プランク です 。 頭 から 膝 まで まっすぐ に",
+  "ratio": 0.833
+ },
+ "yoga/ja/pa1": {
+  "hash": "a279cd81ef",
+  "text": "このまま、呼吸をつづけます。つらいときは、いつでも休んで。",
+  "heard": "このまま 呼吸 を 続け ます 。 辛い 時 は いつ で も 休ん で 、",
+  "ratio": 0.76
+ },
+ "yoga/ja/pa2": {
+  "hash": "318f472da3",
+  "text": "よつんばいに、もどります。",
+  "heard": "四つん這いに戻ります。",
+  "ratio": 0.636
+ },
+ "yoga/ja/pb0": {
+  "hash": "da53d71772",
+  "text": "ひじを曲げて、ゆっくり、うつぶせになります。",
+  "heard": "肘 を 曲げ て ゆっくり うつぶせ に なり ます 。",
+  "ratio": 0.895
+ },
+ "yoga/ja/pb1": {
+  "hash": "e291ded8c5",
+  "text": "両手を、胸の横に置きます。",
+  "heard": "両手 を 胸 の 横 に おき ます 。",
+  "ratio": 0.909
+ },
+ "yoga/ja/pb2": {
+  "hash": "ede36a3864",
+  "text": "吸いながら、胸を少しだけ、前へ持ち上げます。",
+  "heard": "吸いながら 胸を 少し だけ 前 へ 持ち上げ ます 。 吸い ながら 胸 を 少し だけ 前 へ 持ち上げ ます 。",
+  "ratio": 0.5
+ },
+ "yoga/ja/pb3": {
+  "hash": "100459e3c1",
+  "text": "吐きながら、ゆっくり下ろします。腰に、力を入れすぎないで。",
+  "heard": "吐きながらゆっくり下ろします。 腰に力を入れすぎないで、",
+  "ratio": 1
+ },
+ "yoga/ja/pc0": {
+  "hash": "b73b25f3b1",
+  "text": "うつぶせのまま、両腕を前へのばします。",
+  "heard": "うつぶせのまま両腕を前へ伸ばします。",
+  "ratio": 0.941
+ },
+ "yoga/ja/pc1": {
+  "hash": "48bf9b76d6",
+  "text": "吐きながら、右手と左足を、少しだけ浮かせます。",
+  "heard": "吐きながら右手と左足を少しだけ浮かせます。",
+  "ratio": 1
+ },
+ "yoga/ja/pc2": {
+  "hash": "b68c015997",
+  "text": "吸って下ろして、つぎは反対です。高さより、長さを。",
+  "heard": "吸って下ろして 次 は 反対 です 。 高 さ より 長 さ を",
+  "ratio": 0.905
+ },
+ "yoga/ja/pd0": {
+  "hash": "3934896273",
+  "text": "手で床を押して、おしりをかかとへ。ひと休みしましょう。",
+  "heard": "手 で 床 を 押し て お 尻 を かかと へ 人休み し ましょう 。",
+  "ratio": 0.833
+ },
+ "yoga/ja/pd1": {
+  "hash": "23c932fb71",
+  "text": "背中に、ゆっくりいきを入れます。",
+  "heard": "背中 に ゆっくり 息 を 入れ ます 。",
+  "ratio": 0.857
+ },
+ "yoga/ja/pg1": {
+  "hash": "257c1ecef1",
+  "text": "呼吸を、止めないで。",
+  "heard": "呼吸 を 止め ない で 。",
+  "ratio": 1
+ },
+ "yoga/ja/pg2": {
+  "hash": "9bf08080e0",
+  "text": "肩を、耳から遠くへ。",
+  "heard": "肩 を 耳 から 遠く へ",
+  "ratio": 1
+ },
+ "yoga/ja/pg3": {
+  "hash": "b61d5937b6",
+  "text": "ゆっくり、ていねいに。",
+  "heard": "ゆっくり 丁寧 に",
+  "ratio": 0.556
+ },
+ "yoga/ja/pe0": {
+  "hash": "3b5e79717a",
+  "text": "らくにすわって、背すじが長くなったのを、感じてみましょう。",
+  "heard": "ラク に 座っ て 背筋 が 長く なっ た の を 感じ て み ましょ う 。",
+  "ratio": 0.769
+ },
+ "yoga/ja/pe1": {
+  "hash": "94eef08e05",
+  "text": "おつかれさまでした。体の中心が、目をさましましたね。",
+  "heard": "お疲れ様でした。身体の中心が目を覚ましましたね。",
+  "ratio": 0.783
+ },
+ "yoga/ja/z00": {
+  "hash": "435be69ab7",
+  "text": "ほしのみなもへ、ようこそ。ここでは、なにもしなくて大丈夫です。",
+  "heard": "星の泉 へ ようこそ 。 ここ で は 何 も し なく て 大丈夫 です 。",
+  "ratio": 0.741
+ },
+ "yoga/ja/z01": {
+  "hash": "1f2c0eec89",
+  "text": "ハルです。いっしょに、静かな時間をすごしましょう。",
+  "heard": "하루데스. 一緒に 静か な 時間 を 過ごし ましょ う 。",
+  "ratio": 0.591
+ },
+ "yoga/ja/z02": {
+  "hash": "0192519b1d",
+  "text": "すわっても、寝てもかまいません。いちばんらくなかたちになりましょう。",
+  "heard": "座っても寝ても構いません。一番楽な形になりましょう。",
+  "ratio": 0.581
+ },
+ "yoga/ja/z03": {
+  "hash": "3efa127ecd",
+  "text": "目は、閉じても、星をながめていても、大丈夫です。",
+  "heard": "目は 閉じて も 星を 眺めて いて も 大丈夫 です 。",
+  "ratio": 0.9
+ },
+ "yoga/ja/z10": {
+  "hash": "0ccc56d28c",
+  "text": "体のあちこちへ、順番に、気持ちを向けていきます。",
+  "heard": "からだ の あちこち へ 順番 に 気持ち を 向け て いき ます 。",
+  "ratio": 0.87
+ },
+ "yoga/ja/z11": {
+  "hash": "eeefbc48e2",
+  "text": "まず、足のうら。あたたかいか、つめたいか、ただ感じてみます。",
+  "heard": "まず、足の裏、温かいか冷たいか、ただ、感じてみます。",
+  "ratio": 0.72
+ },
+ "yoga/ja/z12": {
+  "hash": "cc427beb52",
+  "text": "あしくび、ふくらはぎ、ひざへ。ちからが入っていたら、そっと抜きます。",
+  "heard": "足首 ふくらはぎ 膝 へ 力 が 入っ て い たら そっと 抜き ます 。",
+  "ratio": 0.69
+ },
+ "yoga/ja/z13": {
+  "hash": "247e1c612a",
+  "text": "ももと、おしり。あずけた体の重さを、感じます。",
+  "heard": "もも と お 尻 預け た 体 の 重 さ を 感じ ます 。",
+  "ratio": 0.789
+ },
+ "yoga/ja/z14": {
+  "hash": "9b9cb03c41",
+  "text": "おなか。吸うとふくらんで、吐くとしずみます。",
+  "heard": "お腹 、 スー と 膨らん で 、 吐く と 沈み ます 。",
+  "ratio": 0.579
+ },
+ "yoga/ja/z15": {
+  "hash": "f440985b26",
+  "text": "腰と、背中。すっかり、あずけてしまいましょう。",
+  "heard": "腰 と 背中 しっかり 預け て しまい ましょう 。",
+  "ratio": 0.842
+ },
+ "yoga/ja/z16": {
+  "hash": "0066768714",
+  "text": "胸。呼吸のたびに、静かに動いています。",
+  "heard": "胸 呼吸 の たび に 静か に 動い て い ます 。",
+  "ratio": 1
+ },
+ "yoga/ja/z17": {
+  "hash": "45a62dd337",
+  "text": "手の指、手のひら、腕。だんだん、重たくなっていきます。",
+  "heard": "手の指 手のひら 腕 だんだん 重たくなっていきます",
+  "ratio": 1
+ },
+ "yoga/ja/z18": {
+  "hash": "2142abadcf",
+  "text": "肩と、首。今日も、よくがんばりましたね。",
+  "heard": "肩と首\n\n今日もよく頑張りましたね",
+  "ratio": 0.813
+ },
+ "yoga/ja/z19": {
+  "hash": "e9aad78349",
+  "text": "あご、ほほ、まぶた、おでこ。顔ぜんぶを、ゆるめます。",
+  "heard": "あご　ほほ　まぶた　おでこ　顔全部を緩めます",
+  "ratio": 0.75
+ },
+ "yoga/ja/z1a": {
+  "hash": "f7c0b5e47d",
+  "text": "体ぜんぶが、ひとつになって、呼吸しています。",
+  "heard": "体 全部 が 1 つ に なっ て 呼吸 し て い ます 。",
+  "ratio": 0.737
+ },
+ "yoga/ja/z20": {
+  "hash": "4bf5a77001",
+  "text": "呼吸を、数えます。吐くたびに、ひとつ、ふたつ、と、とおまで。",
+  "heard": "呼吸 を 数え ます 。 吐く たび に 1 つ 2 つ と 10 まで",
+  "ratio": 0.739
+ },
+ "yoga/ja/z21": {
+  "hash": "68c5e9dd50",
+  "text": "とちゅうでわからなくなったら、またひとつから。それで大丈夫。",
+  "heard": "途中 で 分から なく なっ たら また 1 つ から それ で 大丈夫 。",
+  "ratio": 0.741
+ },
+ "yoga/ja/z22": {
+  "hash": "3aecc39282",
+  "text": "ここからは、心の中で、数えてみましょう。",
+  "heard": "ここからは心の中で数えてみましょう。",
+  "ratio": 1
+ },
+ "yoga/ja/n1": {
+  "hash": "a6b88a38b3",
+  "text": "ひとつ。",
+  "heard": "1 つ",
+  "ratio": 0.333
+ },
+ "yoga/ja/n2": {
+  "hash": "67e08cab65",
+  "text": "ふたつ。",
+  "heard": "ふたつ",
+  "ratio": 1
+ },
+ "yoga/ja/n3": {
+  "hash": "39345e180e",
+  "text": "みっつ。",
+  "heard": "み つ",
+  "ratio": 0.667
+ },
+ "yoga/ja/n4": {
+  "hash": "467ce07e7b",
+  "text": "よっつ。",
+  "heard": "よっつ",
+  "ratio": 1
+ },
+ "yoga/ja/n5": {
+  "hash": "a63f378440",
+  "text": "いつつ。",
+  "heard": "5つ",
+  "ratio": 0.333
+ },
+ "yoga/ja/n6": {
+  "hash": "e61da11a3d",
+  "text": "むっつ。",
+  "heard": "6 つ",
+  "ratio": 0.333
+ },
+ "yoga/ja/n7": {
+  "hash": "3fac2d671a",
+  "text": "ななつ。",
+  "heard": "ナ ナ ツ",
+  "ratio": 0
+ },
+ "yoga/ja/n8": {
+  "hash": "ad079e8f4a",
+  "text": "やっつ。",
+  "heard": "やっつ",
+  "ratio": 1
+ },
+ "yoga/ja/n9": {
+  "hash": "1ed8c13e53",
+  "text": "ここのつ。",
+  "heard": "ここのつ",
+  "ratio": 1
+ },
+ "yoga/ja/n10": {
+  "hash": "f54198380d",
+  "text": "とお。",
+  "heard": "とー",
+  "ratio": 0.5
+ },
+ "yoga/ja/z30": {
+  "hash": "9132300200",
+  "text": "しかくい呼吸です。よっつ吸って、よっつ止めて、よっつ吐いて、よっつ止めます。",
+  "heard": "四角呼吸です。4つ吸って、4つ止めて、4つ吐いて、4つ止めます。",
+  "ratio": 0.636
+ },
+ "yoga/ja/z31": {
+  "hash": "b8a11534bc",
+  "text": "苦しくなったら、止めないで、ふつうに呼吸してください。",
+  "heard": "苦しくなったら止めないで普通に呼吸してください",
+  "ratio": 0.875
+ },
+ "yoga/ja/z32": {
+  "hash": "dd901a27b1",
+  "text": "とめて。",
+  "heard": "とめて",
+  "ratio": 1
+ },
+ "yoga/ja/z40": {
+  "hash": "29250a6bca",
+  "text": "やさしい言葉を、心の中で、くり返します。",
+  "heard": "優しい 言葉 を 心 の 中 で 繰り返し ます 。",
+  "ratio": 0.824
+ },
+ "yoga/ja/z41": {
+  "hash": "9bee114f6e",
+  "text": "まず、自分へ。わたしが、おだやかでありますように。",
+  "heard": "まず 自分へ\n私が穏やかでありますように",
+  "ratio": 0.762
+ },
+ "yoga/ja/z42": {
+  "hash": "33067a57a9",
+  "text": "わたしが、元気でいられますように。",
+  "heard": "私が元気でいられますように",
+  "ratio": 0.8
+ },
+ "yoga/ja/z43": {
+  "hash": "9a706249c1",
+  "text": "つぎに、大切な人を、思いうかべます。",
+  "heard": "次に大切な人を思い浮かべます",
+  "ratio": 0.8
+ },
+ "yoga/ja/z44": {
+  "hash": "1b14698b22",
+  "text": "あなたが、おだやかでありますように。",
+  "heard": "あなたが穏やかでありますように。",
+  "ratio": 0.875
+ },
+ "yoga/ja/z45": {
+  "hash": "247fa298e1",
+  "text": "あなたが、元気でいられますように。",
+  "heard": "あなたが元気でいられますように",
+  "ratio": 1
+ },
+ "yoga/ja/z46": {
+  "hash": "198deb7bcd",
+  "text": "最後に、このそらのしたの、すべての人へ。",
+  "heard": "最後 に この 空 の 下 の すべて の 人 へ",
+  "ratio": 0.765
+ },
+ "yoga/ja/z47": {
+  "hash": "b4be69afc0",
+  "text": "みんなが、おだやかでありますように。",
+  "heard": "みんなが穏やかでありますように",
+  "ratio": 0.875
+ },
+ "yoga/ja/z50": {
+  "hash": "8ae3a71bbd",
+  "text": "考えごとがうかんだら、流れ星のように、見送りましょう。",
+  "heard": "考え事 が 浮かん だら 、 流れ星 の よう に 見送り ましょ う 。",
+  "ratio": 0.875
+ },
+ "yoga/ja/z51": {
+  "hash": "e0dc5ad6ea",
+  "text": "気がついたら、ただ、呼吸にもどります。",
+  "heard": "気がついたらただ呼吸に戻ります",
+  "ratio": 0.875
+ },
+ "yoga/ja/z52": {
+  "hash": "ec7081705f",
+  "text": "しばらく、静かな時間をつづけます。",
+  "heard": "しばらく静かな時間を続けます",
+  "ratio": 0.867
+ },
+ "yoga/ja/z90": {
+  "hash": "5324be3a66",
+  "text": "ゆっくり、もどってきます。手と足の指を、動かしてみましょう。",
+  "heard": "ゆっくり戻ってきましょう\n手と足の指を動かしてみましょう",
+  "ratio": 0.852
+ },
+ "yoga/ja/z91": {
+  "hash": "444a4da70d",
+  "text": "大きく吸って、長く吐きます。",
+  "heard": "大きく吸って、長く吐きます。",
+  "ratio": 1
+ },
+ "yoga/ja/z92": {
+  "hash": "9ca6702528",
+  "text": "この静けさを、どうぞ、持って帰ってください。",
+  "heard": "この静けさをどうぞ持って帰ってください。",
+  "ratio": 1
+ },
+ "yoga/ja/z93": {
+  "hash": "4b2f331879",
+  "text": "このまま、眠って大丈夫です。おやすみなさい。",
+  "heard": "このまま眠って大丈夫です。おやすみなさい。",
+  "ratio": 1
+ },
+ "yoga/en/q00": {
+  "hash": "1916047c83",
+  "text": "Welcome above the clouds. This is a time for slow, gentle qigong.",
+  "heard": "Welcome above the clouds. This is a time for slow, gentle Qigong.",
+  "ratio": 1
+ },
+ "yoga/en/q01": {
+  "hash": "67a99af851",
+  "text": "Hello, I'm Haru. Today we'll do the Eight Brocades, eight slow qigong movements.",
+  "heard": "Hello. I'm Haru. Today we'll do the eight brocades, eight slow Qi Gong movements.",
+  "ratio": 1
+ },
+ "yoga/en/q02": {
+  "hash": "665a9792c4",
+  "text": "Hello, I'm Haru. Let's loosen the body with slow, easy movement.",
+  "heard": "Hello. I'm Haru. Let's loosen the body with slow easy movements.",
+  "ratio": 0.98
+ },
+ "yoga/en/q03": {
+  "hash": "fd5b31ec32",
+  "text": "Stand with your feet shoulder-width apart. Keep your knees a little soft.",
+  "heard": "Stand with your feet shoulder-width apart. Keep your knees a little soft.",
+  "ratio": 1
+ },
+ "yoga/en/q04": {
+  "hash": "2a2b8501d6",
+  "text": "Feel the top of your head float toward the sky. Let your shoulders drop.",
+  "heard": "Feel the top of your head float toward the sky. Let your shoulders drop.",
+  "ratio": 1
+ },
+ "yoga/en/q05": {
+  "hash": "c287432566",
+  "text": "Round your arms in front of your chest, as if you were hugging a big ball.",
+  "heard": "Round your arms in front of your chest as if you were hugging a big ball",
+  "ratio": 1
+ },
+ "yoga/en/q06": {
+  "hash": "05ebf93750",
+  "text": "Breathe naturally, through your nose.",
+  "heard": "Breathe naturally through your nose",
+  "ratio": 1
+ },
+ "yoga/en/q07": {
+  "hash": "0a2ce4d9e7",
+  "text": "If your knees are sore, stay higher. That is just fine.",
+  "heard": "If your knees are sore, stay higher. That is just fine.",
+  "ratio": 1
+ },
+ "yoga/en/q08": {
+  "hash": "6a480018f8",
+  "text": "If you wobble, rest a hand on a chair or a wall.",
+  "heard": "If you wobble, rest a hand on a chair.",
+  "ratio": 0.8
+ },
+ "yoga/en/q09": {
+  "hash": "d707a3a999",
+  "text": "Bring your feet back, and stand tall.",
+  "heard": "Bring your feet back and stand tall",
+  "ratio": 1
+ },
+ "yoga/en/q10": {
+  "hash": "ba612d27cc",
+  "text": "Number one. Hold up the sky with both hands.",
+  "heard": "Number one. Hold up the sky with both hands.",
+  "ratio": 1
+ },
+ "yoga/en/q11": {
+  "hash": "376a5a1fac",
+  "text": "Breathe in, turn your palms up, and press them high above your head.",
+  "heard": "Breathe in, turn your palms up, and press them high above your head.",
+  "ratio": 1
+ },
+ "yoga/en/q20": {
+  "hash": "bf44611971",
+  "text": "Number two. Draw the bow. Step your feet wide, and sink down a little.",
+  "heard": "Number two, Draw the bow. Step your feet wide and sink down a little.",
+  "ratio": 1
+ },
+ "yoga/en/q21": {
+  "hash": "23336932ad",
+  "text": "Breathe in, and cross your wrists in front of your chest.",
+  "heard": "Breathe in and cross your wrists in front of your chest.",
+  "ratio": 1
+ },
+ "yoga/en/q23": {
+  "hash": "19532818c9",
+  "text": "Breathe in, back to the center. Next, the left.",
+  "heard": "Breathe in, back to the center, next, the left.",
+  "ratio": 1
+ },
+ "yoga/en/q30": {
+  "hash": "754e36376e",
+  "text": "Number three. Raise one hand to the sky.",
+  "heard": "Number three. Raise one hand to the sky.",
+  "ratio": 1
+ },
+ "yoga/en/q31": {
+  "hash": "a2a4d4cf49",
+  "text": "Breathe in, right hand up, and left hand pressing down.",
+  "heard": "Breathe in, right hand up and left hand pressing down.",
+  "ratio": 1
+ },
+ "yoga/en/q32": {
+  "hash": "6bb1db72f8",
+  "text": "Breathe out, and let them return. Next, the left hand goes up.",
+  "heard": "Breathe out and let them return. Next, the left hand goes up.",
+  "ratio": 1
+ },
+ "yoga/en/q40": {
+  "hash": "a50c91da7a",
+  "text": "Number four. Slowly look behind you.",
+  "heard": "Number four, slowly look behind you.",
+  "ratio": 1
+ },
+ "yoga/en/q41": {
+  "hash": "b2d808aa0f",
+  "text": "Breathe out, turn your palms outward, and look back over your right shoulder.",
+  "heard": "Breathe out, turn your palms outward and look back over your right shoulder.",
+  "ratio": 1
+ },
+ "yoga/en/q52": {
+  "hash": "fa0ce93d6d",
+  "text": "Breathe in, and come to the center. Next, the left.",
+  "heard": "Breathe in and come to the center. Next, the left.",
+  "ratio": 1
+ },
+ "yoga/en/q53": {
+  "hash": "50deca213e",
+  "text": "A small sway is plenty.",
+  "heard": "A small sway is plenty.",
+  "ratio": 1
+ },
+ "yoga/en/q60": {
+  "hash": "7b8b7529e3",
+  "text": "Number six. Stroke down from your back to your legs.",
+  "heard": "Number six. Stroke down from your back to your legs.",
+  "ratio": 1
+ },
+ "yoga/en/q62": {
+  "hash": "0530a08c46",
+  "text": "Breathe out, and slide your hands down your back, and behind your legs. Keep your knees soft.",
+  "heard": "breathe out and slide your hands down your back and behind your legs. Keep your knees soft.",
+  "ratio": 1
+ },
+ "yoga/en/q71": {
+  "hash": "934697e29a",
+  "text": "Breathe out, right fist forward, with your eyes wide open.",
+  "heard": "Breathe out. Right fist forward. With your eyes wide open.",
+  "ratio": 1
+ },
+ "yoga/en/q80": {
+  "hash": "544f6ca5fa",
+  "text": "Number eight. Lift your heels, and gently set them down.",
+  "heard": "Number eight. Lift your heels and gently set them down.",
+  "ratio": 1
+ },
+ "yoga/en/q81": {
+  "hash": "f4f3efc014",
+  "text": "Breathe in, lift your heels, and grow tall.",
+  "heard": "Breathe in, lift your heels and grow tall.",
+  "ratio": 1
+ },
+ "yoga/en/q90": {
+  "hash": "ec8a1cbfb6",
+  "text": "Rest both hands, one over the other, on your lower belly.",
+  "heard": "Rest both hands, one over the other, on your lower belly.",
+  "ratio": 1
+ },
+ "yoga/en/q91": {
+  "hash": "609c77b649",
+  "text": "Feel the warmth that movement leaves behind.",
+  "heard": "Feel the warmth that movement leaves behind.",
+  "ratio": 1
+ },
+ "yoga/en/x90": {
+  "hash": "c4d1dbe15a",
+  "text": "One last time, raise both arms, and slowly let them down.",
+  "heard": "One last time, raise both arms and slowly let them down.",
+  "ratio": 1
+ },
+ "yoga/en/p00": {
+  "hash": "901bb51163",
+  "text": "Welcome to the seaside studio. Let's move your belly and back with care.",
+  "heard": "Welcome to the Seaside Studio. Let's move your belly and back with care.",
+  "ratio": 1
+ },
+ "yoga/en/p11": {
+  "hash": "8d39bde11b",
+  "text": "Breathe out, peel your spine off the floor from the bottom, and lift your hips.",
+  "heard": "Breathe out, peel your spine off the floor from the bottom and lift your hips.",
+  "ratio": 1
  }
 }

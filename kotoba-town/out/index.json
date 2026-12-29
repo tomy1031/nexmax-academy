@@ -19052,5 +19052,362 @@
   "model": "gemini-3.8-live",
   "transcript": "Send a slow breath into your back.",
   "ratio": 1
+ },
+ "yoga/en/pg1": {
+  "hash": "ba439f8bad",
+  "seconds": 3.078792,
+  "model": "gemini-3.8-live",
+  "transcript": "Keep breathing.",
+  "ratio": 1
+ },
+ "yoga/en/pg2": {
+  "hash": "d6f78a2a40",
+  "seconds": 3.706583,
+  "model": "gemini-3.8-live",
+  "transcript": "Keep your shoulders away from your ears.",
+  "ratio": 1
+ },
+ "yoga/en/pg3": {
+  "hash": "3742949671",
+  "seconds": 3.30575,
+  "model": "gemini-3.8-live",
+  "transcript": "slowly and with care",
+  "ratio": 1
+ },
+ "yoga/en/pe0": {
+  "hash": "57cee76a8a",
+  "seconds": 4.78725,
+  "model": "gemini-3.8-live",
+  "transcript": "Sit comfortably and feel how long your spine has become.",
+  "ratio": 1
+ },
+ "yoga/en/pe1": {
+  "hash": "19926326df",
+  "seconds": 4.454292,
+  "model": "gemini-3.8-live",
+  "transcript": "well done, the center of your body is awake now.",
+  "ratio": 1
+ },
+ "yoga/en/z00": {
+  "hash": "e43fcd4f34",
+  "seconds": 6.139583,
+  "model": "gemini-3.8-live",
+  "transcript": "Welcome to the sea of stars. Here, there is nothing you have to do.",
+  "ratio": 1
+ },
+ "yoga/en/z01": {
+  "hash": "13dc659414",
+  "seconds": 5.04,
+  "model": "gemini-3.8-live",
+  "transcript": " Let's spend some quiet time together.",
+  "ratio": 0.833
+ },
+ "yoga/en/z02": {
+  "hash": "3ac884ddda",
+  "seconds": 6.58975,
+  "model": "gemini-3.8-live",
+  "transcript": "You can sit or lie down. Settle into whatever feels easiest.",
+  "ratio": 1
+ },
+ "yoga/en/z03": {
+  "hash": "0b164b6f2c",
+  "seconds": 9.579042,
+  "model": "gemini-3.8-live",
+  "transcript": " You can close your eyes, or keep watching the stars.",
+  "ratio": 1
+ },
+ "yoga/en/z10": {
+  "hash": "dea67544bf",
+  "seconds": 5.9435,
+  "model": "gemini-3.8-live",
+  "transcript": "We will bring our attention to each part of the body one by one.",
+  "ratio": 1
+ },
+ "yoga/en/z11": {
+  "hash": "6ea301b531",
+  "seconds": 8.3005,
+  "model": "gemini-3.8-live",
+  "transcript": "First, the soles of your feet. Warm or cool, simply notice.",
+  "ratio": 1
+ },
+ "yoga/en/z12": {
+  "hash": "00ac626116",
+  "seconds": 9.483583,
+  "model": "gemini-3.8-live",
+  "transcript": "Your ankles, your calves, your knees, if you find any tension, let it go.",
+  "ratio": 1
+ },
+ "yoga/en/z13": {
+  "hash": "6c653487f3",
+  "seconds": 5.442292,
+  "model": "gemini-3.8-live",
+  "transcript": " Your thighs, and your hips. Feel the weight you are giving away.",
+  "ratio": 1
+ },
+ "yoga/en/z14": {
+  "hash": "5ed36f09c5",
+  "seconds": 6.897,
+  "model": "gemini-3.8-live",
+  "transcript": "Your belly, it rises as you breathe in and falls as you breathe out.",
+  "ratio": 1
+ },
+ "yoga/en/z15": {
+  "hash": "9cedc83b70",
+  "seconds": 6.219875,
+  "model": "gemini-3.8-live",
+  "transcript": " Your lower back, and your upper back. Let them rest completely.",
+  "ratio": 1
+ },
+ "yoga/en/z16": {
+  "hash": "6626790c64",
+  "seconds": 6.260125,
+  "model": "gemini-3.8-live",
+  "transcript": " Your chest. It moves quietly with every",
+  "ratio": 0.842
+ },
+ "yoga/en/z17": {
+  "hash": "8970b2091b",
+  "seconds": 8.577417,
+  "model": "gemini-3.8-live",
+  "transcript": " Your fingers, your palms, your arms. Slowly, they grow heavy.",
+  "ratio": 1
+ },
+ "yoga/en/z18": {
+  "hash": "551bda57dd",
+  "seconds": 5.009792,
+  "model": "gemini-3.8-live",
+  "transcript": " Your shoulders, and your neck. They have worked hard today.",
+  "ratio": 1
+ },
+ "yoga/en/z19": {
+  "hash": "386f84aa44",
+  "seconds": 8.607667,
+  "model": "gemini-3.8-live",
+  "transcript": "your jaw, your cheeks, your eyelids, your forehead, soften your whole face.",
+  "ratio": 1
+ },
+ "yoga/en/z1a": {
+  "hash": "70d19e941d",
+  "seconds": 4.408708,
+  "model": "gemini-3.8-live",
+  "transcript": "your whole body is breathing as one.",
+  "ratio": 1
+ },
+ "yoga/en/z20": {
+  "hash": "c45196542b",
+  "seconds": 7.934,
+  "model": "gemini-3.8-live",
+  "transcript": " Let's count the breath. One number for each breath out, up to ten.",
+  "ratio": 1
+ },
+ "yoga/en/z21": {
+  "hash": "d367c25e24",
+  "seconds": 12.193958,
+  "model": "gemini-3.8-live",
+  "transcript": " If you lose count, just begin again from one. That is all right.",
+  "ratio": 1
+ },
+ "yoga/en/z22": {
+  "hash": "c43a005af5",
+  "seconds": 5.641958,
+  "model": "gemini-3.8-live",
+  "transcript": "From here, count silently in your mind.",
+  "ratio": 1
+ },
+ "yoga/en/n1": {
+  "hash": "2ee3042ca8",
+  "seconds": 0.855208,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "One.",
+  "ratio": 1
+ },
+ "yoga/en/n2": {
+  "hash": "3539ab7559",
+  "seconds": 1.2795,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Two.",
+  "ratio": 1
+ },
+ "yoga/en/n3": {
+  "hash": "e9c40cee19",
+  "seconds": 1.663625,
+  "model": "gemini-3.8-live",
+  "transcript": "three",
+  "ratio": 1
+ },
+ "yoga/en/n4": {
+  "hash": "6643a95306",
+  "seconds": 1.705958,
+  "model": "gemini-3.8-live",
+  "transcript": "for",
+  "ratio": 0.75
+ },
+ "yoga/en/n5": {
+  "hash": "39d8c6ccb9",
+  "seconds": 1.255042,
+  "model": "gemini-3.8-live",
+  "transcript": "five",
+  "ratio": 1
+ },
+ "yoga/en/n6": {
+  "hash": "81f5c454e7",
+  "seconds": 1.561958,
+  "model": "gemini-3.8-live",
+  "transcript": "six",
+  "ratio": 1
+ },
+ "yoga/en/n7": {
+  "hash": "c5f52f9ca4",
+  "seconds": 2.098167,
+  "model": "gemini-3.8-live",
+  "transcript": "seven",
+  "ratio": 1
+ },
+ "yoga/en/n8": {
+  "hash": "c374ac3dd5",
+  "seconds": 0.8375,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Eight.",
+  "ratio": 1
+ },
+ "yoga/en/n9": {
+  "hash": "1c8318fe19",
+  "seconds": 0.87675,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Nine.",
+  "ratio": 1
+ },
+ "yoga/en/n10": {
+  "hash": "5c3fb736a7",
+  "seconds": 0.904083,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Ten.",
+  "ratio": 1
+ },
+ "yoga/en/z30": {
+  "hash": "aded4c8db8",
+  "seconds": 11.072125,
+  "model": "gemini-3.8-live",
+  "transcript": " Box breathing. In for four, hold for four, out for four, hold for four.",
+  "ratio": 1
+ },
+ "yoga/en/z31": {
+  "hash": "b28d557739",
+  "seconds": 6.011333,
+  "model": "gemini-3.8-live",
+  "transcript": "If it feels uncomfortable, skip the holds and breathe normally.",
+  "ratio": 1
+ },
+ "yoga/en/z32": {
+  "hash": "9df9a5b4fe",
+  "seconds": 1.340833,
+  "model": "gemini-3.8-live",
+  "transcript": "hold",
+  "ratio": 1
+ },
+ "yoga/en/z40": {
+  "hash": "cb751693ac",
+  "seconds": 5.178333,
+  "model": "gemini-3.8-live",
+  "transcript": " We will repeat some kind words, silently, in our",
+  "ratio": 0.864
+ },
+ "yoga/en/z41": {
+  "hash": "02b4aff18b",
+  "seconds": 5.597083,
+  "model": "gemini-3.8-live",
+  "transcript": " First, to yourself. May I be at peace.",
+  "ratio": 1
+ },
+ "yoga/en/z42": {
+  "hash": "ab6ee3ce5e",
+  "seconds": 1.955458,
+  "model": "gemini-3.8-live",
+  "transcript": "May I be well.",
+  "ratio": 1
+ },
+ "yoga/en/z43": {
+  "hash": "443a18f5d1",
+  "seconds": 3.869292,
+  "model": "gemini-3.8-live",
+  "transcript": "Next, picture someone dear to you.",
+  "ratio": 1
+ },
+ "yoga/en/z44": {
+  "hash": "087c08bbfb",
+  "seconds": 2.449958,
+  "model": "gemini-3.8-live",
+  "transcript": "May you be at peace.",
+  "ratio": 1
+ },
+ "yoga/en/z45": {
+  "hash": "c1df9a0909",
+  "seconds": 2.185958,
+  "model": "gemini-3.8-live",
+  "transcript": "May you be well.",
+  "ratio": 1
+ },
+ "yoga/en/z46": {
+  "hash": "3b433fd2ce",
+  "seconds": 4.819917,
+  "model": "gemini-3.8-live",
+  "transcript": "And last to everyone under this sky.",
+  "ratio": 1
+ },
+ "yoga/en/z47": {
+  "hash": "2de7e2e9a0",
+  "seconds": 2.8605,
+  "model": "gemini-3.8-live",
+  "transcript": "May we all be at peace.",
+  "ratio": 1
+ },
+ "yoga/en/z50": {
+  "hash": "b3ba67fcdf",
+  "seconds": 7.437,
+  "model": "gemini-3.8-live",
+  "transcript": " When a thought appears, let it pass by, like a shooting star.",
+  "ratio": 1
+ },
+ "yoga/en/z51": {
+  "hash": "9f5f84e3d5",
+  "seconds": 4.746792,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Whenever you notice, simply come back to the breath.",
+  "ratio": 1
+ },
+ "yoga/en/z52": {
+  "hash": "e690487802",
+  "seconds": 3.749125,
+  "model": "gemini-3.8-live",
+  "transcript": "We will stay in the quiet for a while.",
+  "ratio": 1
+ },
+ "yoga/en/z90": {
+  "hash": "9c7e15866e",
+  "seconds": 5.1495,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Slowly come back. Try moving your fingers and toes.",
+  "ratio": 1
+ },
+ "yoga/en/z91": {
+  "hash": "0d9fd31629",
+  "seconds": 10.825958,
+  "model": "gemini-3.8-live",
+  "transcript": " Take a big breath in, and a long breath out.",
+  "ratio": 1
+ },
+ "yoga/en/z92": {
+  "hash": "e3cf4f9cfc",
+  "seconds": 7.28975,
+  "model": "gemini-3.8-live",
+  "transcript": " Please take this quiet home with you.",
+  "ratio": 1
+ },
+ "yoga/en/z93": {
+  "hash": "034d847447",
+  "seconds": 6.008208,
+  "model": "gemini-3.8-live",
+  "transcript": "You can drift off to sleep now. Good night.",
+  "ratio": 1
  }
 }
