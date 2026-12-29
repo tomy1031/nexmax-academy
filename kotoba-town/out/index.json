@@ -15596,11 +15596,11 @@
   "ratio": 0.75
  },
  "yoga/ja/a16": {
-  "hash": "24c90f0782",
-  "seconds": 8.019625,
+  "hash": "92ce9d82ca",
+  "seconds": 9.7175,
   "model": "gemini-3.8-live",
-  "transcript": "して 背筋を 伸ばして 吐きながら 右の後ろを見ます。",
-  "ratio": 0.76
+  "transcript": "息 を 吸っ て 背筋 を 伸ばし て 吐き ながら 右 の 後ろ を 見 ます 。",
+  "ratio": 0.852
  },
  "yoga/ja/a17": {
   "hash": "1a8b715b45",
@@ -15792,11 +15792,11 @@
   "ratio": 0.846
  },
  "yoga/ja/b23": {
-  "hash": "e75e26e832",
-  "seconds": 7.060375,
+  "hash": "9a13e5634e",
+  "seconds": 9.813292,
   "model": "gemini-3.8-live",
-  "transcript": " きに体重をのせて、右のかかとを、左の足首へ。",
-  "ratio": 0.731
+  "transcript": "次 は 木 の ポーズ です 。 左足 に 体重 を 乗せ て 右 の かかと を 左 の 足首 へ",
+  "ratio": 0.862
  },
  "yoga/ja/b24": {
   "hash": "c00a3fe35b",
@@ -15820,11 +15820,11 @@
   "ratio": 0.958
  },
  "yoga/ja/b27": {
-  "hash": "cbd9f76a93",
-  "seconds": 7.026333,
+  "hash": "5a70fefd32",
+  "seconds": 5.451875,
   "model": "gemini-3.8-live",
-  "transcript": "の両足で立って、手を合わせます。",
-  "ratio": 0.929
+  "transcript": "両足 で まっすぐ 立っ て 胸 の 前 で 手 を 合わせ ます 。",
+  "ratio": 0.909
  },
  "yoga/ja/b28": {
   "hash": "fb0da71b6d",
@@ -15988,11 +15988,11 @@
   "ratio": 0.8
  },
  "yoga/ja/c23": {
-  "hash": "fce9165181",
-  "seconds": 4.050792,
+  "hash": "1ff7740185",
+  "seconds": 4.083083,
   "model": "gemini-3.8-live",
-  "transcript": "て と は 足 の 指 を 小さく 動かし ます 。",
-  "ratio": 0.8
+  "transcript": "手 の 指 と 足 の 指 を 小さく 動かし ます 。",
+  "ratio": 0.778
  },
  "yoga/ja/c24": {
   "hash": "7102fd6f1f",
@@ -16009,11 +16009,11 @@
   "ratio": 1
  },
  "yoga/ja/d01": {
-  "hash": "4a87d853a8",
-  "seconds": 4.686958,
+  "hash": "593b1bf459",
+  "seconds": 5.227458,
   "model": "gemini-3.8-live",
-  "transcript": "さんぷんだけ、いっしょに呼吸しましょう。",
-  "ratio": 0.818
+  "transcript": "こんにちは、ハルです。さんぷんだけ、いっしょに呼吸しましょう。",
+  "ratio": 1
  },
  "yoga/ja/d02": {
   "hash": "2e63bc1b73",
@@ -16114,10 +16114,10 @@
   "ratio": 1
  },
  "yoga/en/center": {
-  "hash": "3b5ddeecb2",
-  "seconds": 4.141792,
+  "hash": "9dd3548a4a",
+  "seconds": 8.341417,
   "model": "gemini-3.8-live",
-  "transcript": "slowly come back to the center.",
+  "transcript": " And slowly, come back to the center.",
   "ratio": 1
  },
  "yoga/en/good": {
@@ -16587,6 +16587,111 @@
   "seconds": 5.749625,
   "model": "gemini-3.8-live",
   "transcript": " There is no hurry. When you look up at the sky, I'll be there.",
+  "ratio": 1
+ },
+ "yoga/en/c17": {
+  "hash": "bc3468323a",
+  "seconds": 4.84175,
+  "model": "gemini-3.8-live",
+  "transcript": "Draw both knees toward your chest and hug them gently.",
+  "ratio": 1
+ },
+ "yoga/en/c18": {
+  "hash": "1275ed4c6b",
+  "seconds": 3.662542,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "Feel your lower back slowly let go.",
+  "ratio": 1
+ },
+ "yoga/en/c19": {
+  "hash": "3cdf954cef",
+  "seconds": 5.686083,
+  "model": "gemini-3.8-live",
+  "transcript": " Let your arms and legs stretch out. Palms to the sky.",
+  "ratio": 1
+ },
+ "yoga/en/c20": {
+  "hash": "7678d7bb35",
+  "seconds": 10.291708,
+  "model": "gemini-3.8-live",
+  "transcript": " Let go of your legs. Your belly, your chest, your shoulders.",
+  "ratio": 1
+ },
+ "yoga/en/c21": {
+  "hash": "11d1f457c5",
+  "seconds": 10.322375,
+  "model": "gemini-3.8-live",
+  "transcript": " Your eyelids. Give all of your weight to the floor.",
+  "ratio": 0.851
+ },
+ "yoga/en/c22": {
+  "hash": "35350ab03b",
+  "seconds": 4.564583,
+  "model": "gemini-3.8-live",
+  "transcript": "Stay here for a while and watch the stars.",
+  "ratio": 1
+ },
+ "yoga/en/c23": {
+  "hash": "50377a6585",
+  "seconds": 4.022708,
+  "model": "gemini-3.8-live",
+  "transcript": "Gently wiggle your fingers and toes.",
+  "ratio": 1
+ },
+ "yoga/en/c24": {
+  "hash": "dafc0f6088",
+  "seconds": 4.737875,
+  "model": "gemini-3.8-live",
+  "transcript": " If you feel sleepy, please take off your headset first.",
+  "ratio": 1
+ },
+ "yoga/en/c25": {
+  "hash": "c0c83ace4f",
+  "seconds": 3.24975,
+  "model": "gemini-3.8-live",
+  "transcript": "Good night. Sweet dreams.",
+  "ratio": 1
+ },
+ "yoga/en/d01": {
+  "hash": "9c9aa8a1ea",
+  "seconds": 6.206167,
+  "model": "gemini-3.8-live",
+  "transcript": "Hello. I'm Haru. Let's just breathe together for 3 minutes.",
+  "ratio": 0.898
+ },
+ "yoga/en/d02": {
+  "hash": "9c8087bd9d",
+  "seconds": 4.659833,
+  "model": "gemini-3.8-live",
+  "transcript": "You can sit, stand, or lie down.",
+  "ratio": 1
+ },
+ "yoga/en/d03": {
+  "hash": "6afbd856e0",
+  "seconds": 8.7205,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "Breathe in as the ring opens. Breathe out as it closes.",
+  "ratio": 1
+ },
+ "yoga/en/d04": {
+  "hash": "37c00756cf",
+  "seconds": 5.682083,
+  "model": "gemini-3.8-live",
+  "transcript": "If your mind wanders, that is fine. Just come back to your breath.",
+  "ratio": 1
+ },
+ "yoga/en/d05": {
+  "hash": "179cfbeaf6",
+  "seconds": 3.674042,
+  "model": "gemini-3.8-live",
+  "transcript": "And now, one last deep breath.",
+  "ratio": 1
+ },
+ "yoga/en/d06": {
+  "hash": "0fcf32af0c",
+  "seconds": 4.338167,
+  "model": "gemini-3.8-live",
+  "transcript": "Well done. Come back anytime you like.",
   "ratio": 1
  }
 }
