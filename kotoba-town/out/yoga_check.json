@@ -132,10 +132,10 @@
   "ratio": 0.762
  },
  "yoga/ja/a11": {
-  "hash": "8079ef0753",
-  "text": "体の横を伸ばします。左手をおしりの横に置いて、右手を上へ。",
-  "heard": "からだ の 横 を 伸ばし ます 。 左手 を お 尻 の 横 に 置い て 右手 を 上",
-  "ratio": 0.846
+  "hash": "f72ef8d452",
+  "text": "体の横を伸ばします。左手をおしりの横に置いて、右手を、上へ伸ばします。",
+  "heard": "体 の 横 を 伸ばし ます 。 左手 を お 尻 の 横 に 置い て 右手 を 上 へ 伸ばし ます 。",
+  "ratio": 0.935
  },
  "yoga/ja/a12": {
   "hash": "6d0667dbfa",
@@ -390,10 +390,10 @@
   "ratio": 0.864
  },
  "yoga/ja/c05": {
-  "hash": "edc4d44806",
-  "text": "顔の先の床に、わたしがいます。顔を上げなくて、大丈夫。",
-  "heard": "顔 の 先 の 床 に 私 が い ます 。 顔 を 上げ なく て",
-  "ratio": 0.739
+  "hash": "6b27d74f71",
+  "text": "顔の先の床に、わたしがいます。顔は、上げなくて大丈夫ですよ。",
+  "heard": "顔 の 先 の 床 に 私 が い ます 。 顔 は 上げ なく て 大丈夫 です よ 。",
+  "ratio": 0.885
  },
  "yoga/ja/c06": {
   "hash": "dfb79aa115",
@@ -534,10 +534,10 @@
   "ratio": 0.783
  },
  "yoga/ja/d04": {
-  "hash": "3862a83287",
-  "text": "ほかのことを考えても、大丈夫。気づいたら、呼吸に戻ります。",
-  "heard": "他 の こ と を 考 え て も 大 丈 夫 。 気 づ い たら 呼 吸 に",
-  "ratio": 0.76
+  "hash": "59ae538f4f",
+  "text": "ほかのことを考えても、大丈夫。気づいたら、また呼吸に戻りましょう。",
+  "heard": "他のことを考えても大丈夫。\n気づいたら また呼吸に戻りましょう。",
+  "ratio": 0.931
  },
  "yoga/ja/d05": {
   "hash": "2f6f3a7bef",
@@ -606,10 +606,10 @@
   "ratio": 1
  },
  "yoga/en/center": {
-  "hash": "9dd3548a4a",
-  "text": "And slowly, come back to the center.",
-  "heard": "and slowly come back to the center. And slowly come back to the center.",
-  "ratio": 0.5
+  "hash": "0cd05817f7",
+  "text": "Now, slowly return to the center.",
+  "heard": "Now slowly return to the center.",
+  "ratio": 1
  },
  "yoga/en/good": {
   "hash": "d0e506b836",
@@ -708,10 +708,10 @@
   "ratio": 1
  },
  "yoga/en/a15": {
-  "hash": "a1f9c35cd6",
-  "text": "Now, a gentle twist. Left hand on your right knee. Right hand behind you.",
-  "heard": "Now, a gentle twist. Left hand on your right knee, right hand behind you. Right hand behind you.",
-  "ratio": 0.757
+  "hash": "e6c2d3f0f5",
+  "text": "Now, a gentle twist. Rest your left hand on your right knee, and place your right hand behind you.",
+  "heard": "Now, a gentle twist. Rest your left hand on your right knee, and place your right hand behind you.",
+  "ratio": 1
  },
  "yoga/en/a16": {
   "hash": "75a7de69d8",
@@ -888,10 +888,10 @@
   "ratio": 1
  },
  "yoga/en/b24": {
-  "hash": "1373460047",
-  "text": "You can keep your toes on the floor. And it is fine to wobble.",
-  "heard": "You can keep your toes on the floor and it is fine to wobble. and it is fine to wobble.",
-  "ratio": 0.712
+  "hash": "2c60ffeb05",
+  "text": "You can keep your toes on the floor, and it is fine to wobble.",
+  "heard": "You can keep your toes on the floor, and it is fine to wobble.",
+  "ratio": 1
  },
  "yoga/en/b25": {
   "hash": "af34e325e0",

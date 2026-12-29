@@ -15561,11 +15561,11 @@
   "ratio": 0.762
  },
  "yoga/ja/a11": {
-  "hash": "8079ef0753",
-  "seconds": 6.388167,
+  "hash": "f72ef8d452",
+  "seconds": 7.101042,
   "model": "gemini-3.8-live",
-  "transcript": "体 の 横 を 伸ばし ます 。 左手 を お 尻 の 横 に 置い て 右手 を 上",
-  "ratio": 0.885
+  "transcript": "左手をおしりの横に置いて、右手を、上へ伸ばします。",
+  "ratio": 0.71
  },
  "yoga/ja/a12": {
   "hash": "6d0667dbfa",
@@ -15862,11 +15862,11 @@
   "ratio": 0.864
  },
  "yoga/ja/c05": {
-  "hash": "edc4d44806",
-  "seconds": 5.877208,
-  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
-  "transcript": "顔の先の床に、わたしがいます。顔を上げなくて、大丈夫。",
-  "ratio": 1
+  "hash": "6b27d74f71",
+  "seconds": 6.5115,
+  "model": "gemini-3.8-live",
+  "transcript": "顔の先の床に私がいます。顔は上げなくて大丈夫ですよ。",
+  "ratio": 0.885
  },
  "yoga/ja/c06": {
   "hash": "dfb79aa115",
@@ -16030,11 +16030,11 @@
   "ratio": 0.875
  },
  "yoga/ja/d04": {
-  "hash": "3862a83287",
-  "seconds": 6.160083,
-  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
-  "transcript": "ほかのことを考えても、大丈夫。気づいたら、呼吸に",
-  "ratio": 0.84
+  "hash": "59ae538f4f",
+  "seconds": 6.710792,
+  "model": "gemini-3.8-live",
+  "transcript": "他 の こと を 考え て も 大丈夫 。 気づい たら また 呼吸 に 戻り ましょう 。",
+  "ratio": 0.931
  },
  "yoga/ja/d05": {
   "hash": "2f6f3a7bef",
@@ -16114,10 +16114,10 @@
   "ratio": 1
  },
  "yoga/en/center": {
-  "hash": "9dd3548a4a",
-  "seconds": 8.341417,
+  "hash": "0cd05817f7",
+  "seconds": 3.899958,
   "model": "gemini-3.8-live",
-  "transcript": " And slowly, come back to the center.",
+  "transcript": "Now slowly return to the center.",
   "ratio": 1
  },
  "yoga/en/good": {
@@ -16233,10 +16233,10 @@
   "ratio": 1
  },
  "yoga/en/a15": {
-  "hash": "a1f9c35cd6",
-  "seconds": 11.666083,
+  "hash": "e6c2d3f0f5",
+  "seconds": 8.615708,
   "model": "gemini-3.8-live",
-  "transcript": " Now, a gentle twist. Left hand on your right knee. Right hand behind you.",
+  "transcript": "Now, a gentle twist. Rest your left hand on your right knee, and place your right hand behind you.",
   "ratio": 1
  },
  "yoga/en/a16": {
@@ -16443,10 +16443,10 @@
   "ratio": 1
  },
  "yoga/en/b24": {
-  "hash": "1373460047",
-  "seconds": 7.188542,
+  "hash": "2c60ffeb05",
+  "seconds": 5.07725,
   "model": "gemini-3.8-live",
-  "transcript": "You can keep your toes on the floor. And it is fine to wobble.",
+  "transcript": "You can keep your toes on the floor, and it is fine to wobble.",
   "ratio": 1
  },
  "yoga/en/b25": {
