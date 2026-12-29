@@ -17150,11 +17150,11 @@
   "ratio": 0.92
  },
  "yoga/ja/q03": {
-  "hash": "7d9f17284d",
-  "seconds": 11.025875,
+  "hash": "539070d553",
+  "seconds": 5.394375,
   "model": "gemini-3.8-live",
-  "transcript": "足を肩のはばに開いて立ちます。ひざは、少しゆるめて。",
-  "ratio": 1
+  "transcript": "足を肩の幅に開いて立ちます 。膝は少し緩めて",
+  "ratio": 0.739
  },
  "yoga/ja/q04": {
   "hash": "77598fb005",
@@ -17241,11 +17241,11 @@
   "ratio": 1
  },
  "yoga/ja/q23": {
-  "hash": "3b07539a3f",
-  "seconds": 4.2585,
-  "model": "gemini-3.1-flash-live-preview",
-  "transcript": "吸って、まんなかへ。つぎは、左です。",
-  "ratio": 1
+  "hash": "d997a92b56",
+  "seconds": 7.500708,
+  "model": "gemini-3.8-live",
+  "transcript": "吸っ て 真ん中 へ 。 次 は 左 です 。",
+  "ratio": 0.643
  },
  "yoga/ja/q30": {
   "hash": "6e6525504a",
@@ -17325,11 +17325,11 @@
   "ratio": 1
  },
  "yoga/ja/q60": {
-  "hash": "7e41327a10",
-  "seconds": 4.72475,
+  "hash": "b057f61d9c",
+  "seconds": 6.441042,
   "model": "gemini-3.8-live",
-  "transcript": "6 つ 目 背中 から 足 まで 手 で なで おろし ます 。",
-  "ratio": 0.85
+  "transcript": "6 つ 目 背中 から 足 まで 手 で なで下ろし ます 。",
+  "ratio": 0.8
  },
  "yoga/ja/q61": {
   "hash": "5320681525",
@@ -17381,10 +17381,10 @@
   "ratio": 0.842
  },
  "yoga/ja/q81": {
-  "hash": "7a7be07130",
-  "seconds": 4.518875,
-  "model": "gemini-3.8-live",
-  "transcript": "吸いながら、かかとを上げて、背のびをします。",
+  "hash": "3b5d0500ae",
+  "seconds": 5.852542,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "吸いながら、 かかとを上げて、 背のびをします。",
   "ratio": 1
  },
  "yoga/ja/q82": {
@@ -17395,11 +17395,11 @@
   "ratio": 0.929
  },
  "yoga/ja/q90": {
-  "hash": "72de5fb8bc",
-  "seconds": 7.506792,
+  "hash": "a8e3926339",
+  "seconds": 3.704625,
   "model": "gemini-3.8-live",
-  "transcript": "両手を、おなかの下のほうに重ねます。",
-  "ratio": 1
+  "transcript": "両手 を おなか の 下 の 方 に 重ね ます 。",
+  "ratio": 0.875
  },
  "yoga/ja/q91": {
   "hash": "2145344364",
@@ -17444,11 +17444,11 @@
   "ratio": 0.808
  },
  "yoga/ja/q97": {
-  "hash": "032e0a53e3",
-  "seconds": 4.946125,
-  "model": "gemini-3.8-live",
-  "transcript": "ひざをゆるめて 気楽に 気楽に",
-  "ratio": 0.692
+  "hash": "a4b526995c",
+  "seconds": 4.729958,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "ひざを ゆるめて、 らくに、らくに。",
+  "ratio": 1
  },
  "yoga/ja/x01": {
   "hash": "a9e33b6bdc",
@@ -17633,11 +17633,11 @@
   "ratio": 0.926
  },
  "yoga/ja/p20": {
-  "hash": "289bee5760",
-  "seconds": 6.760083,
-  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
-  "transcript": "頭を持ち上げる動きです。両手を、頭のう",
-  "ratio": 0.708
+  "hash": "c75147e539",
+  "seconds": 5.356917,
+  "model": "gemini-3.8-live",
+  "transcript": "頭を持ち上げる動きです。両手を頭の後ろで組みます。",
+  "ratio": 0.917
  },
  "yoga/ja/p21": {
   "hash": "a8027cd193",
@@ -17752,10 +17752,10 @@
   "ratio": 1
  },
  "yoga/ja/p70": {
-  "hash": "ce7b4af18b",
-  "seconds": 6.659583,
+  "hash": "fec4d16a10",
+  "seconds": 6.310958,
   "model": "gemini-3.8-live",
-  "transcript": "座っ た まま 両腕 を 横 に 広げ ます 。 背筋 を 長く 。",
+  "transcript": "座ったまま、両腕を横に広げます。背筋を、長く、",
   "ratio": 0.81
  },
  "yoga/ja/p71": {
@@ -17864,10 +17864,10 @@
   "ratio": 1
  },
  "yoga/ja/pb2": {
-  "hash": "ede36a3864",
-  "seconds": 9.850417,
-  "model": "gemini-3.8-live",
-  "transcript": "吸いながら、胸を少しだけ、前へ持ち上げます。",
+  "hash": "a712c0c52d",
+  "seconds": 6.018917,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "吸いながら、 胸を少しだけ、 前へ持ち上げます。",
   "ratio": 1
  },
  "yoga/ja/pb3": {
@@ -19408,6 +19408,132 @@
   "seconds": 6.008208,
   "model": "gemini-3.8-live",
   "transcript": "You can drift off to sleep now. Good night.",
+  "ratio": 1
+ },
+ "yoga/ja/x00": {
+  "hash": "037a6e92e5",
+  "seconds": 6.382583,
+  "model": "gemini-3.8-live",
+  "transcript": "チクリン へ よう こそ 。 ゆっくり 流れる よう に 動く 対極 権 の 時間 です 。",
+  "ratio": 0.667
+ },
+ "yoga/ja/x03": {
+  "hash": "88cb7f8a5a",
+  "seconds": 3.575792,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "ちからを抜いて、まるく、まるく。",
+  "ratio": 1
+ },
+ "yoga/ja/x04": {
+  "hash": "1ba4a47c25",
+  "seconds": 3.443667,
+  "model": "gemini-3.8-live",
+  "transcript": "竹の葉の音を聞いてみましょう",
+  "ratio": 0.75
+ },
+ "yoga/ja/x05": {
+  "hash": "ba95d28871",
+  "seconds": 5.049667,
+  "model": "gemini-3.8-live",
+  "transcript": "おやすみしたくなったら、いつでも、ただ立っていて大丈夫です。",
+  "ratio": 1
+ },
+ "yoga/ja/x50": {
+  "hash": "fd04021d5e",
+  "seconds": 4.534458,
+  "model": "gemini-3.8-live",
+  "transcript": "膝の前を払って、手のひらを押し出す動きです。",
+  "ratio": 0.727
+ },
+ "yoga/ja/x51": {
+  "hash": "ac93527382",
+  "seconds": 6.626375,
+  "model": "gemini-3.8-live",
+  "transcript": "左手を耳の横へ。右手は、胸の前に。",
+  "ratio": 0.737
+ },
+ "yoga/ja/x52": {
+  "hash": "46363a90db",
+  "seconds": 8.825792,
+  "model": "gemini-3.8-live",
+  "transcript": "吐きながら、右足をいっぽ前へ。右手でひざの前をはらい、左のてのひらを、前へ押します。",
+  "ratio": 1
+ },
+ "yoga/ja/x53": {
+  "hash": "6c17c6fcae",
+  "seconds": 6.594417,
+  "model": "gemini-3.8-live",
+  "transcript": "吸い ながら 足 を 戻し ます 。 次 は 反対 です 。",
+  "ratio": 0.789
+ },
+ "yoga/ja/x60": {
+  "hash": "6c53a59f54",
+  "seconds": 6.145958,
+  "model": "gemini-3.8-live",
+  "transcript": "腕を後ろから前へ回す動きです。足はそのままで",
+  "ratio": 0.826
+ },
+ "yoga/ja/x61": {
+  "hash": "0833991e10",
+  "seconds": 10.960083,
+  "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+  "transcript": "吸いながら、 右手をうしろへ開きます。 左手は前。てのひらは、どちらも空へ。",
+  "ratio": 1
+ },
+ "yoga/ja/x62": {
+  "hash": "81e4096269",
+  "seconds": 8.761958,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "吐きながら、右手を耳の横から、前へ押します。右手は、腰へ引きます。",
+  "ratio": 0.964
+ },
+ "yoga/ja/x63": {
+  "hash": "9317ad5fe5",
+  "seconds": 2.818458,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "つぎは、左手をうしろへ。",
+  "ratio": 1
+ },
+ "yoga/ja/x70": {
+  "hash": "f924a47c9a",
+  "seconds": 5.745958,
+  "model": "gemini-3.8-live",
+  "transcript": "鳥の尾を撫でる動きです。4つの動きをつなげます。",
+  "ratio": 0.75
+ },
+ "yoga/ja/x71": {
+  "hash": "224d3a6d24",
+  "seconds": 7.006333,
+  "model": "gemini-3.8-live",
+  "transcript": "右足をいっぽ前へ。吐きながら、まるくした右腕を、前へ出します。",
+  "ratio": 1
+ },
+ "yoga/ja/x72": {
+  "hash": "a470d7464f",
+  "seconds": 7.001208,
+  "model": "gemini-3.8-live",
+  "transcript": "吸いながら後ろの足に体重を乗せて両手を引きます。",
+  "ratio": 0.875
+ },
+ "yoga/ja/x73": {
+  "hash": "0450257f29",
+  "seconds": 5.531042,
+  "model": "gemini-3.8-live",
+  "transcript": " 吐きながら、左手を右の手首にそえて、前へ押します。",
+  "ratio": 1
+ },
+ "yoga/ja/x74": {
+  "hash": "e32a4dbbb8",
+  "seconds": 6.350542,
+  "model": "gemini-3.8-live",
+  "transcript": " 吸いながら、もういちど、うしろへ。両手を胸の前に。",
+  "ratio": 1
+ },
+ "yoga/ja/x75": {
+  "hash": "4dbdb8beef",
+  "seconds": 5.545958,
+  "model": "gemini-3.1-flash-live-preview",
+  "transcript": "吐きながら、両方のてのひらで、ゆっくり前へ押します。",
   "ratio": 1
  }
 }
